@@ -1,0 +1,38 @@
+{
+  "slug": "n-queen",
+  "title": "N Queen",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/n-queens/",
+  "difficulty": "hard",
+  "topics": [
+    "Recursion",
+    "Recursion and Backtracking"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > FAQs (Hard)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Recursion and Backtracking > Backtracking",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "n-queens",
+  "sourceSlug": "n-queen",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/n-queens",
+  "video": "https://www.youtube.com/watch?v=i05Ju7AftcM&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=57",
+  "lcTags": [
+    "Array",
+    "Backtracking",
+    "Algorithm X"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "51"
+}

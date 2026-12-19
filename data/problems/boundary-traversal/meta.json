@@ -1,0 +1,37 @@
+{
+  "slug": "boundary-traversal",
+  "title": "Boundary Traversal",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/boundary-of-binary-tree/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > FAQs",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > DFS / Tree DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "boundary-of-binary-tree",
+  "sourceSlug": "boundary-traversal",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/boundary-traversal-of-a-binary-tree",
+  "video": "https://youtu.be/0ca1nvR0be4",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "545"
+}

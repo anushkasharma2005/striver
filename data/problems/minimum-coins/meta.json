@@ -1,0 +1,34 @@
+{
+  "slug": "minimum-coins",
+  "title": "Minimum coins",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/coin-change/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on subsequences",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "coin-change",
+  "sourceSlug": "minimum-coins",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/minimum-coins",
+  "video": "https://www.youtube.com/watch?v=myPeWb3Y68A",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Breadth-First Search",
+    "Knapsack Problem",
+    "Complete Knapsack"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "322"
+}

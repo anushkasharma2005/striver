@@ -1,0 +1,27 @@
+{
+  "slug": "second-highest-occurring-element",
+  "title": "Second Highest Occurring Element",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Hashing",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "second-highest-occurring-element",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/hashing/second-highest-occurring-element",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

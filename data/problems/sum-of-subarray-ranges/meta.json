@@ -1,0 +1,38 @@
+{
+  "slug": "sum-of-subarray-ranges",
+  "title": "Sum of Subarray Ranges",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+  "difficulty": "medium",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > Monotonic Stack",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Monotonic Stack / Queue",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "sum-of-subarray-ranges",
+  "sourceSlug": "sum-of-subarray-ranges",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/sum-of-subarray-ranges",
+  "video": "https://youtu.be/gIrMptNPf5M?si=Q_GHuBvzZVs27X_U",
+  "lcTags": [
+    "Array",
+    "Stack",
+    "Monotonic Stack"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "2104"
+}

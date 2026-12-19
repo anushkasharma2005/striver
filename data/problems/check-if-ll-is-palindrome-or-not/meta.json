@@ -1,0 +1,39 @@
+{
+  "slug": "check-if-ll-is-palindrome-or-not",
+  "title": "Check if LL is palindrome or not",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/palindrome-linked-list/",
+  "difficulty": "easy",
+  "topics": [
+    "Linked-List",
+    "Linked List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > FAQs (Medium)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Linked List > Fast & Slow Pointers",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "palindrome-linked-list",
+  "sourceSlug": "check-if-ll-is-palindrome-or-not",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/check-if-a-linked-list-is-a-palindrome",
+  "video": "https://youtu.be/lRY_G-u_8jk?si=BpM8hRYvXSYyjl-G",
+  "lcTags": [
+    "Linked List",
+    "Two Pointers",
+    "Stack",
+    "Recursion"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "234"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "longest-common-prefix",
+  "title": "Longest Common Prefix",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/longest-common-prefix/",
+  "difficulty": "easy",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Strings",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "longest-common-prefix",
+  "sourceSlug": "longest-common-prefix",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/longest-common-prefix-in-an-array-of-strings",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "String",
+    "Trie"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "14"
+}

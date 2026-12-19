@@ -1,0 +1,31 @@
+{
+  "slug": "best-time-to-buy-and-sell-stock",
+  "title": "Best time to buy and sell stock",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+  "difficulty": "easy",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on stocks",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "best-time-to-buy-and-sell-stock",
+  "sourceSlug": "best-time-to-buy-and-sell-stock",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/best-time-to-buy-and-sell-stock",
+  "video": "https://youtu.be/excAOvwF_Wk",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "121"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "check-if-an-array-represents-a-min-heap",
+  "title": "Check if an array represents a min heap",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > Theory and Implementation",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "check-if-an-array-represents-a-min-heap-",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/check-if-an-array-represents-a-min-heap",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

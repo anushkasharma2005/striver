@@ -1,0 +1,32 @@
+{
+  "slug": "check-for-balanced-binary-tree",
+  "title": "Check for balanced binary tree",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/balanced-binary-tree/",
+  "difficulty": "easy",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Medium Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "balanced-binary-tree",
+  "sourceSlug": "check-for-balanced-binary-tree",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/check-if-a-binary-tree-is-height-balanced",
+  "video": "https://youtu.be/Yt50Jfbd8Po",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "110"
+}

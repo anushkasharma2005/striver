@@ -1,0 +1,32 @@
+{
+  "slug": "0-and-1-knapsack",
+  "title": "0 and 1 Knapsack",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on subsequences",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Knapsack DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "0-and-1-knapsack",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/01-knapsack",
+  "video": "https://youtu.be/GqOmJHQZivw",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

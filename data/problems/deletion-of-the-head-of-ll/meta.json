@@ -1,0 +1,30 @@
+{
+  "slug": "deletion-of-the-head-of-ll",
+  "title": "Deletion of the head of LL",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+  "difficulty": "medium",
+  "topics": [
+    "Linked-List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > Fundamentals (Single LL)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "delete-node-in-a-linked-list",
+  "sourceSlug": "deletion-of-the-head-of-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/delete-head-of-a-singly-linked-list",
+  "video": "https://youtu.be/VaECK03Dz-g?si=CRaBHbOo2bHFbOT5",
+  "lcTags": [
+    "Linked List"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "237"
+}

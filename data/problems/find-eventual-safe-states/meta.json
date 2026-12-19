@@ -1,0 +1,35 @@
+{
+  "slug": "find-eventual-safe-states",
+  "title": "Find eventual safe states",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/find-eventual-safe-states/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Hard Problems",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "find-eventual-safe-states",
+  "sourceSlug": "find-eventual-safe-states",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/find-eventual-safe-states",
+  "video": "https://youtu.be/2gtg3VsDGyc",
+  "lcTags": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort",
+    "Kosaraju's Algorithm",
+    "Tarjan's SCC Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "802"
+}

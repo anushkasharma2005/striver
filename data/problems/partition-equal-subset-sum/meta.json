@@ -1,0 +1,33 @@
+{
+  "slug": "partition-equal-subset-sum",
+  "title": "Partition equal subset sum",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on subsequences",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "partition-equal-subset-sum",
+  "sourceSlug": "partition-equal-subset-sum",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/partition-equal-subset-sum",
+  "video": "https://www.youtube.com/watch?v=7win3dcgo3k",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Knapsack Problem",
+    "0-1 Knapsack"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "416"
+}

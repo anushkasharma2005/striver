@@ -1,0 +1,36 @@
+{
+  "slug": "find-peak-element",
+  "title": "Find peak element",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/find-peak-element/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > FAQs",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Binary Search",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "find-peak-element",
+  "sourceSlug": "find-peak-element",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/find-a-peak-element-in-an-array",
+  "video": "https://youtu.be/cXxmbemS6XM",
+  "lcTags": [
+    "Array",
+    "Binary Search"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "162"
+}

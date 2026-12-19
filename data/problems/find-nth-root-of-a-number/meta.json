@@ -1,0 +1,32 @@
+{
+  "slug": "find-nth-root-of-a-number",
+  "title": "Find Nth root of a number",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > On answers",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Search on Answer",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "find-nth-root-of-a-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/nth-root-of-a-number",
+  "video": "https://www.youtube.com/watch?v=WjpswYrS2nY&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=62",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

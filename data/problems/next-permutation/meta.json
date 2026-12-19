@@ -1,0 +1,36 @@
+{
+  "slug": "next-permutation",
+  "title": "Next Permutation",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/next-permutation/",
+  "difficulty": "medium",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Arrays > Two Pointers",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "next-permutation",
+  "sourceSlug": "next-permutation",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/next-permutation",
+  "video": "https://youtu.be/JDOXKqF60RQ",
+  "lcTags": [
+    "Array",
+    "Two Pointers"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "31"
+}

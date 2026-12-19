@@ -1,0 +1,33 @@
+{
+  "slug": "z-function",
+  "title": "Z function",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Strings (Advanced Algo)",
+    "Strings"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Advanced Algo) > Advanced Problems (Less asked)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Strings > String Matching",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "z-function",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/z-function",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

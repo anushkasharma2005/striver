@@ -1,0 +1,31 @@
+{
+  "slug": "palindrome-check",
+  "title": "Palindrome Check",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/valid-palindrome/",
+  "difficulty": "easy",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Strings",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "valid-palindrome",
+  "sourceSlug": "palindrome-check",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/valid-palindrome",
+  "video": "",
+  "lcTags": [
+    "Two Pointers",
+    "String"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "125"
+}

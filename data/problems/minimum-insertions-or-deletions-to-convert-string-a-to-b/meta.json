@@ -1,0 +1,32 @@
+{
+  "slug": "minimum-insertions-or-deletions-to-convert-string-a-to-b",
+  "title": "Minimum insertions or deletions to convert string A to B",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/delete-operation-for-two-strings/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on strings",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "delete-operation-for-two-strings",
+  "sourceSlug": "minimum-insertions-or-deletions-to-convert-string-a-to-b",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/minimum-insertions-or-deletions-to-convert-string-a-to-b",
+  "video": "https://www.youtube.com/watch?v=yMnH0jrir0Q",
+  "lcTags": [
+    "String",
+    "Dynamic Programming",
+    "Longest Common Subsequence"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "583"
+}

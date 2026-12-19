@@ -1,0 +1,32 @@
+{
+  "slug": "sum-of-beauty-of-all-substrings",
+  "title": "Sum of Beauty of All Substrings",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/sum-of-beauty-of-all-substrings/",
+  "difficulty": "medium",
+  "topics": [
+    "Strings (Basic and Medium)"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Basic and Medium) > Substring Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "sum-of-beauty-of-all-substrings",
+  "sourceSlug": "sum-of-beauty-of-all-substrings",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/sum-of-beauty-of-all-substrings",
+  "video": "",
+  "lcTags": [
+    "Hash Table",
+    "String",
+    "Counting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1781"
+}

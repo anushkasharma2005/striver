@@ -1,0 +1,37 @@
+{
+  "slug": "4-sum",
+  "title": "4 Sum",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/4sum/",
+  "difficulty": "medium",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Arrays > Two Pointers",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "4sum",
+  "sourceSlug": "4-sum",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/4sum",
+  "video": "https://youtu.be/eD95WRfh81c",
+  "lcTags": [
+    "Array",
+    "Two Pointers",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "18"
+}

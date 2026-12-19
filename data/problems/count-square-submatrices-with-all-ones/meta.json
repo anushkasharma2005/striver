@@ -1,0 +1,32 @@
+{
+  "slug": "count-square-submatrices-with-all-ones",
+  "title": "Count Square Submatrices with All Ones",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on grids",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "count-square-submatrices-with-all-ones",
+  "sourceSlug": "count-square-submatrices-with-all-one",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/count-square-submatrices-with-all-ones",
+  "video": "https://youtu.be/auS1fynpnjo",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1277"
+}

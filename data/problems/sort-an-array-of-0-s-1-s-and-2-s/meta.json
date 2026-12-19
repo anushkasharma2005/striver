@@ -1,0 +1,39 @@
+{
+  "slug": "sort-an-array-of-0-s-1-s-and-2-s",
+  "title": "Sort an array of 0's 1's and 2's",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/sort-colors/",
+  "difficulty": "medium",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Arrays > Two Pointers",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "sort-colors",
+  "sourceSlug": "sort-an-array-of-0's-1's-and-2's",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/sort-array-0s-1s-2s",
+  "video": "https://youtu.be/tp8JIuCXBaU",
+  "lcTags": [
+    "Array",
+    "Two Pointers",
+    "Sorting",
+    "Quicksort",
+    "Bubble Sort"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "75"
+}

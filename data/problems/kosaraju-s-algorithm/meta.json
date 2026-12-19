@@ -1,0 +1,38 @@
+{
+  "slug": "kosaraju-s-algorithm",
+  "title": "Kosaraju's algorithm",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/discuss/766485/kosaraju-algorithm-on",
+  "difficulty": "hard",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Additional Algorithms",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Ordering & Connectivity",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "maximum-number-of-non-overlapping-substrings",
+  "sourceSlug": "kosaraju's-algorithm",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/kosarajus-algorithm",
+  "video": "https://www.youtube.com/watch?v=V8qIqJxCioo&list=PLgUwDviBIf0rGEWe64KWas0Nryn7SCRWw&index=27",
+  "lcTags": [
+    "Hash Table",
+    "String",
+    "Greedy",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1520"
+}

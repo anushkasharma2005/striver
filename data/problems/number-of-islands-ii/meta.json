@@ -1,0 +1,37 @@
+{
+  "slug": "number-of-islands-ii",
+  "title": "Number of islands II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/number-of-islands-ii/",
+  "difficulty": "hard",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Hard Problems II",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > DSU / MST",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "number-of-islands-ii",
+  "sourceSlug": "number-of-islands-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/number-of-islands-ii",
+  "video": "https://youtu.be/Rn6B-Q4SNyA",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Union-Find"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "305"
+}

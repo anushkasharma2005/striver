@@ -1,0 +1,27 @@
+{
+  "slug": "traversal-techniques",
+  "title": "Traversal Techniques",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Theory and traversals",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "traversal-techniques",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/traversal-techniques",
+  "video": "https://youtu.be/Qzf1a--rhp8",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

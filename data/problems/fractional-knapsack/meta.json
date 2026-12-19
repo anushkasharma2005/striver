@@ -1,0 +1,27 @@
+{
+  "slug": "fractional-knapsack",
+  "title": "Fractional Knapsack",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Easy",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "fractional-knapsack",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/fractional-knapsack",
+  "video": "https://youtu.be/1ibsQrnuEEg?si=8R2By3wpHo0zZVHE",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

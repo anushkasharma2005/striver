@@ -1,0 +1,27 @@
+{
+  "slug": "prime-factorisation-of-a-number",
+  "title": "Prime factorisation of a Number",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Maths"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Maths > Sieve of Eratosthenes",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "prime-factorisation-of-a-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/maths-and-number-theory/prime-factorisation-of-a-number",
+  "video": "https://youtu.be/LT7XhVdeRyg?si=6HkjQokJRPTFai21",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

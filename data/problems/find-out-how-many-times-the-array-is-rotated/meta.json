@@ -1,0 +1,27 @@
+{
+  "slug": "find-out-how-many-times-the-array-is-rotated",
+  "title": "Find out how many times the array is rotated",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > Logic Building",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "find-out-how-many-times-the-array-is-rotated",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/rotation-count-sorted-array",
+  "video": "https://youtu.be/jtSiWTPLwd0",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

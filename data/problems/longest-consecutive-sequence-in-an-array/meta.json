@@ -1,0 +1,37 @@
+{
+  "slug": "longest-consecutive-sequence-in-an-array",
+  "title": "Longest Consecutive Sequence in an Array",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+  "difficulty": "medium",
+  "topics": [
+    "Hashing"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Hashing > FAQs",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Hashing > Hashing & Prefix Sums",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "longest-consecutive-sequence",
+  "sourceSlug": "longest-consecutive-sequence-in-an-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/hashing/longest-consecutive-sequence-in-an-array",
+  "video": "https://youtu.be/oO5uLE7EUlM",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Union-Find"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "128"
+}

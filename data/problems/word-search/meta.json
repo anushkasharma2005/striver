@@ -1,0 +1,40 @@
+{
+  "slug": "word-search",
+  "title": "Word Search",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/word-search/",
+  "difficulty": "medium",
+  "topics": [
+    "Recursion",
+    "Recursion and Backtracking"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > FAQs (Hard)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Recursion and Backtracking > Backtracking",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "word-search",
+  "sourceSlug": "word-search",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/word-search",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "String",
+    "Backtracking",
+    "Depth-First Search",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "79"
+}

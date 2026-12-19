@@ -1,0 +1,27 @@
+{
+  "slug": "shortest-job-first",
+  "title": "Shortest Job First",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Scheduling and Interval Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "shortest-job-first",
+  "article": "",
+  "video": "https://youtu.be/3-QbX1iDbXs?si=IH8QZUblr01F7UoQ",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

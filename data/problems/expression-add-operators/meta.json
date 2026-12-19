@@ -1,0 +1,32 @@
+{
+  "slug": "expression-add-operators",
+  "title": "Expression Add Operators",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/expression-add-operators/",
+  "difficulty": "hard",
+  "topics": [
+    "Recursion"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > FAQs (Hard)",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "expression-add-operators",
+  "sourceSlug": "expression-add-operators",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/expression-add-operators",
+  "video": "",
+  "lcTags": [
+    "Math",
+    "String",
+    "Backtracking"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "282"
+}

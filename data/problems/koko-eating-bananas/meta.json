@@ -1,0 +1,36 @@
+{
+  "slug": "koko-eating-bananas",
+  "title": "Koko eating bananas",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/koko-eating-bananas/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > On answers",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Search on Answer",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "koko-eating-bananas",
+  "sourceSlug": "koko-eating-bananas",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/koko-eating-bananas",
+  "video": "https://youtu.be/qyfekrNni90",
+  "lcTags": [
+    "Array",
+    "Binary Search"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "875"
+}

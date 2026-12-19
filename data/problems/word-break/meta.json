@@ -1,0 +1,36 @@
+{
+  "slug": "word-break",
+  "title": "Word Break",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/word-break/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on strings",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "word-break",
+  "sourceSlug": "word-break",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/word-break",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Dynamic Programming",
+    "Trie",
+    "Memoization",
+    "Brute-Force Search"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "139"
+}

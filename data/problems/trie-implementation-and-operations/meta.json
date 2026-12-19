@@ -1,0 +1,33 @@
+{
+  "slug": "trie-implementation-and-operations",
+  "title": "Trie Implementation and Operations",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+  "difficulty": "medium",
+  "topics": [
+    "Tries"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Tries > Theory",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "implement-trie-prefix-tree",
+  "sourceSlug": "trie-implementation-and-operations",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/tries/trie-implementation",
+  "video": "https://www.youtube.com/watch?v=dBGUmUQhjaM&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp",
+  "lcTags": [
+    "Hash Table",
+    "String",
+    "Design",
+    "Trie"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "208"
+}

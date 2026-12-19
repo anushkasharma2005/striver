@@ -1,0 +1,27 @@
+{
+  "slug": "count-subsets-with-sum-k",
+  "title": "Count subsets with sum K",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on subsequences",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "count-subsets-with-sum-k",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/count-subsets-with-sum-k",
+  "video": "https://www.youtube.com/watch?v=ZHyb-A2Mte4",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

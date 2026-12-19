@@ -1,0 +1,32 @@
+{
+  "slug": "kth-element-of-2-sorted-arrays",
+  "title": "Kth element of 2 sorted arrays",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Partition Search",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "kth-element-of-2-sorted-arrays",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/kth-element-of-two-sorted-arrays",
+  "video": "https://www.youtube.com/watch?v=nv7F4PiLUzo&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=66",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

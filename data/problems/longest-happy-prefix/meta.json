@@ -1,0 +1,35 @@
+{
+  "slug": "longest-happy-prefix",
+  "title": "Longest happy prefix",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/longest-happy-prefix/",
+  "difficulty": "hard",
+  "topics": [
+    "Strings (Advanced Algo)"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Advanced Algo) > Advanced Problems (Less asked)",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "longest-happy-prefix",
+  "sourceSlug": "longest-happy-prefix",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/longest-happy-prefix",
+  "video": "",
+  "lcTags": [
+    "String",
+    "Rolling Hash",
+    "String Matching",
+    "Hash Function",
+    "Z Algorithm",
+    "Knuth–Morris–Pratt Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1392"
+}

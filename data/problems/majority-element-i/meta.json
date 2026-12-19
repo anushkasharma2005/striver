@@ -1,0 +1,40 @@
+{
+  "slug": "majority-element-i",
+  "title": "Majority Element-I",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/majority-element/",
+  "difficulty": "easy",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Arrays > Linear Scan",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "majority-element",
+  "sourceSlug": "majority-element-i",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/hashing/majority-element-n-by-2",
+  "video": "https://youtu.be/nP_ns3uSh80",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Counting",
+    "Boyer–Moore Majority Vote Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "169"
+}

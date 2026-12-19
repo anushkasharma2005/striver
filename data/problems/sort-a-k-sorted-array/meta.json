@@ -1,0 +1,27 @@
+{
+  "slug": "sort-a-k-sorted-array",
+  "title": "Sort a K-Sorted Array",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > FAQs",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "sort-a-k-sorted-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/sort-a-k-sorted-array",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

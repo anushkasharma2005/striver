@@ -1,0 +1,33 @@
+{
+  "slug": "print-all-primes-till-n",
+  "title": "Print all primes till N",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Maths",
+    "Mathematics"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Maths > Sieve of Eratosthenes",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Mathematics > Number Theory",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "print-all-primes-till-n",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/maths-and-number-theory/print-all-primes-till-n-sieve-of-eratosthenes",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

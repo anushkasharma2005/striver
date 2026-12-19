@@ -1,0 +1,31 @@
+{
+  "slug": "count-palindromic-subsequences",
+  "title": "Count Palindromic Subsequences",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/count-palindromic-subsequences/",
+  "difficulty": "hard",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on strings",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "count-palindromic-subsequences",
+  "sourceSlug": "count-palindromic-subsequences",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/count-palindromic-subsequences",
+  "video": "",
+  "lcTags": [
+    "String",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "2484"
+}

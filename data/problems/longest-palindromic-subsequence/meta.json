@@ -1,0 +1,36 @@
+{
+  "slug": "longest-palindromic-subsequence",
+  "title": "Longest palindromic subsequence",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on strings",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Sequence DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "longest-palindromic-subsequence",
+  "sourceSlug": "longest-palindromic-subsequence",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/longest-palindromic-subsequence",
+  "video": "https://youtu.be/6i_T5kkfv4A",
+  "lcTags": [
+    "String",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "516"
+}

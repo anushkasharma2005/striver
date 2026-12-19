@@ -1,0 +1,39 @@
+{
+  "slug": "largest-rectangle-in-a-histogram",
+  "title": "Largest rectangle in a histogram",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+  "difficulty": "hard",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Monotonic Stack / Queue",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "largest-rectangle-in-histogram",
+  "sourceSlug": "largest-rectangle-in-a-histogram",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/largest-rectangle-in-histogram",
+  "video": "https://youtu.be/Bzat9vgD0fs?si=DiBlLejXcr6EJoyB",
+  "lcTags": [
+    "Array",
+    "Stack",
+    "Monotonic Stack",
+    "Range Minimum/Maximum Query"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "84"
+}

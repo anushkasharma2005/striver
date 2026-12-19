@@ -1,0 +1,39 @@
+{
+  "slug": "target-sum",
+  "title": "Target sum",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/target-sum/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on subsequences",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Knapsack DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "target-sum",
+  "sourceSlug": "target-sum",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/target-sum",
+  "video": "https://www.youtube.com/watch?v=b3GD8263-PQ",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Backtracking",
+    "Knapsack Problem",
+    "0-1 Knapsack"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "494"
+}

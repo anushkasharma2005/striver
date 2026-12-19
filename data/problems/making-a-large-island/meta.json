@@ -1,0 +1,39 @@
+{
+  "slug": "making-a-large-island",
+  "title": "Making a large island",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/making-a-large-island/",
+  "difficulty": "hard",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Hard Problems II",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > DSU / MST",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "making-a-large-island",
+  "sourceSlug": "making-a-large-island",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/making-a-large-island",
+  "video": "https://youtu.be/lgiz0Oup6gM",
+  "lcTags": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "827"
+}

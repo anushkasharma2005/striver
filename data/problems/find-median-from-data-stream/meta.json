@@ -1,0 +1,39 @@
+{
+  "slug": "find-median-from-data-stream",
+  "title": "Find Median from Data Stream",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+  "difficulty": "hard",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Heaps > Heap / Priority Queue",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "find-median-from-data-stream",
+  "sourceSlug": "find-median-from-data-stream",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/find-median-data-stream",
+  "video": "",
+  "lcTags": [
+    "Two Pointers",
+    "Design",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Data Stream"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "295"
+}

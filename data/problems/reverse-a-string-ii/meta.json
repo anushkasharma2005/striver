@@ -1,0 +1,31 @@
+{
+  "slug": "reverse-a-string-ii",
+  "title": "Reverse a String II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/reverse-string/",
+  "difficulty": "easy",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Strings",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "reverse-string",
+  "sourceSlug": "reverse-a-string-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/reverse-a-character-array-in-place",
+  "video": "",
+  "lcTags": [
+    "Two Pointers",
+    "String"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "344"
+}

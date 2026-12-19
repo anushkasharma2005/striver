@@ -1,0 +1,27 @@
+{
+  "slug": "print-longest-increasing-subsequence",
+  "title": "Print Longest Increasing Subsequence",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > LIS",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "print-longest-increasing-subsequence",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/print-longest-increasing-subsequence",
+  "video": "https://youtu.be/IFfYfonAFGc",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "remove-nth-node-from-the-back-of-the-ll",
+  "title": "Remove Nth node from the back of the LL",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+  "difficulty": "medium",
+  "topics": [
+    "Linked-List",
+    "Linked List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > Logic Building",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Linked List > Fast & Slow Pointers",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "remove-nth-node-from-end-of-list",
+  "sourceSlug": "remove-nth-node-from-the-back-of-the-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/remove-the-nth-node-from-the-end-of-a-linked-list",
+  "video": "https://youtu.be/3kMKYQ2wNIU?si=DtFDnPU7z9HMz_GM",
+  "lcTags": [
+    "Linked List",
+    "Two Pointers"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "19"
+}

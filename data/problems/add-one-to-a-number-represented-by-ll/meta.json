@@ -1,0 +1,31 @@
+{
+  "slug": "add-one-to-a-number-represented-by-ll",
+  "title": "Add one to a number represented by LL",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/plus-one-linked-list/",
+  "difficulty": "medium",
+  "topics": [
+    "Linked-List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > FAQs (Medium)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "plus-one-linked-list",
+  "sourceSlug": "add-one-to-a-number-represented-by-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/add-one-to-number-linked-list",
+  "video": "https://youtu.be/aXQWhbvT3w0?si=uRgU9S4r5cVmnUy7",
+  "lcTags": [
+    "Linked List",
+    "Math"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "369"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "find-the-smallest-divisor",
+  "title": "Find the smallest divisor",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > On answers",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "find-the-smallest-divisor-given-a-threshold",
+  "sourceSlug": "find-the-smallest-divisor",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/maths-and-number-theory/find-the-smallest-divisor-given-a-threshold",
+  "video": "https://youtu.be/UvBKTVaG6U8",
+  "lcTags": [
+    "Array",
+    "Binary Search"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1283"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "shortest-distance-in-a-binary-maze",
+  "title": "Shortest Distance in a Binary Maze",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Shortest Path Algorithms",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "shortest-path-in-binary-matrix",
+  "sourceSlug": "shortest-path-with-minimum-effort",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/shortest-distance-binary-maze",
+  "video": "https://www.youtube.com/watch?v=U5Mw4eyUmw4&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=36",
+  "lcTags": [
+    "Array",
+    "Breadth-First Search",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1091"
+}

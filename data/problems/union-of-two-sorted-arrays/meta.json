@@ -1,0 +1,27 @@
+{
+  "slug": "union-of-two-sorted-arrays",
+  "title": "Union of two sorted arrays",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > Logic Building",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "union-of-two-sorted-arrays",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/union-of-two-sorted-arrays",
+  "video": "https://youtu.be/wvcQg43_V8U?t=2584",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

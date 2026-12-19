@@ -1,0 +1,27 @@
+{
+  "slug": "count-of-odd-numbers-in-array",
+  "title": "Count of odd numbers in Array",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Arrays",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "count-of-odd-numbers-in-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/odd-elements-in-an-array",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

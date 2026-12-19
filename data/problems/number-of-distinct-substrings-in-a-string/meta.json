@@ -1,0 +1,39 @@
+{
+  "slug": "number-of-distinct-substrings-in-a-string",
+  "title": "Number of distinct substrings in a string",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/number-of-distinct-substrings-in-a-string/",
+  "difficulty": "medium",
+  "topics": [
+    "Tries"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Tries > Problems",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Tries > Trie",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "number-of-distinct-substrings-in-a-string",
+  "sourceSlug": "number-of-distinct-substrings-in-a-string",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/number-of-distinct-substrings-in-a-string",
+  "video": "https://www.youtube.com/watch?v=RV0QeTyHZxo&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=4",
+  "lcTags": [
+    "String",
+    "Trie",
+    "Rolling Hash",
+    "Suffix Array",
+    "Hash Function"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1698"
+}

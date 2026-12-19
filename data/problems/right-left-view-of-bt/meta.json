@@ -1,0 +1,38 @@
+{
+  "slug": "right-left-view-of-bt",
+  "title": "Right/Left View of BT",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > FAQs",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > BFS",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "binary-tree-right-side-view",
+  "sourceSlug": "right-left-view-of-bt",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/left-and-right-views-of-a-binary-tree",
+  "video": "https://youtu.be/KV4mRzTjlAk",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "199"
+}

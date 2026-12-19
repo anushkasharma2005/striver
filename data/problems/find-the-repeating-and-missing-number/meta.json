@@ -1,0 +1,33 @@
+{
+  "slug": "find-the-repeating-and-missing-number",
+  "title": "Find the repeating and missing number",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Arrays",
+    "Bit Manipulation"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Hard)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Bit Manipulation > Bit Manipulation",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "find-the-repeating-and-missing-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/find-the-missing-and-repeating-numbers-in-an-array",
+  "video": "https://youtu.be/2D0D8HE6uak",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

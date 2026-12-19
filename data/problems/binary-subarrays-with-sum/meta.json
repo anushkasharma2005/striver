@@ -1,0 +1,39 @@
+{
+  "slug": "binary-subarrays-with-sum",
+  "title": "Binary Subarrays With Sum",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+  "difficulty": "medium",
+  "topics": [
+    "Sliding Window / 2 Pointer",
+    "Sliding Window and Two Pointers"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Sliding Window / 2 Pointer > Counting Subarrays / Substrings Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Sliding Window and Two Pointers > Counting Windows",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "binary-subarrays-with-sum",
+  "sourceSlug": "binary-subarrays-with-sum",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/binary-subarrays-with-sum",
+  "video": "https://youtu.be/XnMdNUkX6VM?si=Nyt8EveeLUg8lmty",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Sliding Window",
+    "Prefix Sum"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "930"
+}

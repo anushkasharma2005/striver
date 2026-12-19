@@ -1,0 +1,42 @@
+{
+  "slug": "path-with-minimum-effort",
+  "title": "Path with minimum effort",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/path-with-minimum-effort/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Shortest Path Algorithms",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Shortest Path",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "path-with-minimum-effort",
+  "sourceSlug": "path-with-minimum-effort",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/path-with-minimum-effort",
+  "video": "https://youtu.be/0ytpZyiZFhA",
+  "lcTags": [
+    "Array",
+    "Binary Search",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Heap (Priority Queue)",
+    "Matrix",
+    "Dijkstra's Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1631"
+}

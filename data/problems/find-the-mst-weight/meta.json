@@ -1,0 +1,38 @@
+{
+  "slug": "find-the-mst-weight",
+  "title": "Find the MST weight",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/connecting-cities-with-minimum-cost/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Minimum Spanning Tree",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > DSU / MST",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "connecting-cities-with-minimum-cost",
+  "sourceSlug": "find-the-mst-weight",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/find-the-mst-weight",
+  "video": "https://youtu.be/mJcZjjKzeqk",
+  "lcTags": [
+    "Union-Find",
+    "Graph Theory",
+    "Heap (Priority Queue)",
+    "Minimum Spanning Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1135"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "find-row-with-maximum-1-s",
+  "title": "Find row with maximum 1's",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > 2D Arrays",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "find-row-with-maximum-1's",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/multi-dimensional-arrays/find-the-row-with-maximum-1s-in-a-sorted-binary-matrix",
+  "video": "https://youtu.be/SCz-1TtYxDI",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

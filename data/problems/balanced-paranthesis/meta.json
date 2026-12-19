@@ -1,0 +1,32 @@
+{
+  "slug": "balanced-paranthesis",
+  "title": "Balanced Paranthesis",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/valid-parentheses/",
+  "difficulty": "easy",
+  "topics": [
+    "Stack / Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > Implementation",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "valid-parentheses",
+  "sourceSlug": "balanced-paranthesis",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/check-balanced-parentheses-using-a-stack",
+  "video": "https://youtu.be/xwjS0iZhw4I?si=UoyKpFn4Q3nf5h2R",
+  "lcTags": [
+    "String",
+    "Stack",
+    "Bracket Sequences"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "20"
+}

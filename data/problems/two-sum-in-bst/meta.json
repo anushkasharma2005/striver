@@ -1,0 +1,41 @@
+{
+  "slug": "two-sum-in-bst",
+  "title": "Two sum in BST",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
+  "difficulty": "easy",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > FAQs",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search Trees > Inorder Traversal",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "two-sum-iv-input-is-a-bst",
+  "sourceSlug": "two-sum-in-bst",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/two-sum-in-bst",
+  "video": "https://youtu.be/ssL3sHwPeb4",
+  "lcTags": [
+    "Hash Table",
+    "Two Pointers",
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "653"
+}

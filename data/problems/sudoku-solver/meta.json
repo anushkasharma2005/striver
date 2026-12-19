@@ -1,0 +1,41 @@
+{
+  "slug": "sudoku-solver",
+  "title": "Sudoku Solver",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/sudoku-solver/",
+  "difficulty": "hard",
+  "topics": [
+    "Recursion",
+    "Recursion and Backtracking"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > FAQs (Hard)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Recursion and Backtracking > Backtracking",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "sudoku-solver",
+  "sourceSlug": "sudoko-solver",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/sudoku-solver",
+  "video": "https://www.youtube.com/watch?v=FWAIf_EVUKE&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=58",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Backtracking",
+    "Matrix",
+    "Algorithm X",
+    "Dancing Links"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "37"
+}

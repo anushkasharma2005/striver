@@ -1,0 +1,31 @@
+{
+  "slug": "capacity-to-ship-packages-within-d-days",
+  "title": "Capacity to Ship Packages Within D Days",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > On answers",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "capacity-to-ship-packages-within-d-days",
+  "sourceSlug": "capacity-to-ship-packages-within-d-days",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/capacity-to-ship-packages-within-d-days",
+  "video": "https://youtu.be/MG-Ac4TAvTY",
+  "lcTags": [
+    "Array",
+    "Binary Search"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1011"
+}

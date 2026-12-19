@@ -1,0 +1,38 @@
+{
+  "slug": "bridges-in-graph",
+  "title": "Bridges in graph",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/critical-connections-in-a-network/",
+  "difficulty": "hard",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Additional Algorithms",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Ordering & Connectivity",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "critical-connections-in-a-network",
+  "sourceSlug": "bridges-in-graph",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/bridges-in-graph-tarjan-algorithm",
+  "video": "https://youtu.be/qrAub5z8FeA",
+  "lcTags": [
+    "Depth-First Search",
+    "Graph Theory",
+    "Biconnected Component",
+    "Bridge (Graph)"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1192"
+}

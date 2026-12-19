@@ -1,0 +1,32 @@
+{
+  "slug": "bellman-ford-algorithm",
+  "title": "Bellman ford algorithm",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Shortest Path Algorithms",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Shortest Path",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "bellman-ford-algorithm",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/bellman-ford-algorithm",
+  "video": "https://youtu.be/0vVofAhAYjc",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

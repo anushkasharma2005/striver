@@ -1,0 +1,27 @@
+{
+  "slug": "lower-bound",
+  "title": "Lower Bound",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > Fundamentals",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "lower-bound-",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/lower-bound-in-sorted-array",
+  "video": "https://youtu.be/6zhGS79oQ4k",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

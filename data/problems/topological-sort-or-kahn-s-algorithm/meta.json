@@ -1,0 +1,32 @@
+{
+  "slug": "topological-sort-or-kahn-s-algorithm",
+  "title": "Topological sort or Kahn's algorithm",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Cycles",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Ordering & Connectivity",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "topological-sort-or-kahns-algorithm",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/topological-sort-kahns-algorithm",
+  "video": "https://youtu.be/5lZ0iJMrUMk",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

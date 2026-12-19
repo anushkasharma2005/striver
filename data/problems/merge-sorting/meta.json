@@ -1,0 +1,27 @@
+{
+  "slug": "merge-sorting",
+  "title": "Merge Sorting",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Sorting"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Sorting > Algorithms",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "merge-sorting",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sorting/merge-sort-algorithm",
+  "video": "https://youtu.be/ogjf7ORKfd8",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

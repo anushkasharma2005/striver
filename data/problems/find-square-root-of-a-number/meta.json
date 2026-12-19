@@ -1,0 +1,32 @@
+{
+  "slug": "find-square-root-of-a-number",
+  "title": "Find square root of a number",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/sqrtx/",
+  "difficulty": "easy",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > On answers",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "sqrtx",
+  "sourceSlug": "find-square-root-of-a-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/square-root-of-a-number",
+  "video": "https://youtu.be/Bsv3FPUX_BA",
+  "lcTags": [
+    "Math",
+    "Binary Search",
+    "Newton's Method"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "69"
+}

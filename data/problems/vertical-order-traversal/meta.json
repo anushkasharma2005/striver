@@ -1,0 +1,40 @@
+{
+  "slug": "vertical-order-traversal",
+  "title": "Vertical Order Traversal",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+  "difficulty": "hard",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > BFS",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "vertical-order-traversal-of-a-binary-tree",
+  "sourceSlug": "vertical-order-traversal",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/vertical-order-traversal-of-a-binary-tree",
+  "video": "https://youtu.be/q_a6lpbKJdw",
+  "lcTags": [
+    "Hash Table",
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Sorting",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "987"
+}

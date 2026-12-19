@@ -1,0 +1,31 @@
+{
+  "slug": "move-zeros-to-end",
+  "title": "Move Zeros to End",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/move-zeroes/",
+  "difficulty": "easy",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > Logic Building",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "move-zeroes",
+  "sourceSlug": "move-zeros-to-end",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/move-zeros-to-the-end-of-an-array",
+  "video": "https://youtu.be/wvcQg43_V8U?t=1633",
+  "lcTags": [
+    "Array",
+    "Two Pointers"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "283"
+}

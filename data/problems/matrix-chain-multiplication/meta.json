@@ -1,0 +1,32 @@
+{
+  "slug": "matrix-chain-multiplication",
+  "title": "Matrix chain multiplication",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > MCM DP",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Partition DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "matrix-chain-multiplication",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/matrix-chain-multiplication",
+  "video": "https://youtu.be/vRVfmbCFW7Y",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "minimize-max-distance-to-gas-station",
+  "title": "Minimize Max Distance to Gas Station",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/minimize-max-distance-to-gas-station/",
+  "difficulty": "hard",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > FAQs",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "minimize-max-distance-to-gas-station",
+  "sourceSlug": "minimise-max-distance-to-gas-stations",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/minimize-maximum-distance-between-gas-stations",
+  "video": "https://www.youtube.com/watch?v=kMSBvlZ-_HA&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=21",
+  "lcTags": [
+    "Array",
+    "Binary Search"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "774"
+}

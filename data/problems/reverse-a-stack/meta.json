@@ -1,0 +1,27 @@
+{
+  "slug": "reverse-a-stack",
+  "title": "Reverse a Stack",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Recursion"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > Implementation Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "reverse-a-stack",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/reverse-a-stack",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

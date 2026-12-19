@@ -1,0 +1,37 @@
+{
+  "slug": "merge-two-sorted-arrays-without-extra-space",
+  "title": "Merge two sorted arrays without extra space",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/merge-sorted-array/",
+  "difficulty": "easy",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Hard)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Arrays > Two Pointers",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "merge-sorted-array",
+  "sourceSlug": "merge-two-sorted-arrays-without-extra-space",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/merge-two-sorted-arrays-without-extra-space",
+  "video": "https://youtu.be/n7uwj04E0I4",
+  "lcTags": [
+    "Array",
+    "Two Pointers",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "88"
+}

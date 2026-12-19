@@ -1,0 +1,27 @@
+{
+  "slug": "divisors-of-a-number",
+  "title": "Divisors of a Number",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Maths",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "divisors-of-a-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/maths-and-number-theory/count-divisors",
+  "video": "https://youtu.be/1xNbjMdbjug?t=1580",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

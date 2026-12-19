@@ -1,0 +1,27 @@
+{
+  "slug": "sum-of-array-elements-ii",
+  "title": "Sum of Array Elements II",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Recursion",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "sum-of-array-elements-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/sum-of-array-elements-ii",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

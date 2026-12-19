@@ -1,0 +1,37 @@
+{
+  "slug": "jump-game-i",
+  "title": "Jump Game - I",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/jump-game/",
+  "difficulty": "medium",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Easy",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Greedy Algorithms > Greedy",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "jump-game",
+  "sourceSlug": "jump-game---i",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/jump-game",
+  "video": "https://youtu.be/tZAa_jJ3SwQ?si=voKd7n9VTLDRRNzJ",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "55"
+}

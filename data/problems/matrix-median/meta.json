@@ -1,0 +1,37 @@
+{
+  "slug": "matrix-median",
+  "title": "Matrix Median",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/median-of-a-row-wise-sorted-matrix/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > 2D Arrays",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Search on Answer",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "median-of-a-row-wise-sorted-matrix",
+  "sourceSlug": "matrix-median",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/multi-dimensional-arrays/median-of-a-row-wise-sorted-matrix",
+  "video": "https://youtu.be/Q9wXgdxJq48?si=ScI_0uzJh7yg8nrX",
+  "lcTags": [
+    "Array",
+    "Binary Search",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "2387"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "accounts-merge",
+  "title": "Accounts merge",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/accounts-merge/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Hard Problems II",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "accounts-merge",
+  "sourceSlug": "accounts-merge",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/accounts-merge",
+  "video": "https://youtu.be/FMwpt_aQOGw",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "721"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "alien-dictionary",
+  "title": "Alien Dictionary",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/alien-dictionary/",
+  "difficulty": "hard",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Hard Problems",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Ordering & Connectivity",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "alien-dictionary",
+  "sourceSlug": "alient-dictionary",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/alien-dictionary",
+  "video": "https://youtu.be/U3N_je7tWAs",
+  "lcTags": [
+    "Array",
+    "String",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort",
+    "Directed Acyclic Graph"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "269"
+}

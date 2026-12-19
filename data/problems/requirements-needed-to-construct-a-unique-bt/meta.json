@@ -1,0 +1,27 @@
+{
+  "slug": "requirements-needed-to-construct-a-unique-bt",
+  "title": "Requirements needed to construct a unique BT",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Construction Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "requirements-needed-to-construct-a-unique-bt",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/requirements-needed-to-construct-a-unique-binary-tree",
+  "video": "https://youtu.be/9GMECGQgWrQ",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

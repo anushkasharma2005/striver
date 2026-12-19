@@ -1,0 +1,27 @@
+{
+  "slug": "factorial-of-a-given-number",
+  "title": "Factorial of a given number",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Maths",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "factorial-of-a-given-number-i",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/maths-and-number-theory/factorial-of-a-number",
+  "video": "https://www.youtube.com/watch?v=69ZCDFy-OUo&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=3",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "construct-a-bt-from-postorder-and-inorder",
+  "title": "Construct a BT from Postorder and Inorder",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Construction Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "construct-binary-tree-from-inorder-and-postorder-traversal",
+  "sourceSlug": "construct-a-bt-from-postorder-and-inorder",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/construct-a-binary-tree-from-postorder-and-inorder",
+  "video": "https://youtu.be/LgLRTaEMRVc",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Tree",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "106"
+}

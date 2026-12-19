@@ -1,0 +1,27 @@
+{
+  "slug": "count-partitions-with-given-difference",
+  "title": "Count partitions with given difference",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on subsequences",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "count-partitions-with-given-difference",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/count-partitions-with-a-given-difference",
+  "video": "https://www.youtube.com/watch?v=zoilQD1kYSg",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

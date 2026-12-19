@@ -1,0 +1,37 @@
+{
+  "slug": "find-middle-of-linked-list",
+  "title": "Find Middle of Linked List",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+  "difficulty": "easy",
+  "topics": [
+    "Linked-List",
+    "Linked List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > FAQs (Medium)",
+      "importance": "basic"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Linked List > Fast & Slow Pointers",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "middle-of-the-linked-list",
+  "sourceSlug": "find-middle-of-linked-list",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/find-middle-of-linked-list",
+  "video": "https://youtu.be/7LjQ57RqgEc?si=ir_rRDio38rhamU_",
+  "lcTags": [
+    "Linked List",
+    "Two Pointers"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "876"
+}

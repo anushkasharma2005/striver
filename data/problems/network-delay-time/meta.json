@@ -1,0 +1,35 @@
+{
+  "slug": "network-delay-time",
+  "title": "Network Delay Time",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/network-delay-time/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Shortest Path Algorithms",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "network-delay-time",
+  "sourceSlug": "network-delay-time",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/network-delay-time",
+  "video": "",
+  "lcTags": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Heap (Priority Queue)",
+    "Shortest Path",
+    "Dijkstra's Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "743"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "longest-increasing-subsequence",
+  "title": "Longest Increasing Subsequence",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > LIS",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Sequence DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "longest-increasing-subsequence",
+  "sourceSlug": "longest-increasing-subsequence",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/longest-increasing-subsequence",
+  "video": "https://youtu.be/on2hvxBXJH4",
+  "lcTags": [
+    "Array",
+    "Binary Search",
+    "Dynamic Programming",
+    "Longest Increasing Subsequence"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "300"
+}

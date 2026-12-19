@@ -1,0 +1,39 @@
+{
+  "slug": "maximum-path-sum",
+  "title": "Maximum path sum",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+  "difficulty": "hard",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Medium Problems",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > DFS / Tree DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "binary-tree-maximum-path-sum",
+  "sourceSlug": "maximum-path-sum-",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/binary-tree-maximum-path-sum",
+  "video": "https://youtu.be/WszrfSwMz58",
+  "lcTags": [
+    "Dynamic Programming",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree",
+    "DP on Trees"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "124"
+}

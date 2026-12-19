@@ -1,0 +1,32 @@
+{
+  "slug": "longest-common-substring",
+  "title": "Longest common substring",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on strings",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Sequence DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "longest-common-substring",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/longest-common-substring",
+  "video": "https://youtu.be/_wP9mWNPL5w",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

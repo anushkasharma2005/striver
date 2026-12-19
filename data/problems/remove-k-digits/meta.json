@@ -1,0 +1,39 @@
+{
+  "slug": "remove-k-digits",
+  "title": "Remove K Digits",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/remove-k-digits/",
+  "difficulty": "medium",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > Monotonic Stack",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Monotonic Stack / Queue",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "remove-k-digits",
+  "sourceSlug": "remove-k-digits",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/maths-and-number-theory/remove-k-digits",
+  "video": "https://youtu.be/jmbuRzYPGrg?si=WN387gwQ7aXWkUao",
+  "lcTags": [
+    "String",
+    "Stack",
+    "Greedy",
+    "Monotonic Stack"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "402"
+}

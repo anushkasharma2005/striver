@@ -1,0 +1,40 @@
+{
+  "slug": "count-number-of-nice-subarrays",
+  "title": "Count number of Nice subarrays",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+  "difficulty": "medium",
+  "topics": [
+    "Sliding Window / 2 Pointer",
+    "Sliding Window and Two Pointers"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Sliding Window / 2 Pointer > Counting Subarrays / Substrings Problems",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Sliding Window and Two Pointers > Counting Windows",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "count-number-of-nice-subarrays",
+  "sourceSlug": "count-number-of-nice-subarrays",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/count-nice-subarrays",
+  "video": "https://youtu.be/j_QOv9OT9Og?si=Oq5-5hyFkzVSOZpP",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Math",
+    "Sliding Window",
+    "Prefix Sum"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1248"
+}

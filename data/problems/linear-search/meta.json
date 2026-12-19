@@ -1,0 +1,27 @@
+{
+  "slug": "linear-search",
+  "title": "Linear Search",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > Fundamentals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "linear-search",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/linear-search-algorithm",
+  "video": "https://youtu.be/wvcQg43_V8U?t=2465",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

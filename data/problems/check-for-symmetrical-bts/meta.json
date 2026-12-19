@@ -1,0 +1,33 @@
+{
+  "slug": "check-for-symmetrical-bts",
+  "title": "Check for symmetrical BTs",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/symmetric-tree/",
+  "difficulty": "easy",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Medium Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "symmetric-tree",
+  "sourceSlug": "check-for-symmetrical-bts",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/symmetric-binary-tree",
+  "video": "https://www.youtube.com/watch?v=nKggNAiEpBE",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "status": "solved",
+  "starred": false,
+  "lastSolved": "2026-05-20",
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "101"
+}

@@ -1,0 +1,5 @@
+node_modules
+dist
+leetcode.config.json
+# LeetCode-owned text; re-download with `npm run lc:statements`
+data/problems/*/statement.html

@@ -1,0 +1,27 @@
+{
+  "slug": "minimum-and-maximum-in-bst",
+  "title": "Minimum and Maximum in BST",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > Theory and Basics",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "minimum-and-maximum-in-bst",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/minimum-and-maximum-in-bst",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

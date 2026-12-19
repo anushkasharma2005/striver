@@ -1,0 +1,38 @@
+{
+  "slug": "number-of-operations-to-make-network-connected",
+  "title": "Number of operations to make network connected",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Hard Problems II",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > DSU / MST",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "number-of-operations-to-make-network-connected",
+  "sourceSlug": "number-of-operations-to-make-network-connected",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/number-of-operations-to-make-network-connected",
+  "video": "https://youtu.be/FYrl7iz9_ZU",
+  "lcTags": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Graph Theory"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1319"
+}

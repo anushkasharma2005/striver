@@ -1,0 +1,38 @@
+{
+  "slug": "diameter-of-binary-tree",
+  "title": "Diameter of Binary Tree",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+  "difficulty": "easy",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Medium Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > DFS / Tree DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "diameter-of-binary-tree",
+  "sourceSlug": "diameter-of-binary-tree",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/diameter-of-a-binary-tree",
+  "video": "https://youtu.be/Rezetez59Nk",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree",
+    "DP on Trees"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "543"
+}

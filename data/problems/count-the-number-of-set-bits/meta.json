@@ -1,0 +1,31 @@
+{
+  "slug": "count-the-number-of-set-bits",
+  "title": "Count the Number of Set Bits",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/number-of-1-bits/",
+  "difficulty": "easy",
+  "topics": [
+    "Bit Manipulation"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Bit Manipulation > Bit Fundamentals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "number-of-1-bits",
+  "sourceSlug": "count-the-number-of-set-bits",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/bit-manipulation/count-set-bits-in-an-integer",
+  "video": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV",
+  "lcTags": [
+    "Divide and Conquer",
+    "Bit Manipulation"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "191"
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "surrounded-regions",
+  "title": "Surrounded Regions",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/surrounded-regions/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Traversal Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > BFS / DFS",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "surrounded-regions",
+  "sourceSlug": "surrounded-regions",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/surrounded-regions",
+  "video": "https://youtu.be/BtdgAys4yMk",
+  "lcTags": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "130"
+}

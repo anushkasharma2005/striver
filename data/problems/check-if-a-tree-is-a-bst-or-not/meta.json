@@ -1,0 +1,38 @@
+{
+  "slug": "check-if-a-tree-is-a-bst-or-not",
+  "title": "Check if a tree is a BST or not",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > Medium",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search Trees > Inorder Traversal",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "validate-binary-search-tree",
+  "sourceSlug": "check-if-a-tree-is-a-bst-or-not",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/validate-binary-search-tree",
+  "video": "https://youtu.be/f-sj7I5oXEI",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "status": "solved",
+  "starred": false,
+  "lastSolved": "2026-05-21",
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "98"
+}

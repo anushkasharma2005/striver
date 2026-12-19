@@ -1,0 +1,39 @@
+{
+  "slug": "construct-a-bt-from-preorder-and-inorder",
+  "title": "Construct a BT from Preorder and Inorder",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Construction Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > DFS / Tree DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+  "sourceSlug": "construct-a-bt-from-preorder-and-inorder",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/construct-a-binary-tree-from-preorder-and-inorder",
+  "video": "https://youtu.be/aZNaLrVebKQ",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Tree",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "105"
+}

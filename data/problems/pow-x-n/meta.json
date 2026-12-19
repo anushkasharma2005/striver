@@ -1,0 +1,31 @@
+{
+  "slug": "pow-x-n",
+  "title": "Pow(x,n)",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/powx-n/",
+  "difficulty": "medium",
+  "topics": [
+    "Recursion"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > Implementation Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "powx-n",
+  "sourceSlug": "pow(x,n)",
+  "article": "",
+  "video": "https://youtu.be/l0YC3876qxg",
+  "lcTags": [
+    "Math",
+    "Recursion"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "50"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "fruit-into-baskets",
+  "title": "Fruit Into Baskets",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/fruit-into-baskets/",
+  "difficulty": "medium",
+  "topics": [
+    "Sliding Window / 2 Pointer"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Sliding Window / 2 Pointer > Longest and Smallest Window Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "fruit-into-baskets",
+  "sourceSlug": "fruit-into-baskets",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/fruit-into-baskets",
+  "video": "https://youtu.be/e3bs0uA1NhQ?si=gR8pO62u-nJeFAXk",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Sliding Window"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [
+    {
+      "file": "sol.cpp",
+      "lang": "cpp",
+      "approach": "",
+      "time": "",
+      "space": ""
+    }
+  ],
+  "lcId": "904"
+}

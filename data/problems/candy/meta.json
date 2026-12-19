@@ -1,0 +1,36 @@
+{
+  "slug": "candy",
+  "title": "Candy",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/candy/",
+  "difficulty": "hard",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Hard",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Greedy Algorithms > Greedy",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "candy",
+  "sourceSlug": "candy",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/candy-distribution-problem",
+  "video": "https://youtu.be/IIqVFvKE6RY?si=EjmuXZJNLQLUkEd7",
+  "lcTags": [
+    "Array",
+    "Greedy"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "135"
+}

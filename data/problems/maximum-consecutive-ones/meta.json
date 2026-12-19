@@ -1,0 +1,30 @@
+{
+  "slug": "maximum-consecutive-ones",
+  "title": "Maximum Consecutive Ones",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/max-consecutive-ones/",
+  "difficulty": "easy",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > Fundamentals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "max-consecutive-ones",
+  "sourceSlug": "maximum-consecutive-ones",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/maximum-consecutive-ones-in-a-binary-array",
+  "video": "https://youtu.be/bYWLJb3vCWY?t=1124",
+  "lcTags": [
+    "Array"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "485"
+}

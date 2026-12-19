@@ -1,0 +1,34 @@
+{
+  "slug": "flatten-binary-tree-to-linked-list",
+  "title": "Flatten Binary Tree to Linked List",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > FAQs",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "flatten-binary-tree-to-linked-list",
+  "sourceSlug": "flatten-binary-tree-to-linked-list",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/flatten-binary-tree-to-linked-list",
+  "video": "https://youtu.be/sWf7k1x9XR4",
+  "lcTags": [
+    "Linked List",
+    "Stack",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "114"
+}

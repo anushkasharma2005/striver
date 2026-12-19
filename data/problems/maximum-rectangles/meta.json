@@ -1,0 +1,40 @@
+{
+  "slug": "maximum-rectangles",
+  "title": "Maximum Rectangles",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/maximal-rectangle/",
+  "difficulty": "hard",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Monotonic Stack / Queue",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "maximal-rectangle",
+  "sourceSlug": "maximum-rectangles",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/maximum-rectangles",
+  "video": "https://youtu.be/tOylVCugy9k",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Stack",
+    "Matrix",
+    "Monotonic Stack"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "85"
+}

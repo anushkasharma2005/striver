@@ -1,0 +1,32 @@
+{
+  "slug": "minimum-time-taken-to-burn-the-bt-from-a-given-node",
+  "title": "Minimum time taken to burn the BT from a given Node",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > BFS",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "minimum-time-taken-to-burn-the-bt-from-a-given-node",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/minimum-time-burn-binary-tree",
+  "video": "https://youtu.be/2r5wLmQfD6g",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

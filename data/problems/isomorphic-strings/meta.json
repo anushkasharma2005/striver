@@ -1,0 +1,31 @@
+{
+  "slug": "isomorphic-strings",
+  "title": "Isomorphic Strings",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/isomorphic-strings/",
+  "difficulty": "easy",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Strings",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "isomorphic-strings",
+  "sourceSlug": "isomorphic-string",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/isomorphic-strings",
+  "video": "",
+  "lcTags": [
+    "Hash Table",
+    "String"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "205"
+}

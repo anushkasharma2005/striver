@@ -1,0 +1,27 @@
+{
+  "slug": "recursive-bubble-sort",
+  "title": "Recursive Bubble Sort",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Sorting"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Sorting > Algorithms",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "recursive-bubble-sort",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/recursive-bubble-sort",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

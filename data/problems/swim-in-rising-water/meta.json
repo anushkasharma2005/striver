@@ -1,0 +1,38 @@
+{
+  "slug": "swim-in-rising-water",
+  "title": "Swim in Rising Water",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/swim-in-rising-water/",
+  "difficulty": "hard",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Shortest Path Algorithms",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "swim-in-rising-water",
+  "sourceSlug": "swim-in-rising-water",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/swim-in-rising-water",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Binary Search",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Minimax",
+    "Heap (Priority Queue)",
+    "Matrix",
+    "Dijkstra's Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "778"
+}

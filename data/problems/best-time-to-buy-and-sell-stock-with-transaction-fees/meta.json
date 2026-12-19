@@ -1,0 +1,37 @@
+{
+  "slug": "best-time-to-buy-and-sell-stock-with-transaction-fees",
+  "title": "Best time to buy and sell stock with transaction fees",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on stocks",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > State Transition DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+  "sourceSlug": "best-time-to-buy-and-sell-stock-with-cooldown-and-transaction-fees",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/best-time-to-buy-and-sell-stock-with-transaction-fee",
+  "video": "https://youtu.be/k4eK-vEmnKg",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "714"
+}

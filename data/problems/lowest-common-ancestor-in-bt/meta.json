@@ -1,0 +1,39 @@
+{
+  "slug": "lowest-common-ancestor-in-bt",
+  "title": "Lowest Common Ancestor in BT",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > DFS / Tree DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "lowest-common-ancestor-of-a-binary-tree",
+  "sourceSlug": "lca-in-bt",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/lowest-common-ancestor-in-a-binary-tree",
+  "video": "https://youtu.be/_-QHfMDde90",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree",
+    "Binary Lifting",
+    "Lowest Common Ancestor"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "236"
+}

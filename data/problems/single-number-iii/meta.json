@@ -1,0 +1,36 @@
+{
+  "slug": "single-number-iii",
+  "title": "Single Number - III",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/single-number-iii/",
+  "difficulty": "medium",
+  "topics": [
+    "Bit Manipulation"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Bit Manipulation > Problems",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Bit Manipulation > Bit Manipulation",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "single-number-iii",
+  "sourceSlug": "single-number---iii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/bit-manipulation/single-number-iii",
+  "video": "https://youtu.be/UA5JnV1J2sI?si=VFBRJyb3boZvx_r1",
+  "lcTags": [
+    "Array",
+    "Bit Manipulation"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "260"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "floor-and-ceil-in-sorted-array",
+  "title": "Floor and Ceil in Sorted Array",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > Logic Building",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "floor-and-ceil-in-sorted-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/floor-and-ceil-in-sorted-array",
+  "video": "https://www.youtube.com/watch?v=6zhGS79oQ4k&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=3",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

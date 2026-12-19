@@ -1,0 +1,40 @@
+{
+  "slug": "lca-in-bst",
+  "title": "LCA in BST",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > Medium",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search Trees > Inorder Traversal",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "lowest-common-ancestor-of-a-binary-search-tree",
+  "sourceSlug": "lca-in-bst",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/lowest-common-ancestor-of-a-binary-search-tree",
+  "video": "https://youtu.be/cX_kPV_foZc",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Search Tree",
+    "Binary Tree",
+    "Binary Lifting",
+    "Lowest Common Ancestor"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "235"
+}

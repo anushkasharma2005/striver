@@ -1,0 +1,36 @@
+{
+  "slug": "search-in-rotated-sorted-array-ii",
+  "title": "Search in rotated sorted array-II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > Logic Building",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Binary Search",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "search-in-rotated-sorted-array-ii",
+  "sourceSlug": "search-in-rotated-sorted-array-2",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/search-in-rotated-sorted-array-ii",
+  "video": "https://youtu.be/w2G2W8l__pc",
+  "lcTags": [
+    "Array",
+    "Binary Search"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "81"
+}

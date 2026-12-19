@@ -1,0 +1,36 @@
+{
+  "slug": "palindrome-partitioning-ii",
+  "title": "Palindrome partitioning II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/palindrome-partitioning-ii/",
+  "difficulty": "hard",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > MCM DP",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Partition DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "palindrome-partitioning-ii",
+  "sourceSlug": "palindrome-partitioning-ii-",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/palindrome-partitioning-ii-minimum-cuts",
+  "video": "https://youtu.be/_H8V5hJUGd0",
+  "lcTags": [
+    "String",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "132"
+}

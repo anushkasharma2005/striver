@@ -1,0 +1,32 @@
+{
+  "slug": "remove-outermost-parentheses",
+  "title": "Remove Outermost Parentheses",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/remove-outermost-parentheses/",
+  "difficulty": "easy",
+  "topics": [
+    "Strings (Basic and Medium)"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Basic and Medium) > Parentheses",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "remove-outermost-parentheses",
+  "sourceSlug": "remove-outermost-parentheses",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/remove-outermost-parentheses",
+  "video": "",
+  "lcTags": [
+    "String",
+    "Stack",
+    "Bracket Sequences"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1021"
+}

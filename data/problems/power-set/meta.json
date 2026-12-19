@@ -1,0 +1,38 @@
+{
+  "slug": "power-set",
+  "title": "Power Set",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/subsets/",
+  "difficulty": "medium",
+  "topics": [
+    "Recursion",
+    "Bit Manipulation"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > Implementation Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Bit Manipulation > Bit Manipulation",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "subsets",
+  "sourceSlug": "power-set",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/power-set",
+  "video": "https://www.youtube.com/watch?v=b7AYbpM5YrE&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=67",
+  "lcTags": [
+    "Array",
+    "Backtracking",
+    "Bit Manipulation"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "78"
+}

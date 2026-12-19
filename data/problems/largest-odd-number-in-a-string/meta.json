@@ -1,0 +1,32 @@
+{
+  "slug": "largest-odd-number-in-a-string",
+  "title": "Largest Odd Number in a String",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/largest-odd-number-in-string/",
+  "difficulty": "easy",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Strings",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "largest-odd-number-in-string",
+  "sourceSlug": "largest-odd-number-in-a-string",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/largest-odd-number-in-a-string",
+  "video": "",
+  "lcTags": [
+    "Math",
+    "String",
+    "Greedy"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1903"
+}

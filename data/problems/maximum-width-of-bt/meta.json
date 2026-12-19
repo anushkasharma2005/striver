@@ -1,0 +1,38 @@
+{
+  "slug": "maximum-width-of-bt",
+  "title": "Maximum Width of BT",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > BFS",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "maximum-width-of-binary-tree",
+  "sourceSlug": "maximum-width-of-bt",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/maximum-width-of-binary-tree",
+  "video": "https://youtu.be/ZbybYvcVLks",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "662"
+}

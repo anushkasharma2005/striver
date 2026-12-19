@@ -1,0 +1,37 @@
+{
+  "slug": "rotten-oranges",
+  "title": "Rotten Oranges",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/rotting-oranges/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Traversal Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > BFS / DFS",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "rotting-oranges",
+  "sourceSlug": "rotten-oranges",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/rotting-oranges",
+  "video": "https://www.youtube.com/watch?v=yf3oUhkvqA0",
+  "lcTags": [
+    "Array",
+    "Breadth-First Search",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "994"
+}

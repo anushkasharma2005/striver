@@ -1,0 +1,31 @@
+{
+  "slug": "rotate-string",
+  "title": "Rotate String",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/rotate-string/",
+  "difficulty": "easy",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Strings",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "rotate-string",
+  "sourceSlug": "rotate-string",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/rotate-string-check-for-a-valid-rotation",
+  "video": "",
+  "lcTags": [
+    "String",
+    "String Matching"
+  ],
+  "status": "solved",
+  "starred": false,
+  "lastSolved": "2026-05-03",
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "796"
+}

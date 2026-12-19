@@ -1,0 +1,32 @@
+{
+  "slug": "count-inversions",
+  "title": "Count Inversions",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Hard)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Arrays > Divide and Conquer",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "count-inversions",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sorting/count-inversions-in-an-array-using-merge-sort",
+  "video": "https://youtu.be/AseUmwVNaoY",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "check-if-there-exists-a-subsequence-with-sum-k",
+  "title": "Check if there exists a subsequence with sum K",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Recursion"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > Subsequence Pattern Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "check-if-there-exists-a-subsequence-with-sum-k",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/check-if-a-subsequence-with-sum-k",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

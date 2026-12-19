@@ -1,0 +1,32 @@
+{
+  "slug": "search-in-bst",
+  "title": "Search in BST",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+  "difficulty": "easy",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > Theory and Basics",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "search-in-a-binary-search-tree",
+  "sourceSlug": "search-in-bst",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/search-in-a-binary-search-tree",
+  "video": "https://youtu.be/KcNt6v_56cc",
+  "lcTags": [
+    "Tree",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "700"
+}

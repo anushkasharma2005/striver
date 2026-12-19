@@ -1,0 +1,27 @@
+{
+  "slug": "heap-sort",
+  "title": "Heap Sort",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > Theory and Implementation",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "heap-sort",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/heap-sort",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

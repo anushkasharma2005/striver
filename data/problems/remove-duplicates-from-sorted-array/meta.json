@@ -1,0 +1,31 @@
+{
+  "slug": "remove-duplicates-from-sorted-array",
+  "title": "Remove duplicates from sorted array",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+  "difficulty": "easy",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > Logic Building",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "remove-duplicates-from-sorted-array",
+  "sourceSlug": "remove-duplicates-from-sorted-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/remove-duplicates-from-a-sorted-array-in-place",
+  "video": "https://youtu.be/37E9ckMDdTk?t=1887",
+  "lcTags": [
+    "Array",
+    "Two Pointers"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "26"
+}

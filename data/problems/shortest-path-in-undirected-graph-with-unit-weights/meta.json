@@ -1,0 +1,32 @@
+{
+  "slug": "shortest-path-in-undirected-graph-with-unit-weights",
+  "title": "Shortest path in undirected graph with unit weights",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Hard Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Shortest Path",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "shortest-path-in-undirected-graph-with-unit-weights",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/shortest-path-in-an-unweighted-undirected-graph-using-bfs",
+  "video": "https://www.youtube.com/watch?v=C4gxoTaI71U&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=28",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

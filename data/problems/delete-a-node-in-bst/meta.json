@@ -1,0 +1,37 @@
+{
+  "slug": "delete-a-node-in-bst",
+  "title": "Delete a node in BST",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/delete-node-in-a-bst/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > Medium",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search Trees > Inorder Traversal",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "delete-node-in-a-bst",
+  "sourceSlug": "delete-a-node-in-bst",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/delete-node-in-a-bst",
+  "video": "https://youtu.be/kouxiP_H5WE",
+  "lcTags": [
+    "Tree",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "450"
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "stock-span-problem",
+  "title": "Stock span problem",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/online-stock-span/",
+  "difficulty": "medium",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > FAQs",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Monotonic Stack / Queue",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "online-stock-span",
+  "sourceSlug": "stock-span-problem",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/stock-span-problem",
+  "video": "https://youtu.be/eay-zoSRkVc?si=deNNe5i38BOAntha",
+  "lcTags": [
+    "Stack",
+    "Design",
+    "Monotonic Stack",
+    "Data Stream"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "901"
+}

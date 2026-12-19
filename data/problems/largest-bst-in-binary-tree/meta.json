@@ -1,0 +1,40 @@
+{
+  "slug": "largest-bst-in-binary-tree",
+  "title": "Largest BST in Binary Tree",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/largest-bst-subtree/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search Trees > Inorder Traversal",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "largest-bst-subtree",
+  "sourceSlug": "largest-bst-in-binary-tree",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/largest-bst-in-binary-tree",
+  "video": "https://youtu.be/X0oXMdtUDwo",
+  "lcTags": [
+    "Dynamic Programming",
+    "Tree",
+    "Depth-First Search",
+    "Binary Search Tree",
+    "Binary Tree",
+    "DP on Trees"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "333"
+}

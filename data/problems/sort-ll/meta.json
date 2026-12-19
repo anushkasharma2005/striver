@@ -1,0 +1,40 @@
+{
+  "slug": "sort-ll",
+  "title": "Sort LL",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/sort-list/",
+  "difficulty": "medium",
+  "topics": [
+    "Linked-List",
+    "Linked List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > FAQs (Hard)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Linked List > Reversal & Rewiring",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "sort-list",
+  "sourceSlug": "sort-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/sort-a-linked-list-using-merge-sort",
+  "video": "https://youtu.be/8ocB7a_c-Cc?si=Gv-Y8q8-WyARoV35",
+  "lcTags": [
+    "Linked List",
+    "Two Pointers",
+    "Divide and Conquer",
+    "Sorting",
+    "Merge Sort"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "148"
+}

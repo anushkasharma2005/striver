@@ -1,0 +1,39 @@
+{
+  "slug": "lru-cache",
+  "title": "LRU Cache",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/lru-cache/",
+  "difficulty": "medium",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Data Structure Design",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "lru-cache",
+  "sourceSlug": "lru-cache",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/lru-cache",
+  "video": "https://www.youtube.com/watch?v=z9bJUPxzFOw",
+  "lcTags": [
+    "Hash Table",
+    "Linked List",
+    "Design",
+    "Doubly-Linked List"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "146"
+}

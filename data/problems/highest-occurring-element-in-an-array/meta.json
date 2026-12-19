@@ -1,0 +1,35 @@
+{
+  "slug": "highest-occurring-element-in-an-array",
+  "title": "Highest Occurring Element in an Array",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/frequency-of-the-most-frequent-element/",
+  "difficulty": "medium",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Hashing",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "frequency-of-the-most-frequent-element",
+  "sourceSlug": "highest-occurring-element-in-an-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/hashing/highest-freq-element",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Binary Search",
+    "Greedy",
+    "Sliding Window",
+    "Sorting",
+    "Prefix Sum"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1838"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "second-largest-element",
+  "title": "Second Largest Element",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > Fundamentals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "second-largest-element",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/second-largest-element",
+  "video": "https://youtu.be/37E9ckMDdTk?t=810",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "jump-game-ii",
+  "title": "Jump Game II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/jump-game-ii/",
+  "difficulty": "medium",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Hard",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "jump-game-ii",
+  "sourceSlug": "jump-game-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/jump-game-ii-minimum-jumps",
+  "video": "https://youtu.be/7SBVnw7GSTk?si=9uUouBELh9K3m2jZ",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "45"
+}

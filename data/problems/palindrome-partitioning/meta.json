@@ -1,0 +1,38 @@
+{
+  "slug": "palindrome-partitioning",
+  "title": "Palindrome partitioning",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/palindrome-partitioning/",
+  "difficulty": "medium",
+  "topics": [
+    "Recursion",
+    "Recursion and Backtracking"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > FAQs (Hard)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Recursion and Backtracking > Subsets & Combinations",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "palindrome-partitioning",
+  "sourceSlug": "palindrome-partitioning",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/palindromic-partitioning",
+  "video": "https://youtu.be/_H8V5hJUGd0",
+  "lcTags": [
+    "String",
+    "Dynamic Programming",
+    "Backtracking"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "131"
+}

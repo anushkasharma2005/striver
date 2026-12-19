@@ -1,0 +1,38 @@
+{
+  "slug": "letter-combinations-of-a-phone-number",
+  "title": "Letter Combinations of a Phone Number",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+  "difficulty": "medium",
+  "topics": [
+    "Recursion",
+    "Recursion and Backtracking"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > Hard",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Recursion and Backtracking > Subsets & Combinations",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "letter-combinations-of-a-phone-number",
+  "sourceSlug": "letter-combinations-of-a-phone-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/letter-combinations-of-a-phone-number",
+  "video": "",
+  "lcTags": [
+    "Hash Table",
+    "String",
+    "Backtracking"
+  ],
+  "status": "solved",
+  "starred": false,
+  "lastSolved": "2026-06-22",
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "17"
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "sum-of-subarray-minimums",
+  "title": "Sum of Subarray Minimums",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+  "difficulty": "medium",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > Monotonic Stack",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Monotonic Stack / Queue",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "sum-of-subarray-minimums",
+  "sourceSlug": "sum-of-subarray-minimums",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/sum-of-subarray-minimums",
+  "video": "https://youtu.be/v0e8p9JCgRc?si=XAU7ekECgS5nboRw",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Stack",
+    "Monotonic Stack"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "907"
+}

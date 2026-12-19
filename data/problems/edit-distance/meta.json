@@ -1,0 +1,36 @@
+{
+  "slug": "edit-distance",
+  "title": "Edit distance",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/edit-distance/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on strings",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Sequence DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "edit-distance",
+  "sourceSlug": "edit-distance",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/edit-distance",
+  "video": "https://youtu.be/fJaKO8FbDdo",
+  "lcTags": [
+    "String",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "72"
+}

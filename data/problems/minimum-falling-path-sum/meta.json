@@ -1,0 +1,32 @@
+{
+  "slug": "minimum-falling-path-sum",
+  "title": "Minimum Falling Path Sum",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/minimum-falling-path-sum/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on grids",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "minimum-falling-path-sum",
+  "sourceSlug": "minimum-falling-path-sum",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/minimum-falling-path-sum",
+  "video": "https://youtu.be/_rgTlyky1uQ",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "931"
+}

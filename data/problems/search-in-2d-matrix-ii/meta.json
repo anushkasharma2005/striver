@@ -1,0 +1,38 @@
+{
+  "slug": "search-in-2d-matrix-ii",
+  "title": "Search in 2D matrix - II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > 2D Arrays",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Binary Search",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "search-a-2d-matrix-ii",
+  "sourceSlug": "search-in-2d-matrix-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/multi-dimensional-arrays/search-in-a-row-and-column-wise-sorted-matrix",
+  "video": "https://youtu.be/9ZbB397jU4k",
+  "lcTags": [
+    "Array",
+    "Binary Search",
+    "Divide and Conquer",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "240"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "minimum-number-of-bracket-reversals-to-make-an-expression-balanced",
+  "title": "Minimum number of bracket reversals to make an expression balanced",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/",
+  "difficulty": "medium",
+  "topics": [
+    "Strings (Advanced Algo)"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Advanced Algo) > Medium Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "minimum-add-to-make-parentheses-valid",
+  "sourceSlug": "minimum-number-of-bracket-reversals-to-make-an-expression-balanced",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/minimum-number-of-bracket-reversals-to-make-an-expression-balanced",
+  "video": "",
+  "lcTags": [
+    "String",
+    "Stack",
+    "Greedy",
+    "Bracket Sequences"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "921"
+}

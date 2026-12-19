@@ -1,0 +1,35 @@
+{
+  "slug": "longest-string-chain",
+  "title": "Longest String Chain",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/longest-string-chain/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > LIS",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "longest-string-chain",
+  "sourceSlug": "longest-string-chain",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/longest-string-chain",
+  "video": "https://youtu.be/YY8iBaYcc4g",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Two Pointers",
+    "String",
+    "Dynamic Programming",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1048"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "cherry-pickup-ii",
+  "title": "Cherry pickup II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/cherry-pickup-ii/",
+  "difficulty": "hard",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on grids",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "cherry-pickup-ii",
+  "sourceSlug": "cherry-pickup-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/cherry-pickup-ii",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1463"
+}

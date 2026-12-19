@@ -1,0 +1,27 @@
+{
+  "slug": "check-if-the-array-is-sorted-i",
+  "title": "Check if the Array is Sorted I",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Arrays",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "check-if-the-array-is-sorted-i",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/check-if-an-array-is-sorted-in-ascending-order",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

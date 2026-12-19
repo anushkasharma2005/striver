@@ -1,0 +1,27 @@
+{
+  "slug": "frog-jump",
+  "title": "Frog Jump",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > 1D DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "frog-jump",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/frog-jump-minimum-energy",
+  "video": "https://www.youtube.com/watch?v=EgG3jsGoPvQ",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "pascal-s-triangle-ii",
+  "title": "Pascal's Triangle II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/pascals-triangle-ii/",
+  "difficulty": "easy",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "pascals-triangle-ii",
+  "sourceSlug": "pascals-triangle-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/multi-dimensional-arrays/pascal-triangle-ii",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "119"
+}

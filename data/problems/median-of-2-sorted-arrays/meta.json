@@ -1,0 +1,37 @@
+{
+  "slug": "median-of-2-sorted-arrays",
+  "title": "Median of 2 sorted arrays",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+  "difficulty": "hard",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Partition Search",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "median-of-two-sorted-arrays",
+  "sourceSlug": "median-of-2-sorted-arrays",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/median-of-2-sorted-arrays",
+  "video": "https://www.youtube.com/watch?v=NTop3VTjmxk&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=65",
+  "lcTags": [
+    "Array",
+    "Binary Search",
+    "Divide and Conquer"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "4"
+}

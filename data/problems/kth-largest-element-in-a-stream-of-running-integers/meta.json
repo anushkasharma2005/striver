@@ -1,0 +1,35 @@
+{
+  "slug": "kth-largest-element-in-a-stream-of-running-integers",
+  "title": "Kth largest element in a stream of running integers",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+  "difficulty": "easy",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > FAQs",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "kth-largest-element-in-a-stream",
+  "sourceSlug": "kth-largest-element-in-a-stream-of-running-integers",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/kth-largest-element-stream",
+  "video": "",
+  "lcTags": [
+    "Tree",
+    "Design",
+    "Binary Search Tree",
+    "Heap (Priority Queue)",
+    "Binary Tree",
+    "Data Stream"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "703"
+}

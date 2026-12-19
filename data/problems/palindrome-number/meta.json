@@ -1,0 +1,30 @@
+{
+  "slug": "palindrome-number",
+  "title": "Palindrome Number",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/palindrome-number/",
+  "difficulty": "easy",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Maths",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "palindrome-number",
+  "sourceSlug": "palindrome-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/check-whether-a-number-is-a-palindrome",
+  "video": "https://youtu.be/1xNbjMdbjug?t=1230",
+  "lcTags": [
+    "Math"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "9"
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "string-to-integer-atoi",
+  "title": "String to Integer (atoi)",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/string-to-integer-atoi/",
+  "difficulty": "medium",
+  "topics": [
+    "Strings (Basic and Medium)"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Basic and Medium) > String Conversions",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "string-to-integer-atoi",
+  "sourceSlug": "string-to-integer-atoi",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/string-to-integer-atoi",
+  "video": "",
+  "lcTags": [
+    "String"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "8"
+}

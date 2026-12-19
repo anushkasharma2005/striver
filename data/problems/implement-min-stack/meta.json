@@ -1,0 +1,37 @@
+{
+  "slug": "implement-min-stack",
+  "title": "Implement Min Stack",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/min-stack/",
+  "difficulty": "medium",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > FAQs",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Data Structure Design",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "min-stack",
+  "sourceSlug": "implement-min-stack",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/implement-min-stack",
+  "video": "https://youtu.be/NdDIaH91P0g?si=4_Jbsq5trFvfSdUY",
+  "lcTags": [
+    "Stack",
+    "Design"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "155"
+}

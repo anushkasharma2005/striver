@@ -1,0 +1,33 @@
+{
+  "slug": "connected-components",
+  "title": "Connected Components",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Theory and traversals",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "number-of-connected-components-in-an-undirected-graph",
+  "sourceSlug": "connected-components",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/connected-components",
+  "video": "",
+  "lcTags": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Graph Theory"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "323"
+}

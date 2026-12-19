@@ -1,0 +1,32 @@
+{
+  "slug": "disjoint-set",
+  "title": "Disjoint Set",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Minimum Spanning Tree",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > DSU / MST",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "disjoint-set-",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/disjoint-set-union",
+  "video": "https://youtu.be/aBxjDBC4M1U",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

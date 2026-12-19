@@ -1,0 +1,32 @@
+{
+  "slug": "zig-zag-or-spiral-traversal",
+  "title": "Zig Zag or Spiral Traversal",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > FAQs",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "binary-tree-zigzag-level-order-traversal",
+  "sourceSlug": "zig-zag-or-spiral-traversal",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/zig-zag-or-spiral-traversal",
+  "video": "https://youtu.be/3OXWEdlIGl4",
+  "lcTags": [
+    "Tree",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "103"
+}

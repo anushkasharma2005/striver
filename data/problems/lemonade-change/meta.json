@@ -1,0 +1,31 @@
+{
+  "slug": "lemonade-change",
+  "title": "Lemonade Change",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/lemonade-change/",
+  "difficulty": "easy",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Easy",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "lemonade-change",
+  "sourceSlug": "lemonade-change",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/lemonade-change",
+  "video": "https://youtu.be/n_tmibEhO6Q?si=q1NW8MfPy0QU6fIl",
+  "lcTags": [
+    "Array",
+    "Greedy"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "860"
+}

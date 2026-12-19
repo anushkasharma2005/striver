@@ -1,0 +1,37 @@
+{
+  "slug": "longest-subarray-with-sum-k",
+  "title": "Longest subarray with sum K",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/",
+  "difficulty": "medium",
+  "topics": [
+    "Hashing"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Hashing > FAQs",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Hashing > Hashing & Prefix Sums",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "maximum-size-subarray-sum-equals-k",
+  "sourceSlug": "longest-subarray-with-sum-k",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/longest-subarray-with-sum-k",
+  "video": "https://youtu.be/frf7qxiN2qU",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Prefix Sum"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "325"
+}

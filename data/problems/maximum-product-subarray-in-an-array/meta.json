@@ -1,0 +1,36 @@
+{
+  "slug": "maximum-product-subarray-in-an-array",
+  "title": "Maximum Product Subarray in an Array",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/maximum-product-subarray/",
+  "difficulty": "medium",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Hard)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Arrays > Linear Scan",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "maximum-product-subarray",
+  "sourceSlug": "maximum-product-subarray-in-an-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/maximum-product-subarray",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "152"
+}

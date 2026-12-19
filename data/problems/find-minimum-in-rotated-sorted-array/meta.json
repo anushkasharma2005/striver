@@ -1,0 +1,36 @@
+{
+  "slug": "find-minimum-in-rotated-sorted-array",
+  "title": "Find minimum in Rotated Sorted Array",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > Logic Building",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Binary Search",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "find-minimum-in-rotated-sorted-array",
+  "sourceSlug": "find-minimum-in-rotated-sorted-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/find-minimum-in-rotated-sorted-array",
+  "video": "https://youtu.be/nhEMDKMB44g",
+  "lcTags": [
+    "Array",
+    "Binary Search"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "153"
+}

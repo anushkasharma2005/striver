@@ -1,0 +1,38 @@
+{
+  "slug": "add-two-numbers-in-linked-list",
+  "title": "Add two numbers in Linked List",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/add-two-numbers/",
+  "difficulty": "medium",
+  "topics": [
+    "Linked-List",
+    "Linked List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > Logic Building",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Linked List > Reversal & Rewiring",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "add-two-numbers",
+  "sourceSlug": "add-two-numbers-in-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/add-two-numbers-linked-lists-reverse-order",
+  "video": "https://www.youtube.com/watch?v=LBVsXSMOIk4&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=32",
+  "lcTags": [
+    "Linked List",
+    "Math",
+    "Recursion"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "2"
+}

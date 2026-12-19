@@ -1,0 +1,32 @@
+{
+  "slug": "articulation-point-in-graph",
+  "title": "Articulation point in graph",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Additional Algorithms",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Ordering & Connectivity",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "articulation-point-in-graph",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/articulation-points-in-graph",
+  "video": "https://youtu.be/j1QDfU21iZk",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

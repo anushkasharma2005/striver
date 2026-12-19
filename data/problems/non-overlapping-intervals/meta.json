@@ -1,0 +1,38 @@
+{
+  "slug": "non-overlapping-intervals",
+  "title": "Non-overlapping Intervals",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+  "difficulty": "medium",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Scheduling and Interval Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Greedy Algorithms > Intervals & Scheduling",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "non-overlapping-intervals",
+  "sourceSlug": "non-overlapping-intervals",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/non-overlapping-intervals",
+  "video": "https://youtu.be/HDHQ8lAWakY?si=JVtLqboGdpUTOVjf",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Greedy",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "435"
+}

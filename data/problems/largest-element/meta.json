@@ -1,0 +1,27 @@
+{
+  "slug": "largest-element",
+  "title": "Largest Element",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > Fundamentals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "largest-element",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/find-the-largest-element-in-an-array",
+  "video": "https://youtu.be/37E9ckMDdTk?t=526",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

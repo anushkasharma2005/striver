@@ -1,0 +1,27 @@
+{
+  "slug": "convert-array-to-doubly-linked-list",
+  "title": "Convert Array to Doubly Linked List",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Linked-List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > Fundamentals (Doubly LL)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "convert-array-to-dll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/convert-an-array-to-a-doubly-linked-list",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

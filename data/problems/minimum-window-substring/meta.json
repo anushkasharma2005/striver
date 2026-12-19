@@ -1,0 +1,38 @@
+{
+  "slug": "minimum-window-substring",
+  "title": "Minimum Window Substring",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/minimum-window-substring/",
+  "difficulty": "hard",
+  "topics": [
+    "Sliding Window / 2 Pointer",
+    "Sliding Window and Two Pointers"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Sliding Window / 2 Pointer > Longest and Smallest Window Problems",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Sliding Window and Two Pointers > Sliding Window",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "minimum-window-substring",
+  "sourceSlug": "minimum-window-substring-",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/minimum-window-substring",
+  "video": "https://youtu.be/WJaij9ffOIY?si=-xnsWIH84zWU0ICd",
+  "lcTags": [
+    "Hash Table",
+    "String",
+    "Sliding Window"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "76"
+}

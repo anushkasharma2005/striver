@@ -1,0 +1,42 @@
+{
+  "slug": "number-of-distinct-islands",
+  "title": "Number of distinct islands",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/number-of-distinct-islands/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Traversal Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > BFS / DFS",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "number-of-distinct-islands",
+  "sourceSlug": "number-of-distinct-islands",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/number-of-distinct-islands",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Sorting",
+    "Matrix",
+    "Hash Function"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "694"
+}

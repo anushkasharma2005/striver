@@ -1,0 +1,33 @@
+{
+  "slug": "largest-divisible-subset",
+  "title": "Largest Divisible Subset",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/largest-divisible-subset/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > LIS",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "largest-divisible-subset",
+  "sourceSlug": "largest-divisible-subset",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/largest-divisible-subset",
+  "video": "https://youtu.be/gDuZwBW9VvM",
+  "lcTags": [
+    "Array",
+    "Math",
+    "Dynamic Programming",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "368"
+}

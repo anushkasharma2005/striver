@@ -1,0 +1,31 @@
+{
+  "slug": "burst-balloons",
+  "title": "Burst balloons",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/burst-balloons/",
+  "difficulty": "hard",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > MCM DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "burst-balloons",
+  "sourceSlug": "burst-balloons",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/burst-balloons",
+  "video": "https://youtu.be/Yz4LlDSlkns",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "312"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "serialize-and-de-serialize-bt",
+  "title": "Serialize and De-serialize BT",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+  "difficulty": "hard",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Construction Problems",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > DFS / Tree DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "serialize-and-deserialize-binary-tree",
+  "sourceSlug": "serialize-and-de-serialize-bt",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/serialize-and-deserialize-a-binary-tree",
+  "video": "https://youtu.be/-YbXySKJsX8",
+  "lcTags": [
+    "String",
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Design",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "297"
+}

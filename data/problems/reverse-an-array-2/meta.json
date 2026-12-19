@@ -1,0 +1,27 @@
+{
+  "slug": "reverse-an-array-2",
+  "title": "Reverse an array 2",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Recursion",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "reverse-an-array-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/reversing-an-array-using-recursion",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

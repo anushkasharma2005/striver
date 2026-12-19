@@ -1,0 +1,32 @@
+{
+  "slug": "implement-queue-using-stack",
+  "title": "Implement Queue using Stack",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/implement-queue-using-stacks/",
+  "difficulty": "easy",
+  "topics": [
+    "Stack / Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > Implementation",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "implement-queue-using-stacks",
+  "sourceSlug": "implement-queue-using-stack",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/implement-a-queue-using-stacks",
+  "video": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w",
+  "lcTags": [
+    "Stack",
+    "Design",
+    "Queue"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "232"
+}

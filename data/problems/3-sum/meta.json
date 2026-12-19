@@ -1,0 +1,37 @@
+{
+  "slug": "3-sum",
+  "title": "3 Sum",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/3sum/",
+  "difficulty": "medium",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Arrays > Two Pointers",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "3sum",
+  "sourceSlug": "3-sum",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/3sum",
+  "video": "https://youtu.be/DhFh8Kw7ymk",
+  "lcTags": [
+    "Array",
+    "Two Pointers",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "15"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "minimum-window-subsequence",
+  "title": "Minimum Window Subsequence",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/minimum-window-subsequence/",
+  "difficulty": "hard",
+  "topics": [
+    "Sliding Window / 2 Pointer"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Sliding Window / 2 Pointer > Longest and Smallest Window Problems",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "minimum-window-subsequence",
+  "sourceSlug": "minimum-window-subsequence",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/minimum-window-subsequence",
+  "video": "",
+  "lcTags": [
+    "String",
+    "Dynamic Programming",
+    "Sliding Window"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "727"
+}

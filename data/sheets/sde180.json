@@ -1,0 +1,2508 @@
+[
+ {
+  "title": "Majority Element-I",
+  "slug": "majority-element-i",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Linear Scan"
+  ],
+  "leetcode": "https://leetcode.com/problems/majority-element/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/hashing/majority-element-n-by-2",
+  "video": "https://youtu.be/nP_ns3uSh80",
+  "importance": "core"
+ },
+ {
+  "title": "Kadane's Algorithm",
+  "slug": "kadane's-algorithm",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Linear Scan"
+  ],
+  "leetcode": "https://leetcode.com/problems/maximum-subarray/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/kadanes-algorithm",
+  "video": "https://youtu.be/AHZpyENo7k4",
+  "importance": "core"
+ },
+ {
+  "title": "Majority Element-II",
+  "slug": "majority-element-ii",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Linear Scan"
+  ],
+  "leetcode": "https://leetcode.com/problems/majority-element-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/hashing/majority-element-ii-n-by-3",
+  "video": "https://youtu.be/vwZj1K0e9U8",
+  "importance": "core"
+ },
+ {
+  "title": "Maximum Product Subarray in an Array",
+  "slug": "maximum-product-subarray-in-an-array",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Linear Scan"
+  ],
+  "leetcode": "https://leetcode.com/problems/maximum-product-subarray/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/maximum-product-subarray",
+  "video": "",
+  "importance": "core"
+ },
+ {
+  "title": "Sort an array of 0's 1's and 2's",
+  "slug": "sort-an-array-of-0's-1's-and-2's",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Two Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/sort-colors/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/sort-array-0s-1s-2s",
+  "video": "https://youtu.be/tp8JIuCXBaU",
+  "importance": "core"
+ },
+ {
+  "title": "3 Sum",
+  "slug": "3-sum",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Two Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/3sum/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/3sum",
+  "video": "https://youtu.be/DhFh8Kw7ymk",
+  "importance": "core"
+ },
+ {
+  "title": "Next Permutation",
+  "slug": "next-permutation",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Two Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/next-permutation/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/recursion-and-backtracking/next-permutation",
+  "video": "https://youtu.be/JDOXKqF60RQ",
+  "importance": "core"
+ },
+ {
+  "title": "4 Sum",
+  "slug": "4-sum",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Two Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/4sum/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/4sum",
+  "video": "https://youtu.be/eD95WRfh81c",
+  "importance": "pro"
+ },
+ {
+  "title": "Merge two sorted arrays without extra space",
+  "slug": "merge-two-sorted-arrays-without-extra-space",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Two Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/merge-sorted-array/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/merge-two-sorted-arrays-without-extra-space",
+  "video": "https://youtu.be/n7uwj04E0I4",
+  "importance": "core"
+ },
+ {
+  "title": "Trapping Rainwater",
+  "slug": "trapping-rainwater",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Two Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/trapping-rain-water/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/trapping-rain-water",
+  "video": "https://youtu.be/1_5VuquLbXg?si=NFG6df318_6OtGvg",
+  "importance": "pro"
+ },
+ {
+  "title": "Count Inversions",
+  "slug": "count-inversions",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Divide and Conquer"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sorting/count-inversions-in-an-array-using-merge-sort",
+  "video": "https://youtu.be/AseUmwVNaoY",
+  "importance": "pro"
+ },
+ {
+  "title": "Reverse Pairs",
+  "slug": "reverse-pairs",
+  "kind": "practice",
+  "path": [
+   "Arrays",
+   "Divide and Conquer"
+  ],
+  "leetcode": "https://leetcode.com/problems/reverse-pairs/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sorting/count-reverse-pairs",
+  "video": "https://youtu.be/0e4bZaP3MDI",
+  "importance": "pro"
+ },
+ {
+  "title": "Two Sum",
+  "slug": "two-sum",
+  "kind": "practice",
+  "path": [
+   "Hashing",
+   "Hashing & Prefix Sums"
+  ],
+  "leetcode": "https://leetcode.com/problems/two-sum/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/hashing/two-sum",
+  "video": "https://youtu.be/UXDSeD9mN-k",
+  "importance": "basic"
+ },
+ {
+  "title": "Longest Consecutive Sequence in an Array",
+  "slug": "longest-consecutive-sequence-in-an-array",
+  "kind": "practice",
+  "path": [
+   "Hashing",
+   "Hashing & Prefix Sums"
+  ],
+  "leetcode": "https://leetcode.com/problems/longest-consecutive-sequence/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/hashing/longest-consecutive-sequence-in-an-array",
+  "video": "https://youtu.be/oO5uLE7EUlM",
+  "importance": "core"
+ },
+ {
+  "title": "Longest subarray with sum K",
+  "slug": "longest-subarray-with-sum-k",
+  "kind": "practice",
+  "path": [
+   "Hashing",
+   "Hashing & Prefix Sums"
+  ],
+  "leetcode": "https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/longest-subarray-with-sum-k",
+  "video": "https://youtu.be/frf7qxiN2qU",
+  "importance": "core"
+ },
+ {
+  "title": "Count subarrays with given sum",
+  "slug": "count-subarrays-with-given-sum",
+  "kind": "practice",
+  "path": [
+   "Hashing",
+   "Hashing & Prefix Sums"
+  ],
+  "leetcode": "https://leetcode.com/problems/subarray-sum-equals-k/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/count-subarrays-with-given-sum",
+  "video": "https://www.youtube.com/watch?v=xvNwoz-ufXA&list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz&index=32",
+  "importance": "core"
+ },
+ {
+  "title": "Count subarrays with given xor K",
+  "slug": "count-subarrays-with-given-xor-k",
+  "kind": "practice",
+  "path": [
+   "Hashing",
+   "Hashing & Prefix Sums"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/count-subarrays-with-a-given-xor-k",
+  "video": "https://youtu.be/eZr-6p0B7ME",
+  "importance": "pro"
+ },
+ {
+  "title": "Find peak element",
+  "slug": "find-peak-element",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Binary Search"
+  ],
+  "leetcode": "https://leetcode.com/problems/find-peak-element/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/find-a-peak-element-in-an-array",
+  "video": "https://youtu.be/cXxmbemS6XM",
+  "importance": "core"
+ },
+ {
+  "title": "Find minimum in Rotated Sorted Array",
+  "slug": "find-minimum-in-rotated-sorted-array",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Binary Search"
+  ],
+  "leetcode": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search/find-minimum-in-rotated-sorted-array",
+  "video": "https://youtu.be/nhEMDKMB44g",
+  "importance": "core"
+ },
+ {
+  "title": "Search in rotated sorted array-II",
+  "slug": "search-in-rotated-sorted-array-2",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Binary Search"
+  ],
+  "leetcode": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search/search-in-rotated-sorted-array-ii",
+  "video": "https://youtu.be/w2G2W8l__pc",
+  "importance": "core"
+ },
+ {
+  "title": "Single element in sorted array",
+  "slug": "single-element-in-sorted-array",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Binary Search"
+  ],
+  "leetcode": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/single-element-in-a-sorted-array",
+  "video": "https://youtu.be/AZOmHuHadxQ",
+  "importance": "core"
+ },
+ {
+  "title": "Search in 2D matrix - II",
+  "slug": "search-in-2d-matrix-ii",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Binary Search"
+  ],
+  "leetcode": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/multi-dimensional-arrays/search-in-a-row-and-column-wise-sorted-matrix",
+  "video": "https://youtu.be/9ZbB397jU4k",
+  "importance": "core"
+ },
+ {
+  "title": "Find Peak Element - II",
+  "slug": "find-peak-element-ii",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Binary Search"
+  ],
+  "leetcode": "https://leetcode.com/problems/find-a-peak-element-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search/find-peak-element-2d-matrix",
+  "video": "https://youtu.be/nGGp5XBzC4g?si=WCop5C6Azj5gAELH",
+  "importance": "core"
+ },
+ {
+  "title": "Find Nth root of a number",
+  "slug": "find-nth-root-of-a-number",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Search on Answer"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search/nth-root-of-a-number",
+  "video": "https://www.youtube.com/watch?v=WjpswYrS2nY&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=62",
+  "importance": "core"
+ },
+ {
+  "title": "Koko eating bananas",
+  "slug": "koko-eating-bananas",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Search on Answer"
+  ],
+  "leetcode": "https://leetcode.com/problems/koko-eating-bananas/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search/koko-eating-bananas",
+  "video": "https://youtu.be/qyfekrNni90",
+  "importance": "pro"
+ },
+ {
+  "title": "Aggressive Cows",
+  "slug": "aggressive-cows",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Search on Answer"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search/aggressive-cows",
+  "video": "https://youtu.be/R_Mfw4ew-Vo",
+  "importance": "pro"
+ },
+ {
+  "title": "Book Allocation Problem",
+  "slug": "book-allocation-problem",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Search on Answer"
+  ],
+  "leetcode": "https://leetcode.com/problems/split-array-largest-sum/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search/book-allocation-problem",
+  "video": "https://www.youtube.com/watch?v=gYmWHvRHu-s&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=69",
+  "importance": "pro"
+ },
+ {
+  "title": "Matrix Median",
+  "slug": "matrix-median",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Search on Answer"
+  ],
+  "leetcode": "https://leetcode.com/problems/median-of-a-row-wise-sorted-matrix/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/multi-dimensional-arrays/median-of-a-row-wise-sorted-matrix",
+  "video": "https://youtu.be/Q9wXgdxJq48?si=ScI_0uzJh7yg8nrX",
+  "importance": "pro"
+ },
+ {
+  "title": "Kth element of 2 sorted arrays",
+  "slug": "kth-element-of-2-sorted-arrays",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Partition Search"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/kth-element-of-two-sorted-arrays",
+  "video": "https://www.youtube.com/watch?v=nv7F4PiLUzo&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=66",
+  "importance": "pro"
+ },
+ {
+  "title": "Median of 2 sorted arrays",
+  "slug": "median-of-2-sorted-arrays",
+  "kind": "practice",
+  "path": [
+   "Binary Search",
+   "Partition Search"
+  ],
+  "leetcode": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/median-of-2-sorted-arrays",
+  "video": "https://www.youtube.com/watch?v=NTop3VTjmxk&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=65",
+  "importance": "pro"
+ },
+ {
+  "title": "Longest Substring Without Repeating Characters",
+  "slug": "longest-substring-without-repeating-characters",
+  "kind": "practice",
+  "path": [
+   "Sliding Window and Two Pointers",
+   "Sliding Window"
+  ],
+  "leetcode": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/longest-substring-without-repeating-characters",
+  "video": "https://youtu.be/-zSxTJkcdAo?si=I2zfR-vlDMg0zU9z",
+  "importance": "core"
+ },
+ {
+  "title": "Maximum Points You Can Obtain from Cards ",
+  "slug": "maximum-points-you-can-obtain-from-cards-",
+  "kind": "practice",
+  "path": [
+   "Sliding Window and Two Pointers",
+   "Sliding Window"
+  ],
+  "leetcode": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/maximum-points-you-can-obtain-from-cards",
+  "video": "https://youtu.be/pBWCOCS636U?si=-X64rY67noxvOwrG",
+  "importance": "core"
+ },
+ {
+  "title": " Max Consecutive Ones III",
+  "slug": "max-consecutive-ones-iii",
+  "kind": "practice",
+  "path": [
+   "Sliding Window and Two Pointers",
+   "Sliding Window"
+  ],
+  "leetcode": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/max-consecutive-ones-iii",
+  "video": "https://youtu.be/3E4JBHSLpYk?si=SoOW64pP6otEKxBw",
+  "importance": "core"
+ },
+ {
+  "title": "Longest Repeating Character Replacement",
+  "slug": "longest-repeating-character-replacement",
+  "kind": "practice",
+  "path": [
+   "Sliding Window and Two Pointers",
+   "Sliding Window"
+  ],
+  "leetcode": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/strings/longest-repeating-character-replacement",
+  "video": "https://youtu.be/_eNhaDCr6P0?si=pBWcEjozF5poom0p",
+  "importance": "pro"
+ },
+ {
+  "title": "Longest Substring With At Most K Distinct Characters",
+  "slug": "longest-substring-with-at-most-k-distinct-characters",
+  "kind": "practice",
+  "path": [
+   "Sliding Window and Two Pointers",
+   "Sliding Window"
+  ],
+  "leetcode": "https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/longest-substring-with-at-most-k-distinct-characters",
+  "video": "https://youtu.be/teM9ZsVRQyc?si=Kh0_u6aCkkBU3Q33",
+  "importance": "pro"
+ },
+ {
+  "title": "Minimum Window Substring ",
+  "slug": "minimum-window-substring-",
+  "kind": "practice",
+  "path": [
+   "Sliding Window and Two Pointers",
+   "Sliding Window"
+  ],
+  "leetcode": "https://leetcode.com/problems/minimum-window-substring/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/minimum-window-substring",
+  "video": "https://youtu.be/WJaij9ffOIY?si=-xnsWIH84zWU0ICd",
+  "importance": "pro"
+ },
+ {
+  "title": "Number of Substrings Containing All Three Characters",
+  "slug": "number-of-substrings-containing-all-three-characters",
+  "kind": "practice",
+  "path": [
+   "Sliding Window and Two Pointers",
+   "Counting Windows"
+  ],
+  "leetcode": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/count-substrings-containing-all-three-characters-a-b-and-c",
+  "video": "https://youtu.be/xtqN4qlgr8s?si=kuaLHVOLXhh5Z2tW",
+  "importance": "core"
+ },
+ {
+  "title": "Binary Subarrays With Sum",
+  "slug": "binary-subarrays-with-sum",
+  "kind": "practice",
+  "path": [
+   "Sliding Window and Two Pointers",
+   "Counting Windows"
+  ],
+  "leetcode": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/binary-subarrays-with-sum",
+  "video": "https://youtu.be/XnMdNUkX6VM?si=Nyt8EveeLUg8lmty",
+  "importance": "core"
+ },
+ {
+  "title": "Count number of Nice subarrays",
+  "slug": "count-number-of-nice-subarrays",
+  "kind": "practice",
+  "path": [
+   "Sliding Window and Two Pointers",
+   "Counting Windows"
+  ],
+  "leetcode": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/count-nice-subarrays",
+  "video": "https://youtu.be/j_QOv9OT9Og?si=Oq5-5hyFkzVSOZpP",
+  "importance": "pro"
+ },
+ {
+  "title": "Power Set",
+  "slug": "power-set",
+  "kind": "practice",
+  "path": [
+   "Recursion and Backtracking",
+   "Subsets & Combinations"
+  ],
+  "leetcode": "https://leetcode.com/problems/subsets/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/recursion-and-backtracking/power-set",
+  "video": "https://www.youtube.com/watch?v=b7AYbpM5YrE&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=67",
+  "importance": "core"
+ },
+ {
+  "title": "Generate Parentheses",
+  "slug": "generate-parentheses",
+  "kind": "practice",
+  "path": [
+   "Recursion and Backtracking",
+   "Subsets & Combinations"
+  ],
+  "leetcode": "https://leetcode.com/problems/generate-parentheses/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/recursion-and-backtracking/generate-parentheses",
+  "video": "",
+  "importance": "core"
+ },
+ {
+  "title": "Letter Combinations of a Phone Number",
+  "slug": "letter-combinations-of-a-phone-number",
+  "kind": "practice",
+  "path": [
+   "Recursion and Backtracking",
+   "Subsets & Combinations"
+  ],
+  "leetcode": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/recursion-and-backtracking/letter-combinations-of-a-phone-number",
+  "video": "",
+  "importance": "pro"
+ },
+ {
+  "title": "Combination Sum",
+  "slug": "combination-sum",
+  "kind": "practice",
+  "path": [
+   "Recursion and Backtracking",
+   "Subsets & Combinations"
+  ],
+  "leetcode": "https://leetcode.com/problems/combination-sum/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/recursion-and-backtracking/combination-sum",
+  "video": "https://www.youtube.com/watch?v=OyZFFqQtu98&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=49",
+  "importance": "core"
+ },
+ {
+  "title": "Combination Sum II",
+  "slug": "combination-sum-ii",
+  "kind": "practice",
+  "path": [
+   "Recursion and Backtracking",
+   "Subsets & Combinations"
+  ],
+  "leetcode": "https://leetcode.com/problems/combination-sum-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/recursion-and-backtracking/combination-sum-ii",
+  "video": "https://www.youtube.com/watch?v=G1fRTGRxXU8&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=50",
+  "importance": "core"
+ },
+ {
+  "title": "Subsets II",
+  "slug": "subsets-ii",
+  "kind": "practice",
+  "path": [
+   "Recursion and Backtracking",
+   "Subsets & Combinations"
+  ],
+  "leetcode": "https://leetcode.com/problems/subsets-ii/",
+  "other": "",
+  "article": "",
+  "video": "https://www.youtube.com/watch?v=RIn3gOkbhQE&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=53",
+  "importance": "core"
+ },
+ {
+  "title": "Palindrome partitioning",
+  "slug": "palindrome-partitioning",
+  "kind": "practice",
+  "path": [
+   "Recursion and Backtracking",
+   "Subsets & Combinations"
+  ],
+  "leetcode": "https://leetcode.com/problems/palindrome-partitioning/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/recursion-and-backtracking/palindromic-partitioning",
+  "video": "https://youtu.be/_H8V5hJUGd0",
+  "importance": "pro"
+ },
+ {
+  "title": "Word Search",
+  "slug": "word-search",
+  "kind": "practice",
+  "path": [
+   "Recursion and Backtracking",
+   "Backtracking"
+  ],
+  "leetcode": "https://leetcode.com/problems/word-search/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/recursion-and-backtracking/word-search",
+  "video": "",
+  "importance": "pro"
+ },
+ {
+  "title": "N Queen",
+  "slug": "n-queen",
+  "kind": "practice",
+  "path": [
+   "Recursion and Backtracking",
+   "Backtracking"
+  ],
+  "leetcode": "https://leetcode.com/problems/n-queens/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/recursion-and-backtracking/n-queens",
+  "video": "https://www.youtube.com/watch?v=i05Ju7AftcM&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=57",
+  "importance": "pro"
+ },
+ {
+  "title": "Sudoku Solver",
+  "slug": "sudoko-solver",
+  "kind": "practice",
+  "path": [
+   "Recursion and Backtracking",
+   "Backtracking"
+  ],
+  "leetcode": "https://leetcode.com/problems/sudoku-solver/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/recursion-and-backtracking/sudoku-solver",
+  "video": "https://www.youtube.com/watch?v=FWAIf_EVUKE&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=58",
+  "importance": "pro"
+ },
+ {
+  "title": "Find Middle of Linked List",
+  "slug": "find-middle-of-linked-list",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Fast & Slow Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/middle-of-the-linked-list/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/find-middle-of-linked-list",
+  "video": "https://youtu.be/7LjQ57RqgEc?si=ir_rRDio38rhamU_",
+  "importance": "basic"
+ },
+ {
+  "title": "Find the intersection point of Y LL",
+  "slug": "find-the-intersection-point-of-y-ll",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Fast & Slow Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/intersection-of-two-linked-lists",
+  "video": "https://youtu.be/0DYoPz2Tpt4?si=L-uJs5yXUxj4VJM2",
+  "importance": "core"
+ },
+ {
+  "title": "Check if LL is palindrome or not",
+  "slug": "check-if-ll-is-palindrome-or-not",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Fast & Slow Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/palindrome-linked-list/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/check-if-a-linked-list-is-a-palindrome",
+  "video": "https://youtu.be/lRY_G-u_8jk?si=BpM8hRYvXSYyjl-G",
+  "importance": "core"
+ },
+ {
+  "title": "Detect a loop in LL",
+  "slug": "detect-a-loop-in-ll",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Fast & Slow Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/linked-list-cycle/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/detect-cycle-linked-list",
+  "video": "https://youtu.be/wiOo4DC5GGA?si=zagt6O6tFXc4_3cx",
+  "importance": "core"
+ },
+ {
+  "title": "Remove Nth node from the back of the LL",
+  "slug": "remove-nth-node-from-the-back-of-the-ll",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Fast & Slow Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/remove-the-nth-node-from-the-end-of-a-linked-list",
+  "video": "https://youtu.be/3kMKYQ2wNIU?si=DtFDnPU7z9HMz_GM",
+  "importance": "core"
+ },
+ {
+  "title": "Find the starting point in LL",
+  "slug": "find-the-starting-point-in-ll",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Fast & Slow Pointers"
+  ],
+  "leetcode": "https://leetcode.com/problems/linked-list-cycle-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/find-start-of-cycle-linked-list",
+  "video": "https://youtu.be/2Kd0KKmmHFc?si=7UreDPRjRvapeVB0",
+  "importance": "core"
+ },
+ {
+  "title": "Length of loop in LL",
+  "slug": "length-of-loop-in-ll",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Fast & Slow Pointers"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/length-of-cycle-linked-list",
+  "video": "https://youtu.be/I4g1qbkTPus?si=ONktpqewvx57T8pF",
+  "importance": "core"
+ },
+ {
+  "title": "Reverse a LL",
+  "slug": "reverse-a-ll",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Reversal & Rewiring"
+  ],
+  "leetcode": "https://leetcode.com/problems/reverse-linked-list/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/reverse-a-singly-linked-list",
+  "video": "https://youtu.be/D2vI2DNJGd8?si=RCaLSx01qR21IBdh",
+  "importance": "core"
+ },
+ {
+  "title": "Merge two Sorted Lists ",
+  "slug": "merge-sorted-lists-",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Reversal & Rewiring"
+  ],
+  "leetcode": "https://leetcode.com/problems/merge-two-sorted-lists/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/merge-two-sorted-linked-lists",
+  "video": "https://www.youtube.com/watch?v=Xb4slcp1U38&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=29",
+  "importance": "basic"
+ },
+ {
+  "title": "Sort a Linked List of 0's 1's and 2's",
+  "slug": "sort-a-ll-of-0's-1's-and-2's",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Reversal & Rewiring"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/sort-linked-list-0s-1s-2s-changing-links",
+  "video": "https://youtu.be/gRII7LhdJWc?si=l3qRC7w3NhY7OAqw",
+  "importance": "core"
+ },
+ {
+  "title": "Add two numbers in Linked List",
+  "slug": "add-two-numbers-in-ll",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Reversal & Rewiring"
+  ],
+  "leetcode": "https://leetcode.com/problems/add-two-numbers/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/add-two-numbers-linked-lists-reverse-order",
+  "video": "https://www.youtube.com/watch?v=LBVsXSMOIk4&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=32",
+  "importance": "core"
+ },
+ {
+  "title": "Rotate a LL",
+  "slug": "rotate-a-ll",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Reversal & Rewiring"
+  ],
+  "leetcode": "https://leetcode.com/problems/rotate-list/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/rotate-linked-list-right-k-places",
+  "video": "https://youtu.be/uT7YI7XbTY8?si=ZaChW3a68c_v54Is",
+  "importance": "core"
+ },
+ {
+  "title": "Sort LL",
+  "slug": "sort-ll",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Reversal & Rewiring"
+  ],
+  "leetcode": "https://leetcode.com/problems/sort-list/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/sort-a-linked-list-using-merge-sort",
+  "video": "https://youtu.be/8ocB7a_c-Cc?si=Gv-Y8q8-WyARoV35",
+  "importance": "core"
+ },
+ {
+  "title": "Clone a LL with random and next pointer",
+  "slug": "clone-a-ll-with-random-and-next-pointer",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Reversal & Rewiring"
+  ],
+  "leetcode": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/clone-linked-list-random-pointer",
+  "video": "https://youtu.be/q570bKdrnlw?si=epZtpWvtNwuTf23o",
+  "importance": "pro"
+ },
+ {
+  "title": "Reverse LL in group of given size K",
+  "slug": "reverse-ll-in-group-of-given-size-k",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Reversal & Rewiring"
+  ],
+  "leetcode": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/reverse-linked-list-k-groups",
+  "video": "https://youtu.be/lIar1skcQYI?si=_jFghHKX4eaK36a1",
+  "importance": "pro"
+ },
+ {
+  "title": "Flattening of LL",
+  "slug": "flattening-of-ll",
+  "kind": "practice",
+  "path": [
+   "Linked List",
+   "Reversal & Rewiring"
+  ],
+  "leetcode": "https://leetcode.com/problems/merge-k-sorted-lists/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/linked-lists/flatten-linked-list",
+  "video": "https://youtu.be/ykelywHJWLg?si=InMg9MmTHzY22NSR",
+  "importance": "pro"
+ },
+ {
+  "title": "Next Greater Element",
+  "slug": "next-greater-element",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Monotonic Stack / Queue"
+  ],
+  "leetcode": "https://leetcode.com/problems/next-greater-element-i/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/stacks-and-queues/next-greater-element",
+  "video": "https://youtu.be/e7XQLtOQM3I?si=QdcHpTtx6gAHsext",
+  "importance": "core"
+ },
+ {
+  "title": "Next Greater Element - 2",
+  "slug": "next-greater-element---2",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Monotonic Stack / Queue"
+  ],
+  "leetcode": "https://leetcode.com/problems/next-greater-element-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/stacks-and-queues/next-greater-element-ii-circular-array",
+  "video": "https://youtu.be/7PrncD7v9YQ?si=UkBc7eVy9HGlBpeW",
+  "importance": "core"
+ },
+ {
+  "title": "Stock span problem",
+  "slug": "stock-span-problem",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Monotonic Stack / Queue"
+  ],
+  "leetcode": "https://leetcode.com/problems/online-stock-span/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/stacks-and-queues/stock-span-problem",
+  "video": "https://youtu.be/eay-zoSRkVc?si=deNNe5i38BOAntha",
+  "importance": "core"
+ },
+ {
+  "title": "Sum of Subarray Minimums",
+  "slug": "sum-of-subarray-minimums",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Monotonic Stack / Queue"
+  ],
+  "leetcode": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/sum-of-subarray-minimums",
+  "video": "https://youtu.be/v0e8p9JCgRc?si=XAU7ekECgS5nboRw",
+  "importance": "core"
+ },
+ {
+  "title": "Sum of Subarray Ranges",
+  "slug": "sum-of-subarray-ranges",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Monotonic Stack / Queue"
+  ],
+  "leetcode": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/sum-of-subarray-ranges",
+  "video": "https://youtu.be/gIrMptNPf5M?si=Q_GHuBvzZVs27X_U",
+  "importance": "core"
+ },
+ {
+  "title": "Remove K Digits",
+  "slug": "remove-k-digits",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Monotonic Stack / Queue"
+  ],
+  "leetcode": "https://leetcode.com/problems/remove-k-digits/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/maths-and-number-theory/remove-k-digits",
+  "video": "https://youtu.be/jmbuRzYPGrg?si=WN387gwQ7aXWkUao",
+  "importance": "core"
+ },
+ {
+  "title": "Sliding Window Maximum",
+  "slug": "sliding-window-maximum",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Monotonic Stack / Queue"
+  ],
+  "leetcode": "https://leetcode.com/problems/sliding-window-maximum/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/sliding-window-maximum",
+  "video": "https://youtu.be/NwBvene4Imo?si=eU1PY-bcQfk5wdog",
+  "importance": "pro"
+ },
+ {
+  "title": "Largest rectangle in a histogram",
+  "slug": "largest-rectangle-in-a-histogram",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Monotonic Stack / Queue"
+  ],
+  "leetcode": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/stacks-and-queues/largest-rectangle-in-histogram",
+  "video": "https://youtu.be/Bzat9vgD0fs?si=DiBlLejXcr6EJoyB",
+  "importance": "pro"
+ },
+ {
+  "title": "Maximum Rectangles",
+  "slug": "maximum-rectangles",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Monotonic Stack / Queue"
+  ],
+  "leetcode": "https://leetcode.com/problems/maximal-rectangle/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/stacks-and-queues/maximum-rectangles",
+  "video": "https://youtu.be/tOylVCugy9k",
+  "importance": "pro"
+ },
+ {
+  "title": "Implement Min Stack",
+  "slug": "implement-min-stack",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Data Structure Design"
+  ],
+  "leetcode": "https://leetcode.com/problems/min-stack/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/stacks-and-queues/implement-min-stack",
+  "video": "https://youtu.be/NdDIaH91P0g?si=4_Jbsq5trFvfSdUY",
+  "importance": "core"
+ },
+ {
+  "title": "Asteroid Collision",
+  "slug": "asteroid-collision",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Data Structure Design"
+  ],
+  "leetcode": "https://leetcode.com/problems/asteroid-collision/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/stacks-and-queues/asteroid-collision",
+  "video": "https://youtu.be/_eYGqw_VDR4?si=YyxibcHq800RqgIQ",
+  "importance": "core"
+ },
+ {
+  "title": "Celebrity Problem",
+  "slug": "celebrity-problem",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Data Structure Design"
+  ],
+  "leetcode": "https://leetcode.com/problems/find-the-celebrity/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/stacks-and-queues/celebrity-problem",
+  "video": "https://youtu.be/cEadsbTeze4?si=olXYfOs7l-SEn2zl",
+  "importance": "core"
+ },
+ {
+  "title": "LRU Cache",
+  "slug": "lru-cache",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Data Structure Design"
+  ],
+  "leetcode": "https://leetcode.com/problems/lru-cache/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/stacks-and-queues/lru-cache",
+  "video": "https://www.youtube.com/watch?v=z9bJUPxzFOw",
+  "importance": "pro"
+ },
+ {
+  "title": "LFU Cache",
+  "slug": "lfu-cache",
+  "kind": "practice",
+  "path": [
+   "Stack and Queues",
+   "Data Structure Design"
+  ],
+  "leetcode": "https://leetcode.com/problems/lfu-cache/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/stacks-and-queues/lfu-cache",
+  "video": "https://www.youtube.com/watch?v=0PSB9y8ehbk&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=79",
+  "importance": "pro"
+ },
+ {
+  "title": "Jump Game - I",
+  "slug": "jump-game---i",
+  "kind": "practice",
+  "path": [
+   "Greedy Algorithms",
+   "Greedy"
+  ],
+  "leetcode": "https://leetcode.com/problems/jump-game/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/greedy/jump-game",
+  "video": "https://youtu.be/tZAa_jJ3SwQ?si=voKd7n9VTLDRRNzJ",
+  "importance": "core"
+ },
+ {
+  "title": "Valid Parenthesis Checker",
+  "slug": "valid-paranthesis-checker",
+  "kind": "practice",
+  "path": [
+   "Greedy Algorithms",
+   "Greedy"
+  ],
+  "leetcode": "https://leetcode.com/problems/valid-parenthesis-string/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/greedy/valid-parenthesis-checker",
+  "video": "https://youtu.be/cHT6sG_hUZI?si=XRHeyh7jOaLaTy3g",
+  "importance": "pro"
+ },
+ {
+  "title": "Candy",
+  "slug": "candy",
+  "kind": "practice",
+  "path": [
+   "Greedy Algorithms",
+   "Greedy"
+  ],
+  "leetcode": "https://leetcode.com/problems/candy/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/greedy/candy-distribution-problem",
+  "video": "https://youtu.be/IIqVFvKE6RY?si=EjmuXZJNLQLUkEd7",
+  "importance": "pro"
+ },
+ {
+  "title": "N meetings in one room",
+  "slug": "n-meetings-in-one-room",
+  "kind": "practice",
+  "path": [
+   "Greedy Algorithms",
+   "Intervals & Scheduling"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/greedy/n-meetings-in-one-room",
+  "video": "https://youtu.be/mKfhTotEguk?si=2RELeq18mpmIIN3Q",
+  "importance": "core"
+ },
+ {
+  "title": "Insert Interval",
+  "slug": "insert-interval",
+  "kind": "practice",
+  "path": [
+   "Greedy Algorithms",
+   "Intervals & Scheduling"
+  ],
+  "leetcode": "https://leetcode.com/problems/insert-interval/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/insert-interval",
+  "video": "https://youtu.be/xxRE-46OCC8?si=a7aPuIw16zDx2lAa",
+  "importance": "core"
+ },
+ {
+  "title": "Non-overlapping Intervals",
+  "slug": "non-overlapping-intervals",
+  "kind": "practice",
+  "path": [
+   "Greedy Algorithms",
+   "Intervals & Scheduling"
+  ],
+  "leetcode": "https://leetcode.com/problems/non-overlapping-intervals/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/non-overlapping-intervals",
+  "video": "https://youtu.be/HDHQ8lAWakY?si=JVtLqboGdpUTOVjf",
+  "importance": "core"
+ },
+ {
+  "title": "Minimum number of platforms required for a railway",
+  "slug": "minimum-number-of-platforms-required-for-a-railway",
+  "kind": "practice",
+  "path": [
+   "Greedy Algorithms",
+   "Intervals & Scheduling"
+  ],
+  "leetcode": "https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/greedy/minimum-platforms-required-for-a-railway-station",
+  "video": "https://youtu.be/AsGzwR_FWok?si=165acXU_dtqOHuo9",
+  "importance": "core"
+ },
+ {
+  "title": "Job sequencing Problem",
+  "slug": "job-sequencing-problem",
+  "kind": "practice",
+  "path": [
+   "Greedy Algorithms",
+   "Intervals & Scheduling"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/greedy/job-sequencing-problem",
+  "video": "https://youtu.be/QbwltemZbRg?si=wvcemJ5BLPlTRmkG",
+  "importance": "core"
+ },
+ {
+  "title": "Heapify Algorithm",
+  "slug": "heapify-algorithm",
+  "kind": "practice",
+  "path": [
+   "Heaps",
+   "Heap / Priority Queue"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/heaps-and-priority-queues/heapify-algorithm",
+  "video": "",
+  "importance": "core"
+ },
+ {
+  "title": "Build heap from a given Array",
+  "slug": "build-heap-from-a-given-array",
+  "kind": "practice",
+  "path": [
+   "Heaps",
+   "Heap / Priority Queue"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/heaps-and-priority-queues/build-heap-from-a-given-array",
+  "video": "",
+  "importance": "core"
+ },
+ {
+  "title": "Implement Min Heap",
+  "slug": "implement-min-heap",
+  "kind": "practice",
+  "path": [
+   "Heaps",
+   "Heap / Priority Queue"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/heaps-and-priority-queues/implement-min-heap",
+  "video": "",
+  "importance": "core"
+ },
+ {
+  "title": "K-th Largest element in an array",
+  "slug": "k-th-largest-element-in-an-array",
+  "kind": "practice",
+  "path": [
+   "Heaps",
+   "Heap / Priority Queue"
+  ],
+  "leetcode": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/k-th-largest-element-in-an-array",
+  "video": "",
+  "importance": "pro"
+ },
+ {
+  "title": "Find Median from Data Stream",
+  "slug": "find-median-from-data-stream",
+  "kind": "practice",
+  "path": [
+   "Heaps",
+   "Heap / Priority Queue"
+  ],
+  "leetcode": "https://leetcode.com/problems/find-median-from-data-stream/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/heaps-and-priority-queues/find-median-data-stream",
+  "video": "",
+  "importance": "pro"
+ },
+ {
+  "title": "Level Order Traversal",
+  "slug": "level-order-traversal",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "BFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/binary-tree-level-order-traversal",
+  "video": "https://youtu.be/EoAsWbO7sqg",
+  "importance": "core"
+ },
+ {
+  "title": "Maximum Width of BT",
+  "slug": "maximum-width-of-bt",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "BFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/maximum-width-of-binary-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/maximum-width-of-binary-tree",
+  "video": "https://youtu.be/ZbybYvcVLks",
+  "importance": "pro"
+ },
+ {
+  "title": "Right/Left View of BT",
+  "slug": "right-left-view-of-bt",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "BFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/binary-tree-right-side-view/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/left-and-right-views-of-a-binary-tree",
+  "video": "https://youtu.be/KV4mRzTjlAk",
+  "importance": "core"
+ },
+ {
+  "title": "Top View of BT",
+  "slug": "top-view-of-bt",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "BFS"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/top-view-of-binary-tree",
+  "video": "https://youtu.be/Et9OCDNvJ78",
+  "importance": "core"
+ },
+ {
+  "title": "Print all nodes at a distance of K in BT",
+  "slug": "print-all-nodes-at-a-distance-of-k-in-bt",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "BFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/nodes-distance-k-binary-tree",
+  "video": "https://youtu.be/i9ORlEy6EsI",
+  "importance": "pro"
+ },
+ {
+  "title": "Minimum time taken to burn the BT from a given Node",
+  "slug": "minimum-time-taken-to-burn-the-bt-from-a-given-node",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "BFS"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/minimum-time-burn-binary-tree",
+  "video": "https://youtu.be/2r5wLmQfD6g",
+  "importance": "pro"
+ },
+ {
+  "title": "Vertical Order Traversal",
+  "slug": "vertical-order-traversal",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "BFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/vertical-order-traversal-of-a-binary-tree",
+  "video": "https://youtu.be/q_a6lpbKJdw",
+  "importance": "pro"
+ },
+ {
+  "title": "Print root to leaf path in BT",
+  "slug": "print-root-to-leaf-path-in-bt",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "DFS / Tree DP"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/print-root-to-leaf-path-in-binary-tree",
+  "video": "https://youtu.be/fmflMqVOC7k",
+  "importance": "core"
+ },
+ {
+  "title": "Diameter of Binary Tree",
+  "slug": "diameter-of-binary-tree",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "DFS / Tree DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/diameter-of-binary-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/diameter-of-a-binary-tree",
+  "video": "https://youtu.be/Rezetez59Nk",
+  "importance": "core"
+ },
+ {
+  "title": "Lowest Common Ancestor in BT",
+  "slug": "lca-in-bt",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "DFS / Tree DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/lowest-common-ancestor-in-a-binary-tree",
+  "video": "https://youtu.be/_-QHfMDde90",
+  "importance": "pro"
+ },
+ {
+  "title": "Boundary Traversal",
+  "slug": "boundary-traversal",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "DFS / Tree DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/boundary-of-binary-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/boundary-traversal-of-a-binary-tree",
+  "video": "https://youtu.be/0ca1nvR0be4",
+  "importance": "core"
+ },
+ {
+  "title": "Construct a BT from Preorder and Inorder",
+  "slug": "construct-a-bt-from-preorder-and-inorder",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "DFS / Tree DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/construct-a-binary-tree-from-preorder-and-inorder",
+  "video": "https://youtu.be/aZNaLrVebKQ",
+  "importance": "core"
+ },
+ {
+  "title": "Morris Inorder Traversal ",
+  "slug": "morris-inorder-traversal-",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "DFS / Tree DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/morris-inorder-traversal",
+  "video": "https://youtu.be/80Zug6D1_r4",
+  "importance": "pro"
+ },
+ {
+  "title": "Maximum path sum ",
+  "slug": "maximum-path-sum-",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "DFS / Tree DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/binary-tree-maximum-path-sum",
+  "video": "https://youtu.be/WszrfSwMz58",
+  "importance": "pro"
+ },
+ {
+  "title": "Serialize and De-serialize BT",
+  "slug": "serialize-and-de-serialize-bt",
+  "kind": "practice",
+  "path": [
+   "Binary Trees",
+   "DFS / Tree DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/trees/serialize-and-deserialize-a-binary-tree",
+  "video": "https://youtu.be/-YbXySKJsX8",
+  "importance": "pro"
+ },
+ {
+  "title": "Insert a given node in BST",
+  "slug": "insert-a-given-node-in-bst",
+  "kind": "practice",
+  "path": [
+   "Binary Search Trees",
+   "Inorder Traversal"
+  ],
+  "leetcode": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search-trees/insert-into-a-binary-search-tree",
+  "video": "https://youtu.be/FiFiNvM29ps",
+  "importance": "core"
+ },
+ {
+  "title": "LCA in BST",
+  "slug": "lca-in-bst",
+  "kind": "practice",
+  "path": [
+   "Binary Search Trees",
+   "Inorder Traversal"
+  ],
+  "leetcode": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search-trees/lowest-common-ancestor-of-a-binary-search-tree",
+  "video": "https://youtu.be/cX_kPV_foZc",
+  "importance": "core"
+ },
+ {
+  "title": "Delete a node in BST",
+  "slug": "delete-a-node-in-bst",
+  "kind": "practice",
+  "path": [
+   "Binary Search Trees",
+   "Inorder Traversal"
+  ],
+  "leetcode": "https://leetcode.com/problems/delete-node-in-a-bst/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search-trees/delete-node-in-a-bst",
+  "video": "https://youtu.be/kouxiP_H5WE",
+  "importance": "core"
+ },
+ {
+  "title": "Inorder successor and predecessor in BST",
+  "slug": "inorder-successor-and-predecessor-in-bst",
+  "kind": "practice",
+  "path": [
+   "Binary Search Trees",
+   "Inorder Traversal"
+  ],
+  "leetcode": "https://leetcode.com/problems/inorder-successor-in-bst/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search-trees/inorder-successor-and-predecessor-in-a-bst",
+  "video": "https://youtu.be/SXKAD2svfmI",
+  "importance": "core"
+ },
+ {
+  "title": "Kth Smallest and Largest element in BST",
+  "slug": "kth-smallest-and-largest-element-in-bst",
+  "kind": "practice",
+  "path": [
+   "Binary Search Trees",
+   "Inorder Traversal"
+  ],
+  "leetcode": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search-trees/kth-smallest-and-largest-elements-in-a-bst",
+  "video": "https://youtu.be/9TJYWh0adfk",
+  "importance": "core"
+ },
+ {
+  "title": "Check if a tree is a BST or not",
+  "slug": "check-if-a-tree-is-a-bst-or-not",
+  "kind": "practice",
+  "path": [
+   "Binary Search Trees",
+   "Inorder Traversal"
+  ],
+  "leetcode": "https://leetcode.com/problems/validate-binary-search-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search-trees/validate-binary-search-tree",
+  "video": "https://youtu.be/f-sj7I5oXEI",
+  "importance": "core"
+ },
+ {
+  "title": "Construct a BST from a preorder traversal",
+  "slug": "construct-a-bst-from-a-preorder-traversal",
+  "kind": "practice",
+  "path": [
+   "Binary Search Trees",
+   "Inorder Traversal"
+  ],
+  "leetcode": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search-trees/construct-a-bst-from-preorder-traversal",
+  "video": "https://youtu.be/UmJT3j26t1I",
+  "importance": "core"
+ },
+ {
+  "title": "Two sum in BST",
+  "slug": "two-sum-in-bst",
+  "kind": "practice",
+  "path": [
+   "Binary Search Trees",
+   "Inorder Traversal"
+  ],
+  "leetcode": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search-trees/two-sum-in-bst",
+  "video": "https://youtu.be/ssL3sHwPeb4",
+  "importance": "core"
+ },
+ {
+  "title": "Correct BST with two nodes swapped",
+  "slug": "correct-bst-with-two-nodes-swapped",
+  "kind": "practice",
+  "path": [
+   "Binary Search Trees",
+   "Inorder Traversal"
+  ],
+  "leetcode": "https://leetcode.com/problems/recover-binary-search-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search-trees/recover-binary-search-tree",
+  "video": "https://youtu.be/ZWGW7FminDM",
+  "importance": "pro"
+ },
+ {
+  "title": "Largest BST in Binary Tree",
+  "slug": "largest-bst-in-binary-tree",
+  "kind": "practice",
+  "path": [
+   "Binary Search Trees",
+   "Inorder Traversal"
+  ],
+  "leetcode": "https://leetcode.com/problems/largest-bst-subtree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/binary-search-trees/largest-bst-in-binary-tree",
+  "video": "https://youtu.be/X0oXMdtUDwo",
+  "importance": "pro"
+ },
+ {
+  "title": "Flood fill algorithm",
+  "slug": "flood-fill-algorithm",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "BFS / DFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/flood-fill/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/flood-fill-algorithm",
+  "video": "",
+  "importance": "core"
+ },
+ {
+  "title": "Number of islands",
+  "slug": "number-of-islands",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "BFS / DFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/number-of-islands/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/number-of-islands-8-directions",
+  "video": "https://www.youtube.com/watch?v=muncqlKJrH0&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=8",
+  "importance": "core"
+ },
+ {
+  "title": "Rotten Oranges",
+  "slug": "rotten-oranges",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "BFS / DFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/rotting-oranges/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/rotting-oranges",
+  "video": "https://www.youtube.com/watch?v=yf3oUhkvqA0",
+  "importance": "core"
+ },
+ {
+  "title": "Distance of nearest cell having one",
+  "slug": "distance-of-nearest-cell-having-one",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "BFS / DFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/01-matrix/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/multi-dimensional-arrays/distance-of-the-nearest-cell-having-1-in-a-binary-matrix",
+  "video": "https://youtu.be/edXdVwkYHF8",
+  "importance": "core"
+ },
+ {
+  "title": "Surrounded Regions",
+  "slug": "surrounded-regions",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "BFS / DFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/surrounded-regions/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/surrounded-regions",
+  "video": "https://youtu.be/BtdgAys4yMk",
+  "importance": "core"
+ },
+ {
+  "title": "Number of distinct islands",
+  "slug": "number-of-distinct-islands",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "BFS / DFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/number-of-distinct-islands/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/number-of-distinct-islands",
+  "video": "",
+  "importance": "core"
+ },
+ {
+  "title": "Detect a cycle in an undirected graph",
+  "slug": "detect-a-cycle-in-an-undirected-graph",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "BFS / DFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/course-schedule/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/detect-a-cycle-in-an-undirected-graph",
+  "video": "https://youtu.be/zQ3zgFypzX4",
+  "importance": "core"
+ },
+ {
+  "title": "Bipartite graph",
+  "slug": "bipartite-graph",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "BFS / DFS"
+  ],
+  "leetcode": "https://leetcode.com/problems/is-graph-bipartite/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/bipartite-graph",
+  "video": "https://youtu.be/KG5YFfR0j8A",
+  "importance": "core"
+ },
+ {
+  "title": "Detect a cycle in a directed graph",
+  "slug": "detect-a-cycle-in-a-directed-graph",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Ordering & Connectivity"
+  ],
+  "leetcode": "https://leetcode.com/problems/course-schedule/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/detect-a-cycle-in-a-directed-graph",
+  "video": "https://www.youtube.com/watch?v=uzVUw90ZFIg&list=PLgUwDviBIf0rGEWe64KWas0Nryn7SCRWw&index=12",
+  "importance": "core"
+ },
+ {
+  "title": "Topological sort or Kahn's algorithm",
+  "slug": "topological-sort-or-kahns-algorithm",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Ordering & Connectivity"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/topological-sort-kahns-algorithm",
+  "video": "https://youtu.be/5lZ0iJMrUMk",
+  "importance": "core"
+ },
+ {
+  "title": "Course Schedule II",
+  "slug": "course-schedule-ii",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Ordering & Connectivity"
+  ],
+  "leetcode": "https://leetcode.com/problems/course-schedule-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/course-schedule-ii",
+  "video": "https://youtu.be/WAOfKpxYHR8",
+  "importance": "pro"
+ },
+ {
+  "title": "Alien Dictionary",
+  "slug": "alient-dictionary",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Ordering & Connectivity"
+  ],
+  "leetcode": "https://leetcode.com/problems/alien-dictionary/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/alien-dictionary",
+  "video": "https://youtu.be/U3N_je7tWAs",
+  "importance": "pro"
+ },
+ {
+  "title": "Kosaraju's algorithm",
+  "slug": "kosaraju's-algorithm",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Ordering & Connectivity"
+  ],
+  "leetcode": "https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/discuss/766485/kosaraju-algorithm-on",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/kosarajus-algorithm",
+  "video": "https://www.youtube.com/watch?v=V8qIqJxCioo&list=PLgUwDviBIf0rGEWe64KWas0Nryn7SCRWw&index=27",
+  "importance": "pro"
+ },
+ {
+  "title": "Bridges in graph",
+  "slug": "bridges-in-graph",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Ordering & Connectivity"
+  ],
+  "leetcode": "https://leetcode.com/problems/critical-connections-in-a-network/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/bridges-in-graph-tarjan-algorithm",
+  "video": "https://youtu.be/qrAub5z8FeA",
+  "importance": "pro"
+ },
+ {
+  "title": "Articulation point in graph",
+  "slug": "articulation-point-in-graph",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Ordering & Connectivity"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/articulation-points-in-graph",
+  "video": "https://youtu.be/j1QDfU21iZk",
+  "importance": "pro"
+ },
+ {
+  "title": "Shortest path in undirected graph with unit weights",
+  "slug": "shortest-path-in-undirected-graph-with-unit-weights",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Shortest Path"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/shortest-path-in-an-unweighted-undirected-graph-using-bfs",
+  "video": "https://www.youtube.com/watch?v=C4gxoTaI71U&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=28",
+  "importance": "core"
+ },
+ {
+  "title": "Shortest path in DAG",
+  "slug": "shortest-path-in-dag",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Shortest Path"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/shortest-path-in-a-directed-acyclic-graph-dag",
+  "video": "https://www.youtube.com/watch?v=ZUFQfFaU-8U&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=27",
+  "importance": "core"
+ },
+ {
+  "title": "Dijkstra's algorithm",
+  "slug": "dijkstra's-algorithm",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Shortest Path"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/dijkstras-algorithm",
+  "video": "https://www.youtube.com/watch?v=rp1SMw7HSO8&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=35",
+  "importance": "core"
+ },
+ {
+  "title": "Path with minimum effort",
+  "slug": "path-with-minimum-effort",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Shortest Path"
+  ],
+  "leetcode": "https://leetcode.com/problems/path-with-minimum-effort/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/path-with-minimum-effort",
+  "video": "https://youtu.be/0ytpZyiZFhA",
+  "importance": "core"
+ },
+ {
+  "title": "Cheapest flight within K stops",
+  "slug": "cheapest-flight-within-k-stops",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Shortest Path"
+  ],
+  "leetcode": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/cheapest-flights-within-k-stops",
+  "video": "https://youtu.be/9XybHVqTHcQ",
+  "importance": "pro"
+ },
+ {
+  "title": "Bellman ford algorithm",
+  "slug": "bellman-ford-algorithm",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Shortest Path"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/bellman-ford-algorithm",
+  "video": "https://youtu.be/0vVofAhAYjc",
+  "importance": "pro"
+ },
+ {
+  "title": "Floyd warshall algorithm",
+  "slug": "floyd-warshall-algorithm",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Shortest Path"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/floyd-warshall-algorithm",
+  "video": "https://www.youtube.com/watch?v=YbY8cVwWAvw&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=42",
+  "importance": "pro"
+ },
+ {
+  "title": "Word ladder I",
+  "slug": "word-ladder-i",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Shortest Path"
+  ],
+  "leetcode": "https://leetcode.com/problems/word-ladder/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/word-ladder",
+  "video": "https://youtu.be/tRPda0rcf8E",
+  "importance": "pro"
+ },
+ {
+  "title": "Word ladder II",
+  "slug": "word-ladder-ii",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "Shortest Path"
+  ],
+  "leetcode": "https://leetcode.com/problems/word-ladder-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/word-ladder-ii",
+  "video": "https://youtu.be/AD4SFl7tu7I?si=EpcJQTWm2YeURvEG",
+  "importance": "pro"
+ },
+ {
+  "title": "Disjoint Set ",
+  "slug": "disjoint-set-",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "DSU / MST"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/disjoint-set-union",
+  "video": "https://youtu.be/aBxjDBC4M1U",
+  "importance": "core"
+ },
+ {
+  "title": "Find the MST weight",
+  "slug": "find-the-mst-weight",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "DSU / MST"
+  ],
+  "leetcode": "https://leetcode.com/problems/connecting-cities-with-minimum-cost/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/find-the-mst-weight",
+  "video": "https://youtu.be/mJcZjjKzeqk",
+  "importance": "core"
+ },
+ {
+  "title": "Number of operations to make network connected",
+  "slug": "number-of-operations-to-make-network-connected",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "DSU / MST"
+  ],
+  "leetcode": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/number-of-operations-to-make-network-connected",
+  "video": "https://youtu.be/FYrl7iz9_ZU",
+  "importance": "core"
+ },
+ {
+  "title": "Number of islands II",
+  "slug": "number-of-islands-ii",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "DSU / MST"
+  ],
+  "leetcode": "https://leetcode.com/problems/number-of-islands-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/number-of-islands-ii",
+  "video": "https://youtu.be/Rn6B-Q4SNyA",
+  "importance": "pro"
+ },
+ {
+  "title": "Making a large island",
+  "slug": "making-a-large-island",
+  "kind": "practice",
+  "path": [
+   "Graphs",
+   "DSU / MST"
+  ],
+  "leetcode": "https://leetcode.com/problems/making-a-large-island/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/graphs/making-a-large-island",
+  "video": "https://youtu.be/lgiz0Oup6gM",
+  "importance": "pro"
+ },
+ {
+  "title": "Frog jump with K distances",
+  "slug": "frog-jump-with-k-distances",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "State Transition DP"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/frog-jump-with-k-distances",
+  "video": "https://www.youtube.com/watch?v=Kmh3rhyEtB8",
+  "importance": "core"
+ },
+ {
+  "title": "House robber",
+  "slug": "house-robber",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "State Transition DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/house-robber-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/house-robber-ii",
+  "video": "https://www.youtube.com/watch?v=3WaxQMELSkw",
+  "importance": "core"
+ },
+ {
+  "title": "Ninja's training",
+  "slug": "ninja's-training",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "State Transition DP"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/ninjas-training",
+  "video": "https://www.youtube.com/watch?v=AE39gJYuRog",
+  "importance": "core"
+ },
+ {
+  "title": "Unique paths II",
+  "slug": "unique-paths-ii",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "State Transition DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/unique-paths-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/unique-paths-ii-obstacles",
+  "video": "https://www.youtube.com/watch?v=TmhpgXScLyY",
+  "importance": "pro"
+ },
+ {
+  "title": "Best time to buy and sell stock with transaction fees",
+  "slug": "best-time-to-buy-and-sell-stock-with-cooldown-and-transaction-fees",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "State Transition DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/best-time-to-buy-and-sell-stock-with-transaction-fee",
+  "video": "https://youtu.be/k4eK-vEmnKg",
+  "importance": "core"
+ },
+ {
+  "title": "Best time to buy and sell stock IV",
+  "slug": "best-time-to-buy-and-sell-stock-iv",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "State Transition DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/best-time-to-buy-and-sell-stock-iv",
+  "video": "https://youtu.be/IV1dHbk5CDc",
+  "importance": "pro"
+ },
+ {
+  "title": "0 and 1 Knapsack",
+  "slug": "0-and-1-knapsack",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Knapsack DP"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/01-knapsack",
+  "video": "https://youtu.be/GqOmJHQZivw",
+  "importance": "core"
+ },
+ {
+  "title": "Partition a set into two subsets with minimum absolute sum difference",
+  "slug": "partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Knapsack DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/last-stone-weight-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference",
+  "video": "https://www.youtube.com/watch?v=GS_OqZb2CWc",
+  "importance": "pro"
+ },
+ {
+  "title": "Target sum",
+  "slug": "target-sum",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Knapsack DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/target-sum/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/target-sum",
+  "video": "https://www.youtube.com/watch?v=b3GD8263-PQ",
+  "importance": "core"
+ },
+ {
+  "title": "Coin change II",
+  "slug": "coin-change-ii",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Knapsack DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/coin-change-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/coin-change-ii-combinations",
+  "video": "https://www.youtube.com/watch?v=HgyouUi11zk",
+  "importance": "pro"
+ },
+ {
+  "title": "Longest common subsequence",
+  "slug": "longest-common-subsequence",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Sequence DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/longest-common-subsequence/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/longest-common-subsequence",
+  "video": "https://youtu.be/-zI4mrF2Pb4",
+  "importance": "core"
+ },
+ {
+  "title": "Longest common substring",
+  "slug": "longest-common-substring",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Sequence DP"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/longest-common-substring",
+  "video": "https://youtu.be/_wP9mWNPL5w",
+  "importance": "core"
+ },
+ {
+  "title": "Longest palindromic subsequence",
+  "slug": "longest-palindromic-subsequence",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Sequence DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/longest-palindromic-subsequence",
+  "video": "https://youtu.be/6i_T5kkfv4A",
+  "importance": "core"
+ },
+ {
+  "title": "Longest Increasing Subsequence",
+  "slug": "longest-increasing-subsequence",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Sequence DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/longest-increasing-subsequence/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/longest-increasing-subsequence",
+  "video": "https://youtu.be/on2hvxBXJH4",
+  "importance": "core"
+ },
+ {
+  "title": "Number of Longest Increasing Subsequences",
+  "slug": "number-of-longest-increasing-subsequences",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Sequence DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/number-of-longest-increasing-subsequences",
+  "video": "https://youtu.be/cKVl1TFdNXg",
+  "importance": "core"
+ },
+ {
+  "title": "Edit distance",
+  "slug": "edit-distance",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Sequence DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/edit-distance/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/edit-distance",
+  "video": "https://youtu.be/fJaKO8FbDdo",
+  "importance": "pro"
+ },
+ {
+  "title": "Wildcard matching",
+  "slug": "wildcard-matching",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Sequence DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/wildcard-matching/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/wildcard-matching",
+  "video": "https://youtu.be/ZmlQ3vgAOMo",
+  "importance": "pro"
+ },
+ {
+  "title": "Matrix chain multiplication",
+  "slug": "matrix-chain-multiplication",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Partition DP"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/matrix-chain-multiplication",
+  "video": "https://youtu.be/vRVfmbCFW7Y",
+  "importance": "pro"
+ },
+ {
+  "title": "Palindrome partitioning II ",
+  "slug": "palindrome-partitioning-ii-",
+  "kind": "practice",
+  "path": [
+   "Dynamic Programming",
+   "Partition DP"
+  ],
+  "leetcode": "https://leetcode.com/problems/palindrome-partitioning-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/dynamic-programming/palindrome-partitioning-ii-minimum-cuts",
+  "video": "https://youtu.be/_H8V5hJUGd0",
+  "importance": "pro"
+ },
+ {
+  "title": "Trie Implementation and Advanced Operations",
+  "slug": "trie-implementation-and-advanced-operations",
+  "kind": "practice",
+  "path": [
+   "Tries",
+   "Trie"
+  ],
+  "leetcode": "https://leetcode.com/problems/implement-trie-ii-prefix-tree/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/tries/trie-ii-count-words-erase",
+  "video": "",
+  "importance": "core"
+ },
+ {
+  "title": "Longest Word with All Prefixes",
+  "slug": "longest-word-with-all-prefixes",
+  "kind": "practice",
+  "path": [
+   "Tries",
+   "Trie"
+  ],
+  "leetcode": "https://leetcode.com/problems/longest-word-with-all-prefixes/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/stacks-and-queues/longest-word-with-all-prefixes",
+  "video": "https://www.youtube.com/watch?v=AWnBa91lThI&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=3",
+  "importance": "core"
+ },
+ {
+  "title": "Number of distinct substrings in a string",
+  "slug": "number-of-distinct-substrings-in-a-string",
+  "kind": "practice",
+  "path": [
+   "Tries",
+   "Trie"
+  ],
+  "leetcode": "https://leetcode.com/problems/number-of-distinct-substrings-in-a-string/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/number-of-distinct-substrings-in-a-string",
+  "video": "https://www.youtube.com/watch?v=RV0QeTyHZxo&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=4",
+  "importance": "pro"
+ },
+ {
+  "title": "Maximum XOR of two numbers in an array",
+  "slug": "maximum-xor-of-two-numbers-in-an-array",
+  "kind": "practice",
+  "path": [
+   "Tries",
+   "Trie"
+  ],
+  "leetcode": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/tries/maximum-xor-of-two-numbers-in-an-array",
+  "video": "https://www.youtube.com/watch?v=EIhAwfHubE8&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=6",
+  "importance": "core"
+ },
+ {
+  "title": "Maximum Xor with an element from an array",
+  "slug": "maximum-xor-with-an-element-from-an-array",
+  "kind": "practice",
+  "path": [
+   "Tries",
+   "Trie"
+  ],
+  "leetcode": "https://leetcode.com/problems/maximum-xor-with-an-element-from-array/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/tries/maximum-xor-queries-trie",
+  "video": "https://www.youtube.com/watch?v=Q8LhG9Pi5KM&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=7",
+  "importance": "pro"
+ },
+ {
+  "title": "Rabin Karp Algorithm",
+  "slug": "rabin-karp-algorithm",
+  "kind": "practice",
+  "path": [
+   "Strings",
+   "String Matching"
+  ],
+  "leetcode": "https://leetcode.com/problems/repeated-string-match/discuss/416144/Rabin-Karp-algorithm-C%2B%2B-implementation",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/strings/rabin-karp-algorithm",
+  "video": "",
+  "importance": "pro"
+ },
+ {
+  "title": "Z function",
+  "slug": "z-function",
+  "kind": "practice",
+  "path": [
+   "Strings",
+   "String Matching"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/strings/z-function",
+  "video": "",
+  "importance": "pro"
+ },
+ {
+  "title": "KMP Algorithm or LPS array",
+  "slug": "kmp-algorithm-or-lps-array",
+  "kind": "practice",
+  "path": [
+   "Strings",
+   "String Matching"
+  ],
+  "leetcode": "https://leetcode.com/problems/implement-strstr/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/strings/kmp-algorithm-lps-array",
+  "video": "",
+  "importance": "pro"
+ },
+ {
+  "title": "Shortest Palindrome",
+  "slug": "shortest-palindrome",
+  "kind": "practice",
+  "path": [
+   "Strings",
+   "String Matching"
+  ],
+  "leetcode": "https://leetcode.com/problems/shortest-palindrome/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/strings/shortest-palindrome",
+  "video": "",
+  "importance": "pro"
+ },
+ {
+  "title": "Power Set Bit Manipulation",
+  "slug": "power-set-bit-manipulation",
+  "kind": "practice",
+  "path": [
+   "Bit Manipulation",
+   "Bit Manipulation"
+  ],
+  "leetcode": "https://leetcode.com/problems/subsets/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/recursion-and-backtracking/power-set",
+  "video": "https://youtu.be/LqKaUv1G3_I?si=UXU_T5OsHiokPRvP",
+  "importance": "core"
+ },
+ {
+  "title": "Single Number - II",
+  "slug": "single-number---ii",
+  "kind": "practice",
+  "path": [
+   "Bit Manipulation",
+   "Bit Manipulation"
+  ],
+  "leetcode": "https://leetcode.com/problems/single-number-ii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/bit-manipulation/single-number-ii",
+  "video": "",
+  "importance": "core"
+ },
+ {
+  "title": "Single Number - III",
+  "slug": "single-number---iii",
+  "kind": "practice",
+  "path": [
+   "Bit Manipulation",
+   "Bit Manipulation"
+  ],
+  "leetcode": "https://leetcode.com/problems/single-number-iii/",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/bit-manipulation/single-number-iii",
+  "video": "https://youtu.be/UA5JnV1J2sI?si=VFBRJyb3boZvx_r1",
+  "importance": "pro"
+ },
+ {
+  "title": "Find the repeating and missing number",
+  "slug": "find-the-repeating-and-missing-number",
+  "kind": "practice",
+  "path": [
+   "Bit Manipulation",
+   "Bit Manipulation"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/arrays/find-the-missing-and-repeating-numbers-in-an-array",
+  "video": "https://youtu.be/2D0D8HE6uak",
+  "importance": "core"
+ },
+ {
+  "title": "Print all primes till N",
+  "slug": "print-all-primes-till-n",
+  "kind": "practice",
+  "path": [
+   "Mathematics",
+   "Number Theory"
+  ],
+  "leetcode": "",
+  "other": "",
+  "article": "/blogs/data-structure-and-algorithm/maths-and-number-theory/print-all-primes-till-n-sieve-of-eratosthenes",
+  "video": "",
+  "importance": "core"
+ }
+]

@@ -1,0 +1,38 @@
+{
+  "slug": "distance-of-nearest-cell-having-one",
+  "title": "Distance of nearest cell having one",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/01-matrix/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Traversal Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > BFS / DFS",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "01-matrix",
+  "sourceSlug": "distance-of-nearest-cell-having-one",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/multi-dimensional-arrays/distance-of-the-nearest-cell-having-1-in-a-binary-matrix",
+  "video": "https://youtu.be/edXdVwkYHF8",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Breadth-First Search",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "542"
+}

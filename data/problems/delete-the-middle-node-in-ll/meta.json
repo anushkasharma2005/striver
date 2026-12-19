@@ -1,0 +1,31 @@
+{
+  "slug": "delete-the-middle-node-in-ll",
+  "title": "Delete the middle node in LL",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
+  "difficulty": "medium",
+  "topics": [
+    "Linked-List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > FAQs (Medium)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "delete-the-middle-node-of-a-linked-list",
+  "sourceSlug": "delete-the-middle-node-in-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/delete-the-middle-node-of-a-linked-list",
+  "video": "https://youtu.be/ePpV-_pfOeI?si=Au9GsZkVO57j6SiN",
+  "lcTags": [
+    "Linked List",
+    "Two Pointers"
+  ],
+  "status": "solved",
+  "starred": false,
+  "lastSolved": "2026-06-15",
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "2095"
+}

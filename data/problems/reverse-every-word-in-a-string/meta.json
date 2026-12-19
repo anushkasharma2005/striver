@@ -1,0 +1,31 @@
+{
+  "slug": "reverse-every-word-in-a-string",
+  "title": "Reverse every word in a string",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
+  "difficulty": "medium",
+  "topics": [
+    "Strings (Advanced Algo)"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Advanced Algo) > Medium Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "reverse-words-in-a-string",
+  "sourceSlug": "reverse-every-word-in-a-string",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/reverse-every-word-in-a-string",
+  "video": "",
+  "lcTags": [
+    "Two Pointers",
+    "String"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "151"
+}

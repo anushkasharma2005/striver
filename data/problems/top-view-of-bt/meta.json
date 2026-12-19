@@ -1,0 +1,32 @@
+{
+  "slug": "top-view-of-bt",
+  "title": "Top View of BT",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > FAQs",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > BFS",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "top-view-of-bt",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/top-view-of-binary-tree",
+  "video": "https://youtu.be/Et9OCDNvJ78",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

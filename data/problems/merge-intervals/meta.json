@@ -1,0 +1,32 @@
+{
+  "slug": "merge-intervals",
+  "title": "Merge Intervals",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/merge-intervals/",
+  "difficulty": "medium",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Scheduling and Interval Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "merge-intervals",
+  "sourceSlug": "merge-intervals",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/merge-overlapping-intervals",
+  "video": "https://www.youtube.com/watch?v=2JzRBPFYbKE&list=PLgUwDviBIf0rPG3Ictpu74YWBQ1CaBkm2&index=6",
+  "lcTags": [
+    "Array",
+    "Sorting",
+    "Quicksort"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "56"
+}

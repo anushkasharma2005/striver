@@ -1,0 +1,39 @@
+{
+  "slug": "painter-s-partition",
+  "title": "Painter's Partition",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/split-array-largest-sum/",
+  "difficulty": "hard",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > On answers",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Search on Answer",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "split-array-largest-sum",
+  "sourceSlug": "painters-partition",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/painters-partition",
+  "video": "https://www.youtube.com/watch?v=thUd_WJn6wk&list=PLgUwDviBIf0pMFMWuuvDNMAkoQFi-h0ZF&index=20",
+  "lcTags": [
+    "Array",
+    "Binary Search",
+    "Dynamic Programming",
+    "Greedy",
+    "Prefix Sum"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "410"
+}

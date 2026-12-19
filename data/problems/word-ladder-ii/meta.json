@@ -1,0 +1,39 @@
+{
+  "slug": "word-ladder-ii",
+  "title": "Word ladder II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/word-ladder-ii/",
+  "difficulty": "hard",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Hard Problems",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Shortest Path",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "word-ladder-ii",
+  "sourceSlug": "word-ladder-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/word-ladder-ii",
+  "video": "https://youtu.be/AD4SFl7tu7I?si=EpcJQTWm2YeURvEG",
+  "lcTags": [
+    "Hash Table",
+    "String",
+    "Backtracking",
+    "Breadth-First Search",
+    "Bidirectional Search"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "126"
+}

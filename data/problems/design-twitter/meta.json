@@ -1,0 +1,33 @@
+{
+  "slug": "design-twitter",
+  "title": "Design Twitter",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/design-twitter/",
+  "difficulty": "medium",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > FAQs",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "design-twitter",
+  "sourceSlug": "design-twitter",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/design-twitter",
+  "video": "",
+  "lcTags": [
+    "Hash Table",
+    "Linked List",
+    "Design",
+    "Heap (Priority Queue)"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "355"
+}

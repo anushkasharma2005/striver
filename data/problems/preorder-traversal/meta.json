@@ -1,0 +1,33 @@
+{
+  "slug": "preorder-traversal",
+  "title": "Preorder Traversal",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+  "difficulty": "easy",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Theory/Traversals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "binary-tree-preorder-traversal",
+  "sourceSlug": "preorder-traversal",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/preorder-traversal-in-binary-trees",
+  "video": "https://youtu.be/RlUu72JrOCQ",
+  "lcTags": [
+    "Stack",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "144"
+}

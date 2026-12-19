@@ -1,0 +1,42 @@
+{
+  "slug": "reverse-pairs",
+  "title": "Reverse Pairs",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/reverse-pairs/",
+  "difficulty": "hard",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Hard)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Arrays > Divide and Conquer",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "reverse-pairs",
+  "sourceSlug": "reverse-pairs",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sorting/count-reverse-pairs",
+  "video": "https://youtu.be/0e4bZaP3MDI",
+  "lcTags": [
+    "Array",
+    "Binary Search",
+    "Divide and Conquer",
+    "Binary Indexed Tree",
+    "Segment Tree",
+    "Merge Sort",
+    "Ordered Set",
+    "Treap"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "493"
+}

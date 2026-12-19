@@ -1,0 +1,40 @@
+{
+  "slug": "rabin-karp-algorithm",
+  "title": "Rabin Karp Algorithm",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/repeated-string-match/discuss/416144/Rabin-Karp-algorithm-C%2B%2B-implementation",
+  "difficulty": "medium",
+  "topics": [
+    "Strings (Advanced Algo)",
+    "Strings"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Advanced Algo) > Advanced Problems (Less asked)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Strings > String Matching",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "repeated-string-match",
+  "sourceSlug": "rabin-karp-algorithm",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/rabin-karp-algorithm",
+  "video": "",
+  "lcTags": [
+    "String",
+    "String Matching",
+    "Z Algorithm",
+    "Knuth–Morris–Pratt Algorithm",
+    "Boyer–Moore String-Search Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "686"
+}

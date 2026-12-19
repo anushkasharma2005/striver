@@ -1,0 +1,39 @@
+{
+  "slug": "k-th-largest-element-in-an-array",
+  "title": "K-th Largest element in an array",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+  "difficulty": "medium",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > Theory and Implementation",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Heaps > Heap / Priority Queue",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "kth-largest-element-in-an-array",
+  "sourceSlug": "k-th-largest-element-in-an-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/k-th-largest-element-in-an-array",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Divide and Conquer",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Quickselect"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "215"
+}

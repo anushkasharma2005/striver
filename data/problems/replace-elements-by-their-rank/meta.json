@@ -1,0 +1,32 @@
+{
+  "slug": "replace-elements-by-their-rank",
+  "title": "Replace Elements by Their Rank",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/rank-transform-of-an-array/",
+  "difficulty": "easy",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > FAQs",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "rank-transform-of-an-array",
+  "sourceSlug": "replace-elements-by-their-rank",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sorting/replace-elements-by-their-rank",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1331"
+}

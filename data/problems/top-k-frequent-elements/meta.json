@@ -1,0 +1,37 @@
+{
+  "slug": "top-k-frequent-elements",
+  "title": "Top K Frequent Elements",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+  "difficulty": "medium",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > FAQs",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "top-k-frequent-elements",
+  "sourceSlug": "top-k-frequent-elements",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/top-k-frequent-elements",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Bucket Sort",
+    "Counting",
+    "Quickselect"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "347"
+}

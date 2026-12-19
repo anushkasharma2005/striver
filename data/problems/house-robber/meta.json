@@ -1,0 +1,36 @@
+{
+  "slug": "house-robber",
+  "title": "House robber",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/house-robber-ii/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > 1D DP",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > State Transition DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "house-robber-ii",
+  "sourceSlug": "house-robber",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/house-robber-ii",
+  "video": "https://www.youtube.com/watch?v=3WaxQMELSkw",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "213"
+}

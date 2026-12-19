@@ -1,0 +1,27 @@
+{
+  "slug": "deletion-of-the-kth-element-of-linked-list",
+  "title": "Deletion of the Kth element of Linked List",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Linked-List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > Fundamentals (Single LL)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "deletion-of-the-kth-element-of-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/delete-kth-node-from-singly-linked-list",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

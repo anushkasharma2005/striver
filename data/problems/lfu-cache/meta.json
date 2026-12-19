@@ -1,0 +1,39 @@
+{
+  "slug": "lfu-cache",
+  "title": "LFU Cache",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/lfu-cache/",
+  "difficulty": "hard",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Data Structure Design",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "lfu-cache",
+  "sourceSlug": "lfu-cache",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/lfu-cache",
+  "video": "https://www.youtube.com/watch?v=0PSB9y8ehbk&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=79",
+  "lcTags": [
+    "Hash Table",
+    "Linked List",
+    "Design",
+    "Doubly-Linked List"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "460"
+}

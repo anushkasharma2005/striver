@@ -1,0 +1,32 @@
+{
+  "slug": "set-matrix-zeroes",
+  "title": "Set Matrix Zeroes",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/set-matrix-zeroes/",
+  "difficulty": "medium",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "set-matrix-zeroes",
+  "sourceSlug": "set-matrix-zeroes",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/multi-dimensional-arrays/set-matrix-zeroes",
+  "video": "https://youtu.be/N0MgLvceX7M",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "73"
+}

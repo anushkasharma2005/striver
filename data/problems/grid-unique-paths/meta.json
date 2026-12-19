@@ -1,0 +1,32 @@
+{
+  "slug": "grid-unique-paths",
+  "title": "Grid unique paths",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/unique-paths/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on grids",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "unique-paths",
+  "sourceSlug": "grid-unique-paths",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/grid-unique-paths",
+  "video": "https://www.youtube.com/watch?v=sdE0A2Oxofw",
+  "lcTags": [
+    "Math",
+    "Dynamic Programming",
+    "Combinatorics"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "62"
+}

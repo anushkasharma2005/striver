@@ -1,0 +1,33 @@
+{
+  "slug": "maximum-depth-in-bt",
+  "title": "Maximum Depth in BT",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+  "difficulty": "easy",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Medium Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "maximum-depth-of-binary-tree",
+  "sourceSlug": "maximum-depth-in-bt",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/maximum-depth-in-binary-tree",
+  "video": "https://youtu.be/eD3tmO66aBA",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "status": "solved",
+  "starred": false,
+  "lastSolved": "2026-05-20",
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "104"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "recursive-insertion-sort",
+  "title": "Recursive Insertion Sort",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Sorting"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Sorting > Algorithms",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "recursive-insertion-sort",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/recursive-insertion-sort",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

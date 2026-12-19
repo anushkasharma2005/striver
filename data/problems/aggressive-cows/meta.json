@@ -1,0 +1,32 @@
+{
+  "slug": "aggressive-cows",
+  "title": "Aggressive Cows",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Search on Answer",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "aggressive-cows",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/aggressive-cows",
+  "video": "https://youtu.be/R_Mfw4ew-Vo",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

@@ -1,0 +1,91 @@
+:root {
+  --bg: #121214; --panel: #19191c; --line: #26262b; --fg: #d8d8dc; --mute: #77777f; --accent: #9db8a4;
+  --todo: #3a3a42; --attempted: #c9a96e; --solved: #8fb996; --revise: #c78f8f;
+  --mono: ui-monospace, 'JetBrains Mono', 'Fira Code', monospace;
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.6 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased }
+a { color: inherit; text-decoration: none }
+a:hover { color: var(--accent) }
+.shell { max-width: 880px; margin: 0 auto; padding: 40px 24px 120px }
+header { margin-bottom: 40px }
+.logo { font-size: 13px; letter-spacing: .3em; text-transform: uppercase; color: var(--mute) }
+input, select, textarea, button { font: inherit; color: inherit; background: transparent; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; outline: none }
+input:focus, select:focus, textarea:focus { border-color: var(--mute) }
+select option { background: var(--panel) }
+button { cursor: pointer; color: var(--mute); transition: .15s }
+button:hover, button.on { color: var(--fg); border-color: var(--mute) }
+.muted, .empty { color: var(--mute) } .empty { padding: 24px 0; text-align: center }
+.err { color: var(--revise) }
+
+.stats { display: flex; gap: 40px; align-items: flex-end; flex-wrap: wrap; margin-bottom: 32px }
+.stats > div:not(.heat) { display: flex; flex-direction: column }
+.stats b { font-size: 34px; font-weight: 300; line-height: 1 }
+.stats span { font-size: 12px; color: var(--mute); margin-top: 4px }
+.heat { display: grid; grid-template-rows: repeat(7, 9px); grid-auto-flow: column; gap: 3px; margin-left: auto }
+.heat i { width: 9px; height: 9px; border-radius: 2px; background: var(--panel) }
+.heat .h1 { background: #2f3f33 } .heat .h2 { background: #4b6b52 } .heat .h3 { background: #6c9a76 } .heat .h4 { background: var(--solved) }
+
+.topics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px }
+.topic { position: relative; overflow: hidden; display: flex; gap: 8px; padding: 4px 12px; font-size: 13px }
+.topic em { font-style: normal; opacity: .6 }
+.topic u { position: absolute; left: 0; bottom: 0; height: 2px; background: var(--accent); opacity: .7 }
+.topic.on { border-color: var(--accent); color: var(--fg) }
+
+.bar, .add, .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px }
+.bar input { flex: 1; min-width: 140px }
+.add { padding: 14px; background: var(--panel); border-radius: 8px } .add input { flex: 1 1 160px }
+
+.rows { list-style: none; margin: 0; padding: 0 }
+.rows li { display: flex; align-items: center; gap: 12px; padding: 9px 4px; border-bottom: 1px solid var(--line) }
+.rows li:hover { background: var(--panel) }
+.rows li > a { flex: 0 1 auto }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--todo); flex: none }
+.dot.attempted { background: var(--attempted) } .dot.solved { background: var(--solved) } .dot.revise { background: var(--revise) }
+.star { color: var(--attempted); font-size: 12px }
+.tags { margin-left: auto; font-size: 12px; color: var(--mute) }
+.diff { font-size: 11px; color: var(--mute); width: 52px; text-align: right }
+.diff.easy { color: var(--solved) } .diff.medium { color: var(--attempted) } .diff.hard { color: var(--revise) }
+.langs { font: 11px var(--mono); color: var(--mute); width: 56px; text-align: right }
+
+.back { font-size: 13px; color: var(--mute) }
+h1 { font-weight: 400; font-size: 28px; margin: 12px 0 20px; display: flex; align-items: center; gap: 12px }
+.starbtn { border: 0; font-size: 18px; padding: 0 } .starbtn.on { color: var(--attempted) }
+.meta { align-items: center } .meta .wide { flex: 1 1 220px }
+.notes { width: 100%; resize: vertical; margin: 12px 0 28px; line-height: 1.7; background: var(--panel); border-color: transparent; padding: 14px }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; align-items: center }
+.tabs > button.on { border-color: var(--accent); color: var(--fg) }
+.newsol { display: inline-flex; gap: 6px }
+.solmeta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px }
+.solmeta input { flex: 1 1 120px }
+.sol .cm-editor { border-radius: 8px; font: 13.5px/1.6 var(--mono); border: 1px solid var(--line) }
+.sol .cm-editor.cm-focused { outline: none; border-color: var(--mute) }
+.danger { margin-top: 48px; font-size: 12px }
+.danger:hover { color: var(--revise); border-color: var(--revise) }
+@media (max-width: 640px) { .tags, .langs { display: none } .heat { margin-left: 0 } }
+
+.links { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 4px 0 20px; font-size: 13px }
+.links a { color: var(--accent) }
+.chip { font-size: 11px; padding: 1px 9px; border: 1px solid var(--line); border-radius: 99px; color: var(--mute) }
+.chip.dim { opacity: .7 }
+.statement { margin: 0 0 24px; background: var(--panel); border-radius: 8px; padding: 14px 20px }
+.statement summary { cursor: pointer; color: var(--mute); font-size: 12px; letter-spacing: .15em; text-transform: uppercase }
+.statement > div { margin-top: 12px; line-height: 1.7 }
+.statement pre { background: var(--bg); padding: 10px 14px; border-radius: 6px; overflow: auto; font: 13px var(--mono); white-space: pre-wrap }
+.statement code { font: 13px var(--mono); background: var(--bg); padding: 1px 5px; border-radius: 4px }
+.statement pre code { background: none; padding: 0 }
+.statement img { max-width: 100%; background: #fff; border-radius: 4px }
+.statement p { margin: .7em 0 }
+
+.lcbtn { font: 11px var(--mono); padding: 1px 8px; border: 1px solid var(--line); border-radius: 5px; color: var(--mute); flex: none }
+.lcbtn:hover { color: var(--accent); border-color: var(--accent) }
+.links a.lcbtn.big { font: 13px inherit; padding: 5px 14px; color: var(--accent); border-color: var(--accent) }
+.links a.lcbtn.big:hover { background: var(--accent); color: var(--bg) }
+
+.editor { border: 1px solid var(--line); border-radius: 8px; overflow: hidden }
+.edbar { display: flex; gap: 6px; align-items: center; padding: 5px 8px; background: #1b1b20; font-size: 12px; color: var(--mute) }
+.edbar span { margin-right: auto; font-family: var(--mono) }
+.edbar button { padding: 1px 8px; font-size: 12px }
+.editor .cm-editor { border: 0 !important; border-radius: 0; background: #16161a }
+.editor .cm-gutters { background: #16161a; border: 0 }
+.editor.full { position: fixed; inset: 0; z-index: 10; border-radius: 0; background: #16161a }

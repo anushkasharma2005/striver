@@ -1,0 +1,32 @@
+{
+  "slug": "ninja-s-training",
+  "title": "Ninja's training",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > 2D DP",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > State Transition DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "ninja's-training",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/ninjas-training",
+  "video": "https://www.youtube.com/watch?v=AE39gJYuRog",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

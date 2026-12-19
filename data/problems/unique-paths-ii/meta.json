@@ -1,0 +1,37 @@
+{
+  "slug": "unique-paths-ii",
+  "title": "Unique paths II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/unique-paths-ii/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on grids",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > State Transition DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "unique-paths-ii",
+  "sourceSlug": "unique-paths-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/unique-paths-ii-obstacles",
+  "video": "https://www.youtube.com/watch?v=TmhpgXScLyY",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Matrix"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "63"
+}

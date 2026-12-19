@@ -1,0 +1,33 @@
+{
+  "slug": "fibonacci-number",
+  "title": "Fibonacci Number",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/fibonacci-number/",
+  "difficulty": "easy",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Recursion",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "fibonacci-number",
+  "sourceSlug": "fibonacci-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/fibonacci-number",
+  "video": "https://www.youtube.com/watch?v=kvRjNm4rVBE&list=PLgUwDviBIf0rGlzIn_7rsaR2FQ5e6ZOL9&index=5",
+  "lcTags": [
+    "Math",
+    "Dynamic Programming",
+    "Recursion",
+    "Memoization"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "509"
+}

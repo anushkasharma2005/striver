@@ -1,0 +1,27 @@
+{
+  "slug": "set-the-rightmost-unset-bit",
+  "title": "Set the Rightmost Unset Bit",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Bit Manipulation"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Bit Manipulation > Bit Fundamentals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "set-the-rightmost-unset-bit",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/bit-manipulation/set-the-rightmost-unset-bit",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

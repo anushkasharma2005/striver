@@ -1,0 +1,31 @@
+{
+  "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+  "title": "Best Time to Buy and Sell Stock with Cooldown",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on stocks",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "best-time-to-buy-and-sell-stock-with-cooldown",
+  "sourceSlug": "best-time-to-buy-and-sell-stock-with-cooldown",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/best-time-to-buy-and-sell-stock-with-cooldown",
+  "video": "https://youtu.be/IGIe46xw3YY",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "309"
+}

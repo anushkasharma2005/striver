@@ -1,0 +1,35 @@
+{
+  "slug": "find-missing-number",
+  "title": "Find missing number",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/missing-number/",
+  "difficulty": "easy",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > Logic Building",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "missing-number",
+  "sourceSlug": "find-missing-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/bit-manipulation/missing-number-solutions",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Math",
+    "Binary Search",
+    "Bit Manipulation",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "268"
+}

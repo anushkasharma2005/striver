@@ -1,0 +1,38 @@
+{
+  "slug": "trie-implementation-and-advanced-operations",
+  "title": "Trie Implementation and Advanced Operations",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/implement-trie-ii-prefix-tree/",
+  "difficulty": "medium",
+  "topics": [
+    "Tries"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Tries > Theory",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Tries > Trie",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "implement-trie-ii-prefix-tree",
+  "sourceSlug": "trie-implementation-and-advanced-operations",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/tries/trie-ii-count-words-erase",
+  "video": "",
+  "lcTags": [
+    "Hash Table",
+    "String",
+    "Design",
+    "Trie"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1804"
+}

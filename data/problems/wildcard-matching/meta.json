@@ -1,0 +1,38 @@
+{
+  "slug": "wildcard-matching",
+  "title": "Wildcard matching",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/wildcard-matching/",
+  "difficulty": "hard",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on strings",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Sequence DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "wildcard-matching",
+  "sourceSlug": "wildcard-matching",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/wildcard-matching",
+  "video": "https://youtu.be/ZmlQ3vgAOMo",
+  "lcTags": [
+    "String",
+    "Dynamic Programming",
+    "Greedy",
+    "Recursion"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "44"
+}

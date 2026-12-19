@@ -1,0 +1,32 @@
+{
+  "slug": "check-if-a-number-is-power-of-2-or-not",
+  "title": "Check if a Number is Power of 2 or Not",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/power-of-two/",
+  "difficulty": "easy",
+  "topics": [
+    "Bit Manipulation"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Bit Manipulation > Bit Fundamentals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "power-of-two",
+  "sourceSlug": "check-if-a-number-is-power-of-2-or-not",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/bit-manipulation/check-if-a-number-is-a-power-of-two",
+  "video": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV",
+  "lcTags": [
+    "Math",
+    "Bit Manipulation",
+    "Recursion"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "231"
+}

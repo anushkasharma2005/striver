@@ -1,0 +1,32 @@
+{
+  "slug": "minimum-cost-to-connect-sticks",
+  "title": "Minimum Cost to Connect Sticks",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/minimum-cost-to-connect-sticks/",
+  "difficulty": "medium",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > FAQs",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "minimum-cost-to-connect-sticks",
+  "sourceSlug": "minimum-cost-to-connect-sticks",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/minimum-cost-to-connect-sticks",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Greedy",
+    "Heap (Priority Queue)"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1167"
+}

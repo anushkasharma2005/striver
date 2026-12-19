@@ -1,0 +1,33 @@
+{
+  "slug": "hand-of-straights",
+  "title": "Hand of Straights",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/hand-of-straights/",
+  "difficulty": "medium",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > FAQs",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "hand-of-straights",
+  "sourceSlug": "hand-of-straights",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/hand-of-straights",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Greedy",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "846"
+}

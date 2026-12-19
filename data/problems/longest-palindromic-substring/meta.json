@@ -1,0 +1,33 @@
+{
+  "slug": "longest-palindromic-substring",
+  "title": "Longest Palindromic Substring",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+  "difficulty": "medium",
+  "topics": [
+    "Strings (Basic and Medium)"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Basic and Medium) > Substring Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "longest-palindromic-substring",
+  "sourceSlug": "longest-palindromic-substring",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/longest-palindromic-substring",
+  "video": "",
+  "lcTags": [
+    "Two Pointers",
+    "String",
+    "Dynamic Programming",
+    "Manacher"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "5"
+}

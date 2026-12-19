@@ -1,0 +1,30 @@
+{
+  "slug": "check-if-the-array-is-sorted-ii",
+  "title": "Check if the Array is Sorted II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/#:~:text=Input%3A%20nums%20%3D%20%5B2%2C,no%20rotation)%20to%20make%20nums.",
+  "difficulty": "easy",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Recursion",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "check-if-array-is-sorted-and-rotated",
+  "sourceSlug": "check-if-the-array-is-sorted-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/check-if-an-array-is-sorted-in-ascending-order",
+  "video": "https://youtu.be/37E9ckMDdTk?t=17224",
+  "lcTags": [
+    "Array"
+  ],
+  "status": "solved",
+  "starred": false,
+  "lastSolved": "2026-05-23",
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1752"
+}

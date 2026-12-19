@@ -1,0 +1,37 @@
+{
+  "slug": "longest-common-subsequence",
+  "title": "Longest common subsequence",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/longest-common-subsequence/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on strings",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Sequence DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "longest-common-subsequence",
+  "sourceSlug": "longest-common-subsequence",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/longest-common-subsequence",
+  "video": "https://youtu.be/-zI4mrF2Pb4",
+  "lcTags": [
+    "String",
+    "Dynamic Programming",
+    "Longest Common Subsequence"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1143"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "most-stones-removed-with-same-row-or-column",
+  "title": "Most stones removed with same row or column",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Hard Problems II",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "most-stones-removed-with-same-row-or-column",
+  "sourceSlug": "most-stones-removed-with-same-row-or-column",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/most-stones-removed-same-row-column",
+  "video": "https://youtu.be/OwMNX8SPavM",
+  "lcTags": [
+    "Hash Table",
+    "Depth-First Search",
+    "Union-Find",
+    "Graph Theory",
+    "Bipartite Graph"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "947"
+}

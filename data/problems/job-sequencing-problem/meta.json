@@ -1,0 +1,32 @@
+{
+  "slug": "job-sequencing-problem",
+  "title": "Job sequencing Problem",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Scheduling and Interval Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Greedy Algorithms > Intervals & Scheduling",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "job-sequencing-problem",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/job-sequencing-problem",
+  "video": "https://youtu.be/QbwltemZbRg?si=wvcemJ5BLPlTRmkG",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

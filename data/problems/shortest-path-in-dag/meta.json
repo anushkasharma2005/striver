@@ -1,0 +1,32 @@
+{
+  "slug": "shortest-path-in-dag",
+  "title": "Shortest path in DAG",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Hard Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Shortest Path",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "shortest-path-in-dag",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/shortest-path-in-a-directed-acyclic-graph-dag",
+  "video": "https://www.youtube.com/watch?v=ZUFQfFaU-8U&list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn&index=27",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

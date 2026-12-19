@@ -1,0 +1,39 @@
+{
+  "slug": "print-all-nodes-at-a-distance-of-k-in-bt",
+  "title": "Print all nodes at a distance of K in BT",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > BFS",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "all-nodes-distance-k-in-binary-tree",
+  "sourceSlug": "print-all-nodes-at-a-distance-of-k-in-bt",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/nodes-distance-k-binary-tree",
+  "video": "https://youtu.be/i9ORlEy6EsI",
+  "lcTags": [
+    "Hash Table",
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "863"
+}

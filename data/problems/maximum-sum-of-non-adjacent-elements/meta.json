@@ -1,0 +1,31 @@
+{
+  "slug": "maximum-sum-of-non-adjacent-elements",
+  "title": "Maximum sum of non adjacent elements",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/house-robber/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > 1D DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "house-robber",
+  "sourceSlug": "maximum-sum-of-non-adjacent-elements",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/maximum-sum-of-non-adjacent-elements",
+  "video": "https://www.youtube.com/watch?v=GrMBfJNk_NY",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "198"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "longest-bitonic-subsequence",
+  "title": "Longest Bitonic Subsequence",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > LIS",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "longest-bitonic-subsequence",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/longest-bitonic-subsequence",
+  "video": "https://youtu.be/y4vN0WNdrlg",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

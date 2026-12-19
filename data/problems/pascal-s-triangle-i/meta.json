@@ -1,0 +1,31 @@
+{
+  "slug": "pascal-s-triangle-i",
+  "title": "Pascal's Triangle I",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/pascals-triangle/",
+  "difficulty": "easy",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "pascals-triangle",
+  "sourceSlug": "pascals-triangle-i",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/multi-dimensional-arrays/pascals-triangle-first-n-rows",
+  "video": "https://youtu.be/bR7mQgwQ_o8",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "118"
+}

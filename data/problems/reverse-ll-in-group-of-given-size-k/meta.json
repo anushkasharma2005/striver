@@ -1,0 +1,37 @@
+{
+  "slug": "reverse-ll-in-group-of-given-size-k",
+  "title": "Reverse LL in group of given size K",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+  "difficulty": "hard",
+  "topics": [
+    "Linked-List",
+    "Linked List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > FAQs (Hard)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Linked List > Reversal & Rewiring",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "reverse-nodes-in-k-group",
+  "sourceSlug": "reverse-ll-in-group-of-given-size-k",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/reverse-linked-list-k-groups",
+  "video": "https://youtu.be/lIar1skcQYI?si=_jFghHKX4eaK36a1",
+  "lcTags": [
+    "Linked List",
+    "Recursion"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "25"
+}

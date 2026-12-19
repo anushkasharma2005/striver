@@ -1,0 +1,37 @@
+{
+  "slug": "combination-sum",
+  "title": "Combination Sum",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/combination-sum/",
+  "difficulty": "medium",
+  "topics": [
+    "Recursion",
+    "Recursion and Backtracking"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > FAQs (Medium)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Recursion and Backtracking > Subsets & Combinations",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "combination-sum",
+  "sourceSlug": "combination-sum",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/combination-sum",
+  "video": "https://www.youtube.com/watch?v=OyZFFqQtu98&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=49",
+  "lcTags": [
+    "Array",
+    "Backtracking"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "39"
+}

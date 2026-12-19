@@ -1,0 +1,27 @@
+{
+  "slug": "implement-queue-using-linkedlist",
+  "title": "Implement queue using Linkedlist",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Stack / Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > Implementation",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "implement-queue-using-linkedlist",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/implement-queue-using-linkedlist",
+  "video": "https://youtu.be/tqQ5fTamIN4?si=ofLt8Zt1ZvhikZ6w",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

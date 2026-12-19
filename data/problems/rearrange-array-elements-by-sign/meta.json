@@ -1,0 +1,32 @@
+{
+  "slug": "rearrange-array-elements-by-sign",
+  "title": "Rearrange array elements by sign",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+  "difficulty": "medium",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "rearrange-array-elements-by-sign",
+  "sourceSlug": "rearrange-array-elements-by-sign",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/rearrange-array-elements-by-sign",
+  "video": "https://youtu.be/h4aBagy4Uok",
+  "lcTags": [
+    "Array",
+    "Two Pointers",
+    "Simulation"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "2149"
+}

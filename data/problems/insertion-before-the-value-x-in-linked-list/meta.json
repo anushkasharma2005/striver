@@ -1,0 +1,27 @@
+{
+  "slug": "insertion-before-the-value-x-in-linked-list",
+  "title": "Insertion before the value X in Linked List",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Linked-List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > Fundamentals (Single LL)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "insertion-before-the-value-x-in-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/insert-node-before-value-x-in-linked-list",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

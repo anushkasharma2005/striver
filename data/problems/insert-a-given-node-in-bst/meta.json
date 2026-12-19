@@ -1,0 +1,37 @@
+{
+  "slug": "insert-a-given-node-in-bst",
+  "title": "Insert a given node in BST",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > Medium",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search Trees > Inorder Traversal",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "insert-into-a-binary-search-tree",
+  "sourceSlug": "insert-a-given-node-in-bst",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/insert-into-a-binary-search-tree",
+  "video": "https://youtu.be/FiFiNvM29ps",
+  "lcTags": [
+    "Tree",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "701"
+}

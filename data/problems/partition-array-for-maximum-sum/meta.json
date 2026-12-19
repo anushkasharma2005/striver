@@ -1,0 +1,31 @@
+{
+  "slug": "partition-array-for-maximum-sum",
+  "title": "Partition Array for Maximum Sum",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/partition-array-for-maximum-sum/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > MCM DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "partition-array-for-maximum-sum",
+  "sourceSlug": "partition-array-for-maximum-sum",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/partition-array-for-maximum-sum",
+  "video": "https://youtu.be/PhWWJmaKfMc",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1043"
+}

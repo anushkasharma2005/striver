@@ -1,0 +1,38 @@
+{
+  "slug": "correct-bst-with-two-nodes-swapped",
+  "title": "Correct BST with two nodes swapped",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/recover-binary-search-tree/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search Trees > Inorder Traversal",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "recover-binary-search-tree",
+  "sourceSlug": "correct-bst-with-two-nodes-swapped",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/recover-binary-search-tree",
+  "video": "https://youtu.be/ZWGW7FminDM",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "99"
+}

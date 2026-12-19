@@ -1,0 +1,32 @@
+{
+  "slug": "left-rotate-array-by-one",
+  "title": "Left Rotate Array by One",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/rotate-array/",
+  "difficulty": "medium",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > Fundamentals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "rotate-array",
+  "sourceSlug": "left-rotate-array-by-one",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/left-rotate-array-by-one",
+  "video": "https://youtu.be/wvcQg43_V8U?t=61",
+  "lcTags": [
+    "Array",
+    "Math",
+    "Two Pointers"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "189"
+}

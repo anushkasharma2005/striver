@@ -1,0 +1,27 @@
+{
+  "slug": "count-all-subsequences-with-sum-k",
+  "title": "Count all subsequences with sum K",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Recursion"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > Subsequence Pattern Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "count-all-subsequences-with-sum-k",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/count-subsequences-with-sum-k",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "triangle",
+  "title": "Triangle",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/triangle/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on grids",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "triangle",
+  "sourceSlug": "triangle",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/triangle-minimum-path-sum",
+  "video": "https://www.youtube.com/watch?v=SrP-PiLSYC0",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "120"
+}

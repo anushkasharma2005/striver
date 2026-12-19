@@ -1,0 +1,27 @@
+{
+  "slug": "unbounded-knapsack",
+  "title": "Unbounded knapsack",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on subsequences",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "unbounded-knapsack",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/unbounded-knapsack",
+  "video": "https://youtu.be/OgvOZ6OrJoY",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

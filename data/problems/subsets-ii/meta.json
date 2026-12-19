@@ -1,0 +1,38 @@
+{
+  "slug": "subsets-ii",
+  "title": "Subsets II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/subsets-ii/",
+  "difficulty": "medium",
+  "topics": [
+    "Recursion",
+    "Recursion and Backtracking"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > FAQs (Medium)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Recursion and Backtracking > Subsets & Combinations",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "subsets-ii",
+  "sourceSlug": "subsets-ii",
+  "article": "",
+  "video": "https://www.youtube.com/watch?v=RIn3gOkbhQE&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=53",
+  "lcTags": [
+    "Array",
+    "Backtracking",
+    "Bit Manipulation"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "90"
+}

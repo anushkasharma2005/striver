@@ -1,0 +1,27 @@
+{
+  "slug": "convert-min-heap-to-max-heap",
+  "title": "Convert Min Heap to Max Heap",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > Theory and Implementation",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "convert-min-heap-to-max-heap",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/convert-min-heap-to-max-heap",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "detect-a-cycle-in-an-undirected-graph",
+  "title": "Detect a cycle in an undirected graph",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/course-schedule/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Cycles",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Ordering & Connectivity",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "course-schedule",
+  "sourceSlug": "detect-a-cycle-in-an-undirected-graph",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/detect-a-cycle-in-an-undirected-graph",
+  "video": "https://youtu.be/zQ3zgFypzX4",
+  "lcTags": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort",
+    "Directed Acyclic Graph"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "207"
+}

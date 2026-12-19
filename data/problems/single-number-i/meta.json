@@ -1,0 +1,31 @@
+{
+  "slug": "single-number-i",
+  "title": "Single Number - I",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/single-number/",
+  "difficulty": "easy",
+  "topics": [
+    "Bit Manipulation"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Bit Manipulation > Problems",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "single-number",
+  "sourceSlug": "single-number---i",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/bit-manipulation/single-number-i",
+  "video": "https://youtu.be/bYWLJb3vCWY?t=1369",
+  "lcTags": [
+    "Array",
+    "Bit Manipulation"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "136"
+}

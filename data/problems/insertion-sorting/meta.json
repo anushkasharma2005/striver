@@ -1,0 +1,27 @@
+{
+  "slug": "insertion-sorting",
+  "title": "Insertion Sorting",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Sorting"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Sorting > Algorithms",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "insertion-sorting",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sorting/insertion-sort-algorithm",
+  "video": "https://youtu.be/HGk_ypEuS24?t=1900",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

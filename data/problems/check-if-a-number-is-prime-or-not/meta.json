@@ -1,0 +1,27 @@
+{
+  "slug": "check-if-a-number-is-prime-or-not",
+  "title": "Check if a Number is Prime or Not",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Recursion",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "check-if-a-number-is-prime-or-not",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/maths-and-number-theory/check-if-a-number-is-prime-or-not",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

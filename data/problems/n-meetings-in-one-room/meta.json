@@ -1,0 +1,32 @@
+{
+  "slug": "n-meetings-in-one-room",
+  "title": "N meetings in one room",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Scheduling and Interval Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Greedy Algorithms > Intervals & Scheduling",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "n-meetings-in-one-room",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/n-meetings-in-one-room",
+  "video": "https://youtu.be/mKfhTotEguk?si=2RELeq18mpmIIN3Q",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

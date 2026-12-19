@@ -1,0 +1,35 @@
+{
+  "slug": "bst-iterator",
+  "title": "BST iterator",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/binary-search-tree-iterator/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > FAQs",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "binary-search-tree-iterator",
+  "sourceSlug": "bst-iterator",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/binary-search-tree-iterator",
+  "video": "https://youtu.be/D2jMcmxU4bs",
+  "lcTags": [
+    "Stack",
+    "Tree",
+    "Design",
+    "Binary Search Tree",
+    "Binary Tree",
+    "Iterator"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "173"
+}

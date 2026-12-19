@@ -1,0 +1,27 @@
+{
+  "slug": "xor-of-numbers-in-a-given-range",
+  "title": "XOR of numbers in a given range",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Bit Manipulation"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Bit Manipulation > Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "xor-of-numbers-in-a-given-range",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/bit-manipulation/xor-of-numbers-in-a-range-l-to-r",
+  "video": "https://youtu.be/WqGb7159h7Q?si=uGUEbNUUaIN_6Vvr",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

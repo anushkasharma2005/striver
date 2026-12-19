@@ -1,0 +1,27 @@
+{
+  "slug": "remove-duplicates-from-sorted-dll",
+  "title": "Remove duplicates from sorted DLL",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Linked-List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > FAQS (DLL)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "remove-duplicated-from-sorted-dll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/remove-duplicates-from-a-sorted-doubly-linked-list",
+  "video": "https://youtu.be/YJKVTnOJXSY?si=AsZoNUoewetsBjr0",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

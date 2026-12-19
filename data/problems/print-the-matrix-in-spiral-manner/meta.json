@@ -1,0 +1,32 @@
+{
+  "slug": "print-the-matrix-in-spiral-manner",
+  "title": "Print the matrix in spiral manner",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/spiral-matrix/",
+  "difficulty": "medium",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "spiral-matrix",
+  "sourceSlug": "print-the-matrix-in-spiral-manner",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/multi-dimensional-arrays/spiral-traversal-of-a-matrix",
+  "video": "https://youtu.be/3Zv-s9UUrFM",
+  "lcTags": [
+    "Array",
+    "Matrix",
+    "Simulation"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "54"
+}

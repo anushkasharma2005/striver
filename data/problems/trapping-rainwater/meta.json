@@ -1,0 +1,40 @@
+{
+  "slug": "trapping-rainwater",
+  "title": "Trapping Rainwater",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/trapping-rain-water/",
+  "difficulty": "hard",
+  "topics": [
+    "Stack / Queues",
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > FAQs",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Arrays > Two Pointers",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "trapping-rain-water",
+  "sourceSlug": "trapping-rainwater",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/trapping-rain-water",
+  "video": "https://youtu.be/1_5VuquLbXg?si=NFG6df318_6OtGvg",
+  "lcTags": [
+    "Array",
+    "Two Pointers",
+    "Dynamic Programming",
+    "Stack",
+    "Monotonic Stack"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "42"
+}

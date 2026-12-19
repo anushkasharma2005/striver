@@ -1,0 +1,38 @@
+{
+  "slug": "inorder-successor-and-predecessor-in-bst",
+  "title": "Inorder successor and predecessor in BST",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/inorder-successor-in-bst/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > Medium",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search Trees > Inorder Traversal",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "inorder-successor-in-bst",
+  "sourceSlug": "inorder-successor-and-predecessor-in-bst",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/inorder-successor-and-predecessor-in-a-bst",
+  "video": "https://youtu.be/SXKAD2svfmI",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "285"
+}

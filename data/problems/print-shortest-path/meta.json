@@ -1,0 +1,27 @@
+{
+  "slug": "print-shortest-path",
+  "title": "Print Shortest Path",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Shortest Path Algorithms",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "print-shortest-path-",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/print-shortest-path",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

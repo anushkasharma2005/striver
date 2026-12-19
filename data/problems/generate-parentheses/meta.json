@@ -1,0 +1,39 @@
+{
+  "slug": "generate-parentheses",
+  "title": "Generate Parentheses",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/generate-parentheses/",
+  "difficulty": "medium",
+  "topics": [
+    "Recursion",
+    "Recursion and Backtracking"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > Implementation Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Recursion and Backtracking > Subsets & Combinations",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "generate-parentheses",
+  "sourceSlug": "generate-parentheses",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/generate-parentheses",
+  "video": "",
+  "lcTags": [
+    "String",
+    "Dynamic Programming",
+    "Backtracking",
+    "Bracket Sequences"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "22"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "find-the-intersection-point-of-y-ll",
+  "title": "Find the intersection point of Y LL",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+  "difficulty": "easy",
+  "topics": [
+    "Linked-List",
+    "Linked List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > FAQs (Medium)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Linked List > Fast & Slow Pointers",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "intersection-of-two-linked-lists",
+  "sourceSlug": "find-the-intersection-point-of-y-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/intersection-of-two-linked-lists",
+  "video": "https://youtu.be/0DYoPz2Tpt4?si=L-uJs5yXUxj4VJM2",
+  "lcTags": [
+    "Hash Table",
+    "Linked List",
+    "Two Pointers"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "160"
+}

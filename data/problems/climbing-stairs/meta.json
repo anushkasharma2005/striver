@@ -1,0 +1,32 @@
+{
+  "slug": "climbing-stairs",
+  "title": "Climbing stairs",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/climbing-stairs/",
+  "difficulty": "easy",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > 1D DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "climbing-stairs",
+  "sourceSlug": "climbing-stairs",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/climbing-stairs",
+  "video": "https://youtu.be/mLfjzJsN8us",
+  "lcTags": [
+    "Math",
+    "Dynamic Programming",
+    "Memoization"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "70"
+}

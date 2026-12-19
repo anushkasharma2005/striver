@@ -1,0 +1,36 @@
+{
+  "slug": "best-time-to-buy-and-sell-stock-iv",
+  "title": "Best time to buy and sell stock IV",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+  "difficulty": "hard",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on stocks",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > State Transition DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "best-time-to-buy-and-sell-stock-iv",
+  "sourceSlug": "best-time-to-buy-and-sell-stock-iv",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/best-time-to-buy-and-sell-stock-iv",
+  "video": "https://youtu.be/IV1dHbk5CDc",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "188"
+}

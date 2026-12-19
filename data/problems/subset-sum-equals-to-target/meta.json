@@ -1,0 +1,27 @@
+{
+  "slug": "subset-sum-equals-to-target",
+  "title": "Subset sum equals to target",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on subsequences",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "subset-sum-equals-to-target",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/subset-sum-equal-to-target",
+  "video": "https://www.youtube.com/watch?v=rYkfBRtMJr8&list=PLgUwDviBIf0p4ozDR_kJJkONnb1wdx2Ma&index=52",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

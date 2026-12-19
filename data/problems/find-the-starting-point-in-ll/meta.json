@@ -1,0 +1,39 @@
+{
+  "slug": "find-the-starting-point-in-ll",
+  "title": "Find the starting point in LL",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
+  "difficulty": "medium",
+  "topics": [
+    "Linked-List",
+    "Linked List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > FAQs (Medium)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Linked List > Fast & Slow Pointers",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "linked-list-cycle-ii",
+  "sourceSlug": "find-the-starting-point-in-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/find-start-of-cycle-linked-list",
+  "video": "https://youtu.be/2Kd0KKmmHFc?si=7UreDPRjRvapeVB0",
+  "lcTags": [
+    "Hash Table",
+    "Linked List",
+    "Two Pointers",
+    "Floyd's Cycle Finding Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "142"
+}

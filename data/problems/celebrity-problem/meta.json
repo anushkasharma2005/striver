@@ -1,0 +1,38 @@
+{
+  "slug": "celebrity-problem",
+  "title": "Celebrity Problem",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/find-the-celebrity/",
+  "difficulty": "medium",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > FAQs",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Data Structure Design",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "find-the-celebrity",
+  "sourceSlug": "celebrity-problem",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/celebrity-problem",
+  "video": "https://youtu.be/cEadsbTeze4?si=olXYfOs7l-SEn2zl",
+  "lcTags": [
+    "Two Pointers",
+    "Graph Theory",
+    "Interactive"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "277"
+}

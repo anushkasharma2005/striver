@@ -1,0 +1,33 @@
+{
+  "slug": "check-if-two-trees-are-identical-or-not",
+  "title": "Check if two trees are identical or not",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/same-tree/",
+  "difficulty": "easy",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Medium Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "same-tree",
+  "sourceSlug": "check-if-two-trees-are-identical-or-not",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/check-identical-binary-trees",
+  "video": "https://youtu.be/BhuvF_-PWS0",
+  "lcTags": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "status": "solved",
+  "starred": false,
+  "lastSolved": "2026-05-20",
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "100"
+}

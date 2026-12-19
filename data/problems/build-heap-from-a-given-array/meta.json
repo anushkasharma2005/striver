@@ -1,0 +1,32 @@
+{
+  "slug": "build-heap-from-a-given-array",
+  "title": "Build heap from a given Array",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Heaps"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Heaps > Theory and Implementation",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Heaps > Heap / Priority Queue",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "build-heap-from-a-given-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/heaps-and-priority-queues/build-heap-from-a-given-array",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

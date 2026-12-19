@@ -1,0 +1,39 @@
+{
+  "slug": "detect-a-loop-in-ll",
+  "title": "Detect a loop in LL",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/linked-list-cycle/",
+  "difficulty": "easy",
+  "topics": [
+    "Linked-List",
+    "Linked List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > FAQs (Medium)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Linked List > Fast & Slow Pointers",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "linked-list-cycle",
+  "sourceSlug": "detect-a-loop-in-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/detect-cycle-linked-list",
+  "video": "https://youtu.be/wiOo4DC5GGA?si=zagt6O6tFXc4_3cx",
+  "lcTags": [
+    "Hash Table",
+    "Linked List",
+    "Two Pointers",
+    "Floyd's Cycle Finding Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "141"
+}

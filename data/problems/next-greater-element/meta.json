@@ -1,0 +1,39 @@
+{
+  "slug": "next-greater-element",
+  "title": "Next Greater Element",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/next-greater-element-i/",
+  "difficulty": "easy",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > Monotonic Stack",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Monotonic Stack / Queue",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "next-greater-element-i",
+  "sourceSlug": "next-greater-element",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/next-greater-element",
+  "video": "https://youtu.be/e7XQLtOQM3I?si=QdcHpTtx6gAHsext",
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "Stack",
+    "Monotonic Stack"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "496"
+}

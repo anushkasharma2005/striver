@@ -1,0 +1,33 @@
+{
+  "slug": "postorder-traversal",
+  "title": "Postorder Traversal",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+  "difficulty": "easy",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Theory/Traversals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "binary-tree-postorder-traversal",
+  "sourceSlug": "postorder-traversal",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/postorder-traversal-in-binary-trees",
+  "video": "https://youtu.be/2YBhNLodD8Q",
+  "lcTags": [
+    "Stack",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "145"
+}

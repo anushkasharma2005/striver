@@ -1,0 +1,32 @@
+{
+  "slug": "frog-jump-with-k-distances",
+  "title": "Frog jump with K distances",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > 1D DP",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > State Transition DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "frog-jump-with-k-distances",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/frog-jump-with-k-distances",
+  "video": "https://www.youtube.com/watch?v=Kmh3rhyEtB8",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

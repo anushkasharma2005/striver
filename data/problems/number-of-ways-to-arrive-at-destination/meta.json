@@ -1,0 +1,34 @@
+{
+  "slug": "number-of-ways-to-arrive-at-destination",
+  "title": "Number of ways to arrive at destination",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Shortest Path Algorithms",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "number-of-ways-to-arrive-at-destination",
+  "sourceSlug": "number-of-ways-to-arrive-at-destination",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/number-of-ways-to-arrive-at-destination",
+  "video": "https://youtu.be/_-0mx0SmYxA",
+  "lcTags": [
+    "Dynamic Programming",
+    "Graph Theory",
+    "Topological Sort",
+    "Shortest Path",
+    "Dijkstra's Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1976"
+}

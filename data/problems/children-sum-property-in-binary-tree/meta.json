@@ -1,0 +1,27 @@
+{
+  "slug": "children-sum-property-in-binary-tree",
+  "title": "Children Sum Property in Binary Tree",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Medium Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "children-sum-property-in-binary-tree",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/children-sum-property-in-binary-tree",
+  "video": "https://youtu.be/fnmisPM6cVo",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

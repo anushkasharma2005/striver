@@ -1,0 +1,40 @@
+{
+  "slug": "bipartite-graph",
+  "title": "Bipartite graph",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/is-graph-bipartite/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Cycles",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > BFS / DFS",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "is-graph-bipartite",
+  "sourceSlug": "bipartite-graph",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/bipartite-graph",
+  "video": "https://youtu.be/KG5YFfR0j8A",
+  "lcTags": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Graph Theory",
+    "Graph Coloring",
+    "Bipartite Graph"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "785"
+}

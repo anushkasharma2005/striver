@@ -1,0 +1,27 @@
+{
+  "slug": "selection-sort",
+  "title": "Selection Sort",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Sorting"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Sorting > Algorithms",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "selection-sort",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sorting/selection-sort-algorithm",
+  "video": "https://youtu.be/HGk_ypEuS24?t=167",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "kadane-s-algorithm",
+  "title": "Kadane's Algorithm",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/maximum-subarray/",
+  "difficulty": "medium",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Arrays > Linear Scan",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "maximum-subarray",
+  "sourceSlug": "kadane's-algorithm",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/kadanes-algorithm",
+  "video": "https://youtu.be/AHZpyENo7k4",
+  "lcTags": [
+    "Array",
+    "Divide and Conquer",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "53"
+}

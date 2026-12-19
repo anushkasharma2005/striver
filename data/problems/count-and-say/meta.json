@@ -1,0 +1,30 @@
+{
+  "slug": "count-and-say",
+  "title": "Count and say",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/count-and-say/",
+  "difficulty": "medium",
+  "topics": [
+    "Strings (Advanced Algo)"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Advanced Algo) > Medium Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "count-and-say",
+  "sourceSlug": "count-and-say",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/count-and-say",
+  "video": "",
+  "lcTags": [
+    "String"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "38"
+}

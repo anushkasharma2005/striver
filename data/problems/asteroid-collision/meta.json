@@ -1,0 +1,38 @@
+{
+  "slug": "asteroid-collision",
+  "title": "Asteroid Collision",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/asteroid-collision/",
+  "difficulty": "medium",
+  "topics": [
+    "Stack / Queues",
+    "Stack and Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > Monotonic Stack",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Stack and Queues > Data Structure Design",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "asteroid-collision",
+  "sourceSlug": "asteroid-collision",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/asteroid-collision",
+  "video": "https://youtu.be/_eYGqw_VDR4?si=YyxibcHq800RqgIQ",
+  "lcTags": [
+    "Array",
+    "Stack",
+    "Simulation"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "735"
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "max-consecutive-ones-iii",
+  "title": "Max Consecutive Ones III",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+  "difficulty": "medium",
+  "topics": [
+    "Sliding Window / 2 Pointer",
+    "Sliding Window and Two Pointers"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Sliding Window / 2 Pointer > Longest and Smallest Window Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Sliding Window and Two Pointers > Sliding Window",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "max-consecutive-ones-iii",
+  "sourceSlug": "max-consecutive-ones-iii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/sliding-window-and-two-pointers/max-consecutive-ones-iii",
+  "video": "https://youtu.be/3E4JBHSLpYk?si=SoOW64pP6otEKxBw",
+  "lcTags": [
+    "Array",
+    "Binary Search",
+    "Sliding Window",
+    "Prefix Sum"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1004"
+}

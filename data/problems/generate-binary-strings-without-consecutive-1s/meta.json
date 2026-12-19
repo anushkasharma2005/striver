@@ -1,0 +1,27 @@
+{
+  "slug": "generate-binary-strings-without-consecutive-1s",
+  "title": "Generate Binary Strings Without Consecutive 1s",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Recursion"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > Subsequence Pattern Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "generate-binary-strings-without-consecutive-1s",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/generate-binary-strings-without-consecutive-1s",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

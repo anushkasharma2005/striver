@@ -1,0 +1,32 @@
+{
+  "slug": "valid-anagram",
+  "title": "Valid Anagram",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/valid-anagram/",
+  "difficulty": "easy",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Strings",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "valid-anagram",
+  "sourceSlug": "valid-anagram",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/hashing/check-if-two-strings-are-anagrams",
+  "video": "",
+  "lcTags": [
+    "Hash Table",
+    "String",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "242"
+}

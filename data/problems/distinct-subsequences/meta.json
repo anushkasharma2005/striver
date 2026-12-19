@@ -1,0 +1,31 @@
+{
+  "slug": "distinct-subsequences",
+  "title": "Distinct subsequences",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/distinct-subsequences/",
+  "difficulty": "hard",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on strings",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "distinct-subsequences",
+  "sourceSlug": "distinct-subsequences",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/distinct-subsequences",
+  "video": "https://youtu.be/nVG7eTiD2bY",
+  "lcTags": [
+    "String",
+    "Dynamic Programming"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "115"
+}

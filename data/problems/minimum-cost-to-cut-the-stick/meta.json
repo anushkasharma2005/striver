@@ -1,0 +1,32 @@
+{
+  "slug": "minimum-cost-to-cut-the-stick",
+  "title": "Minimum cost to cut the stick",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
+  "difficulty": "hard",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > MCM DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "minimum-cost-to-cut-a-stick",
+  "sourceSlug": "minimum-cost-to-cut-the-stick",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/minimum-cost-to-cut-the-stick",
+  "video": "https://youtu.be/xwomavsC86c",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Sorting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1547"
+}

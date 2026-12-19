@@ -1,0 +1,32 @@
+{
+  "slug": "different-ways-to-evaluate-a-boolean-expression",
+  "title": "Different Ways to Evaluate a Boolean Expression",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/parsing-a-boolean-expression/",
+  "difficulty": "hard",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > MCM DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "parsing-a-boolean-expression",
+  "sourceSlug": "different-ways-to-evaluate-a-boolean-expression",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/different-ways-to-evaluate-a-boolean-expression",
+  "video": "https://youtu.be/MM7fXopgyjw",
+  "lcTags": [
+    "String",
+    "Stack",
+    "Recursion"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1106"
+}

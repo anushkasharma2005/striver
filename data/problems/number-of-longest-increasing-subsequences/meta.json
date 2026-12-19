@@ -1,0 +1,39 @@
+{
+  "slug": "number-of-longest-increasing-subsequences",
+  "title": "Number of Longest Increasing Subsequences",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > LIS",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Sequence DP",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "number-of-longest-increasing-subsequence",
+  "sourceSlug": "number-of-longest-increasing-subsequences",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/number-of-longest-increasing-subsequences",
+  "video": "https://youtu.be/cKVl1TFdNXg",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Binary Indexed Tree",
+    "Segment Tree",
+    "Longest Increasing Subsequence"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "673"
+}

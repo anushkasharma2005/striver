@@ -1,0 +1,36 @@
+{
+  "slug": "single-element-in-sorted-array",
+  "title": "Single element in sorted array",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > Logic Building",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search > Binary Search",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "single-element-in-a-sorted-array",
+  "sourceSlug": "single-element-in-sorted-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/single-element-in-a-sorted-array",
+  "video": "https://youtu.be/AZOmHuHadxQ",
+  "lcTags": [
+    "Array",
+    "Binary Search"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "540"
+}

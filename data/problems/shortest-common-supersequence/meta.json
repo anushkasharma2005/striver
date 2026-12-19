@@ -1,0 +1,32 @@
+{
+  "slug": "shortest-common-supersequence",
+  "title": "Shortest common supersequence",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/shortest-common-supersequence/",
+  "difficulty": "hard",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on strings",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "shortest-common-supersequence",
+  "sourceSlug": "shortest-common-supersequence",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/shortest-common-supersequence",
+  "video": "https://youtu.be/xElxAuBcvsU",
+  "lcTags": [
+    "String",
+    "Dynamic Programming",
+    "Longest Common Subsequence"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1092"
+}

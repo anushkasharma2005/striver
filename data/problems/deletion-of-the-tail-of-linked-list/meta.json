@@ -1,0 +1,27 @@
+{
+  "slug": "deletion-of-the-tail-of-linked-list",
+  "title": "Deletion of the tail of Linked List",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Linked-List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > Fundamentals (Single LL)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "deletion-of-the-tail-of-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/delete-tail-of-a-singly-linked-list",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "cheapest-flight-within-k-stops",
+  "title": "Cheapest flight within K stops",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Shortest Path Algorithms",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Graphs > Shortest Path",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "cheapest-flights-within-k-stops",
+  "sourceSlug": "cheapest-flight-within-k-stops",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/cheapest-flights-within-k-stops",
+  "video": "https://youtu.be/9XybHVqTHcQ",
+  "lcTags": [
+    "Dynamic Programming",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Heap (Priority Queue)",
+    "Shortest Path"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "787"
+}

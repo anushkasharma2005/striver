@@ -1,0 +1,35 @@
+{
+  "slug": "sort-characters-by-frequency",
+  "title": "Sort Characters by Frequency",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/sort-characters-by-frequency/",
+  "difficulty": "medium",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Strings",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "sort-characters-by-frequency",
+  "sourceSlug": "sort-characters-by-frequency",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/hashing/sort-characters-by-frequency",
+  "video": "",
+  "lcTags": [
+    "Hash Table",
+    "String",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Bucket Sort",
+    "Counting"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "451"
+}

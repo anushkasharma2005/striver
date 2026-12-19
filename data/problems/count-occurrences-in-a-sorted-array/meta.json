@@ -1,0 +1,27 @@
+{
+  "slug": "count-occurrences-in-a-sorted-array",
+  "title": "Count Occurrences in a Sorted Array",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > Logic Building",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "count-occurrences-in-a-sorted-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/count-occurrences-in-a-sorted-array",
+  "video": "https://youtu.be/hjR1IYVx9lY",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

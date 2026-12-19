@@ -1,0 +1,37 @@
+{
+  "slug": "two-sum",
+  "title": "Two Sum",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/two-sum/",
+  "difficulty": "easy",
+  "topics": [
+    "Arrays",
+    "Hashing"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "basic"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Hashing > Hashing & Prefix Sums",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "two-sum",
+  "sourceSlug": "two-sum",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/hashing/two-sum",
+  "video": "https://youtu.be/UXDSeD9mN-k",
+  "lcTags": [
+    "Array",
+    "Hash Table"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1"
+}

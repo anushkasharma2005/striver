@@ -1,0 +1,37 @@
+{
+  "slug": "level-order-traversal",
+  "title": "Level Order Traversal",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Trees > Theory/Traversals",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Trees > BFS",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "binary-tree-level-order-traversal",
+  "sourceSlug": "level-order-traversal",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/trees/binary-tree-level-order-traversal",
+  "video": "https://youtu.be/EoAsWbO7sqg",
+  "lcTags": [
+    "Tree",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "102"
+}

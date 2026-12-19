@@ -1,0 +1,37 @@
+{
+  "slug": "rotate-a-ll",
+  "title": "Rotate a LL",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/rotate-list/",
+  "difficulty": "medium",
+  "topics": [
+    "Linked-List",
+    "Linked List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > FAQs (Hard)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Linked List > Reversal & Rewiring",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "rotate-list",
+  "sourceSlug": "rotate-a-ll",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/rotate-linked-list-right-k-places",
+  "video": "https://youtu.be/uT7YI7XbTY8?si=ZaChW3a68c_v54Is",
+  "lcTags": [
+    "Linked List",
+    "Two Pointers"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "61"
+}

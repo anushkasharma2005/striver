@@ -1,0 +1,30 @@
+{
+  "slug": "reverse-a-number",
+  "title": "Reverse a number",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/reverse-integer/",
+  "difficulty": "medium",
+  "topics": [
+    "Beginner Problems"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Beginner Problems > Basic Maths",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "reverse-integer",
+  "sourceSlug": "reverse-a-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/maths-and-number-theory/reverse-digits-of-a-number",
+  "video": "https://youtu.be/1xNbjMdbjug?t=930",
+  "lcTags": [
+    "Math"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "7"
+}

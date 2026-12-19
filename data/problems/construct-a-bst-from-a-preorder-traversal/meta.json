@@ -1,0 +1,40 @@
+{
+  "slug": "construct-a-bst-from-a-preorder-traversal",
+  "title": "Construct a BST from a preorder traversal",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/",
+  "difficulty": "medium",
+  "topics": [
+    "Binary Search Trees"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search Trees > Medium",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Binary Search Trees > Inorder Traversal",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "construct-binary-search-tree-from-preorder-traversal",
+  "sourceSlug": "construct-a-bst-from-a-preorder-traversal",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search-trees/construct-a-bst-from-preorder-traversal",
+  "video": "https://youtu.be/UmJT3j26t1I",
+  "lcTags": [
+    "Array",
+    "Stack",
+    "Tree",
+    "Binary Search Tree",
+    "Monotonic Stack",
+    "Binary Tree"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1008"
+}

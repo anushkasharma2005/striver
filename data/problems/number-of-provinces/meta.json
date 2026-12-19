@@ -1,0 +1,33 @@
+{
+  "slug": "number-of-provinces",
+  "title": "Number of provinces",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/number-of-provinces/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Traversal Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "number-of-provinces",
+  "sourceSlug": "number-of-provinces",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/number-of-provinces",
+  "video": "https://youtu.be/ACzkVtewUYA",
+  "lcTags": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Graph Theory"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "547"
+}

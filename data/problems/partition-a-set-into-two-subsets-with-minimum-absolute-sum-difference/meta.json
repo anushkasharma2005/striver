@@ -1,0 +1,38 @@
+{
+  "slug": "partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference",
+  "title": "Partition a set into two subsets with minimum absolute sum difference",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/last-stone-weight-ii/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on subsequences",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Knapsack DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "last-stone-weight-ii",
+  "sourceSlug": "partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/partition-a-set-into-two-subsets-with-minimum-absolute-sum-difference",
+  "video": "https://www.youtube.com/watch?v=GS_OqZb2CWc",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Knapsack Problem",
+    "0-1 Knapsack"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1049"
+}

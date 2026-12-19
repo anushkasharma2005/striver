@@ -1,0 +1,30 @@
+{
+  "slug": "minimum-bit-flips-to-convert-number",
+  "title": "Minimum Bit Flips to Convert Number",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
+  "difficulty": "easy",
+  "topics": [
+    "Bit Manipulation"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Bit Manipulation > Problems",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "minimum-bit-flips-to-convert-number",
+  "sourceSlug": "minimum-bit-flips-to-convert-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/bit-manipulation/minimum-bit-flips-to-convert-number",
+  "video": "https://youtu.be/OOdrmcfZXd8?si=rnkRVz1UiVBKWC69",
+  "lcTags": [
+    "Bit Manipulation"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "2220"
+}

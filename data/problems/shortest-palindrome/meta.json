@@ -1,0 +1,42 @@
+{
+  "slug": "shortest-palindrome",
+  "title": "Shortest Palindrome",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/shortest-palindrome/",
+  "difficulty": "hard",
+  "topics": [
+    "Strings (Advanced Algo)",
+    "Strings"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Advanced Algo) > Advanced Problems (Less asked)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Strings > String Matching",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "shortest-palindrome",
+  "sourceSlug": "shortest-palindrome",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/shortest-palindrome",
+  "video": "",
+  "lcTags": [
+    "String",
+    "Rolling Hash",
+    "String Matching",
+    "Hash Function",
+    "Manacher",
+    "Z Algorithm",
+    "Knuth–Morris–Pratt Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "214"
+}

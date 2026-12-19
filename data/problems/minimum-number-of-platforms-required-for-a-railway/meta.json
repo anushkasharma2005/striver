@@ -1,0 +1,40 @@
+{
+  "slug": "minimum-number-of-platforms-required-for-a-railway",
+  "title": "Minimum number of platforms required for a railway",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/",
+  "difficulty": "medium",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Scheduling and Interval Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Greedy Algorithms > Intervals & Scheduling",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "divide-intervals-into-minimum-number-of-groups",
+  "sourceSlug": "minimum-number-of-platforms-required-for-a-railway",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/minimum-platforms-required-for-a-railway-station",
+  "video": "https://youtu.be/AsGzwR_FWok?si=165acXU_dtqOHuo9",
+  "lcTags": [
+    "Array",
+    "Two Pointers",
+    "Greedy",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Prefix Sum"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "2406"
+}

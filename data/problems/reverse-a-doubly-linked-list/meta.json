@@ -1,0 +1,37 @@
+{
+  "slug": "reverse-a-doubly-linked-list",
+  "title": "Reverse a Doubly Linked List",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/reverse-linked-list/",
+  "difficulty": "easy",
+  "topics": [
+    "Linked-List",
+    "Linked List"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Linked-List > Fundamentals (Doubly LL)",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Linked List > Reversal & Rewiring",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "reverse-linked-list",
+  "sourceSlug": "reverse-a-doubly-linked-list",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/linked-lists/reverse-a-doubly-linked-list",
+  "video": "https://youtu.be/u3WUW2qe6ww?si=96Wwlju72IvmzkxE",
+  "lcTags": [
+    "Linked List",
+    "Recursion"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "206"
+}

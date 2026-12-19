@@ -1,0 +1,27 @@
+{
+  "slug": "prefix-to-infix-conversion",
+  "title": "Prefix to Infix Conversion",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Stack / Queues"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Stack / Queues > Prefix, Infix and Postfix Conversions",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "prefix-to-infix-conversion",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/stacks-and-queues/prefix-to-infix-conversion",
+  "video": "https://youtu.be/4pIc9UBHJtk?si=ryeVvQWpCgwbTQrh",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

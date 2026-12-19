@@ -1,0 +1,32 @@
+{
+  "slug": "rotate-matrix-by-90-degrees",
+  "title": "Rotate matrix by 90 degrees",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/rotate-image/",
+  "difficulty": "medium",
+  "topics": [
+    "Arrays"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Arrays > FAQs(Medium)",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "rotate-image",
+  "sourceSlug": "rotate-matrix-by-90-degrees",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/multi-dimensional-arrays/rotate-matrix-90-degrees-clockwise",
+  "video": "https://youtu.be/Z0R2u6gd3GU",
+  "lcTags": [
+    "Array",
+    "Math",
+    "Matrix"
+  ],
+  "status": "solved",
+  "starred": false,
+  "lastSolved": "2026-05-04",
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "48"
+}

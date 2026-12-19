@@ -1,0 +1,37 @@
+{
+  "slug": "maximum-xor-with-an-element-from-an-array",
+  "title": "Maximum Xor with an element from an array",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/maximum-xor-with-an-element-from-array/",
+  "difficulty": "hard",
+  "topics": [
+    "Tries"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Tries > Problems",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Tries > Trie",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "maximum-xor-with-an-element-from-array",
+  "sourceSlug": "maximum-xor-with-an-element-from-an-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/tries/maximum-xor-queries-trie",
+  "video": "https://www.youtube.com/watch?v=Q8LhG9Pi5KM&list=PLgUwDviBIf0pcIDCZnxhv0LkHf5KzG9zp&index=7",
+  "lcTags": [
+    "Array",
+    "Bit Manipulation",
+    "Trie"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1707"
+}

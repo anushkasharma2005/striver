@@ -1,0 +1,31 @@
+{
+  "slug": "count-good-numbers",
+  "title": "Count Good Numbers",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/count-good-numbers/",
+  "difficulty": "medium",
+  "topics": [
+    "Recursion"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > Implementation Problems",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "count-good-numbers",
+  "sourceSlug": "count-good-numbers",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/count-good-numbers",
+  "video": "",
+  "lcTags": [
+    "Math",
+    "Recursion"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1922"
+}

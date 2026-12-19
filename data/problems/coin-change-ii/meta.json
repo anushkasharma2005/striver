@@ -1,0 +1,38 @@
+{
+  "slug": "coin-change-ii",
+  "title": "Coin change II",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/coin-change-ii/",
+  "difficulty": "medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Dynamic Programming > DP on subsequences",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Dynamic Programming > Knapsack DP",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "coin-change-ii",
+  "sourceSlug": "coin-change-ii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/dynamic-programming/coin-change-ii-combinations",
+  "video": "https://www.youtube.com/watch?v=HgyouUi11zk",
+  "lcTags": [
+    "Array",
+    "Dynamic Programming",
+    "Knapsack Problem",
+    "Complete Knapsack"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "518"
+}

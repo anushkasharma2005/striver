@@ -1,0 +1,35 @@
+{
+  "slug": "insert-interval",
+  "title": "Insert Interval",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/insert-interval/",
+  "difficulty": "medium",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Scheduling and Interval Problems",
+      "importance": "core"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Greedy Algorithms > Intervals & Scheduling",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "insert-interval",
+  "sourceSlug": "insert-interval",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/arrays/insert-interval",
+  "video": "https://youtu.be/xxRE-46OCC8?si=a7aPuIw16zDx2lAa",
+  "lcTags": [
+    "Array"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "57"
+}

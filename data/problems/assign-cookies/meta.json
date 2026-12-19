@@ -1,0 +1,34 @@
+{
+  "slug": "assign-cookies",
+  "title": "Assign Cookies",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/assign-cookies/",
+  "difficulty": "easy",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Easy",
+      "importance": "core"
+    }
+  ],
+  "lcSlug": "assign-cookies",
+  "sourceSlug": "assign-cookies",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/assign-cookies",
+  "video": "https://youtu.be/DIX2p7vb9co?si=GofAIDimue-Av0Fi",
+  "lcTags": [
+    "Array",
+    "Two Pointers",
+    "Greedy",
+    "Sorting",
+    "Quicksort"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "455"
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "valid-parenthesis-checker",
+  "title": "Valid Parenthesis Checker",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/valid-parenthesis-string/",
+  "difficulty": "medium",
+  "topics": [
+    "Greedy Algorithms"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Greedy Algorithms > Hard",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Greedy Algorithms > Greedy",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "valid-parenthesis-string",
+  "sourceSlug": "valid-paranthesis-checker",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/greedy/valid-parenthesis-checker",
+  "video": "https://youtu.be/cHT6sG_hUZI?si=XRHeyh7jOaLaTy3g",
+  "lcTags": [
+    "String",
+    "Dynamic Programming",
+    "Stack",
+    "Greedy",
+    "Bracket Sequences"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "678"
+}

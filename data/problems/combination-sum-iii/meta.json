@@ -1,0 +1,31 @@
+{
+  "slug": "combination-sum-iii",
+  "title": "Combination Sum III",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/combination-sum-iii/",
+  "difficulty": "medium",
+  "topics": [
+    "Recursion"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Recursion > FAQs (Medium)",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "combination-sum-iii",
+  "sourceSlug": "combination-sum-iii",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/recursion-and-backtracking/combination-sum-iii",
+  "video": "",
+  "lcTags": [
+    "Array",
+    "Backtracking"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "216"
+}

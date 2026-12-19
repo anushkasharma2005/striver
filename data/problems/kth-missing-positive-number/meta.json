@@ -1,0 +1,31 @@
+{
+  "slug": "kth-missing-positive-number",
+  "title": "Kth Missing Positive Number",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/kth-missing-positive-number/",
+  "difficulty": "easy",
+  "topics": [
+    "Binary Search"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Binary Search > On answers",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "kth-missing-positive-number",
+  "sourceSlug": "kth-missing-positive-number",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/binary-search/kth-missing-positive-number",
+  "video": "https://youtu.be/uZ0N_hZpyps",
+  "lcTags": [
+    "Array",
+    "Binary Search"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1539"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "swap-two-numbers",
+  "title": "Swap Two Numbers",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Bit Manipulation"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Bit Manipulation > Bit Fundamentals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "swap-two-numbers",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/bit-manipulation/swap-two-numbers-without-a-temporary-variable",
+  "video": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

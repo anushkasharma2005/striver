@@ -1,0 +1,35 @@
+{
+  "slug": "find-the-city-with-the-smallest-number-of-neighbors",
+  "title": "Find the city with the smallest number of neighbors",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+  "difficulty": "medium",
+  "topics": [
+    "Graphs"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Graphs > Shortest Path Algorithms",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+  "sourceSlug": "find-the-city-with-the-smallest-number-of-neighbors",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/graphs/find-city-smallest-number-neighbors-threshold-distance",
+  "video": "https://www.youtube.com/watch?v=PwMVNSJ5SLI",
+  "lcTags": [
+    "Dynamic Programming",
+    "Graph Theory",
+    "Shortest Path",
+    "Dijkstra's Algorithm",
+    "Bellman–Ford Algorithm",
+    "Floyd–Warshall Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "1334"
+}

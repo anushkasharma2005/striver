@@ -1,0 +1,27 @@
+{
+  "slug": "check-if-the-i-th-bit-is-set-or-not",
+  "title": "Check if the i-th bit is Set or Not",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Bit Manipulation"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Bit Manipulation > Bit Fundamentals",
+      "importance": "basic"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "check-if-the-i-th-bit-is-set-or-not",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/maths-and-number-theory/check-if-the-ith-bit-is-set-or-not",
+  "video": "https://youtu.be/nttpF8kwgd4?si=x9o8PsYaA2XVZ9rV",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}

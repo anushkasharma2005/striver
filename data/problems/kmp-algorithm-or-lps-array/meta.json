@@ -1,0 +1,41 @@
+{
+  "slug": "kmp-algorithm-or-lps-array",
+  "title": "KMP Algorithm or LPS array",
+  "platform": "leetcode",
+  "url": "https://leetcode.com/problems/implement-strstr/",
+  "difficulty": "easy",
+  "topics": [
+    "Strings (Advanced Algo)",
+    "Strings"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Advanced Algo) > Advanced Problems (Less asked)",
+      "importance": "pro"
+    },
+    {
+      "sheet": "Striver 180",
+      "path": "Strings > String Matching",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "find-the-index-of-the-first-occurrence-in-a-string",
+  "sourceSlug": "kmp-algorithm-or-lps-array",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/kmp-algorithm-lps-array",
+  "video": "",
+  "lcTags": [
+    "Two Pointers",
+    "String",
+    "String Matching",
+    "Z Algorithm",
+    "Knuth–Morris–Pratt Algorithm",
+    "Boyer–Moore String-Search Algorithm"
+  ],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": [],
+  "lcId": "28"
+}

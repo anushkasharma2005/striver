@@ -1,0 +1,27 @@
+{
+  "slug": "count-number-of-substrings",
+  "title": "Count Number of Substrings",
+  "platform": "",
+  "url": "",
+  "difficulty": "",
+  "topics": [
+    "Strings (Basic and Medium)"
+  ],
+  "sheets": [
+    {
+      "sheet": "Striver A2Z",
+      "path": "Strings (Basic and Medium) > Substring Problems",
+      "importance": "pro"
+    }
+  ],
+  "lcSlug": "",
+  "sourceSlug": "count-number-of-substring",
+  "article": "https://takeuforward.org/blogs/data-structure-and-algorithm/strings/count-number-of-substrings",
+  "video": "",
+  "lcTags": [],
+  "status": "todo",
+  "starred": false,
+  "lastSolved": null,
+  "createdAt": "2026-12-19",
+  "solutions": []
+}
