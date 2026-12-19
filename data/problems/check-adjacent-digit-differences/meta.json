@@ -3,17 +3,20 @@
   "title": "Check Adjacent Digit Differences",
   "platform": "leetcode",
   "url": "https://leetcode.com/problems/check-adjacent-digit-differences/",
-  "difficulty": "",
+  "difficulty": "easy",
   "topics": [],
   "sheets": [],
   "lcSlug": "check-adjacent-digit-differences",
   "sourceSlug": "",
   "article": "",
   "video": "",
-  "lcTags": [],
+  "lcTags": [
+    "String"
+  ],
   "status": "solved",
   "starred": false,
   "lastSolved": "2026-05-17",
   "createdAt": "2026-12-19",
-  "solutions": []
+  "solutions": [],
+  "lcId": "3931"
 }

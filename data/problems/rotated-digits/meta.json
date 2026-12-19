@@ -3,17 +3,21 @@
   "title": "Rotated Digits",
   "platform": "leetcode",
   "url": "https://leetcode.com/problems/rotated-digits/",
-  "difficulty": "",
+  "difficulty": "medium",
   "topics": [],
   "sheets": [],
   "lcSlug": "rotated-digits",
   "sourceSlug": "",
   "article": "",
   "video": "",
-  "lcTags": [],
+  "lcTags": [
+    "Math",
+    "Dynamic Programming"
+  ],
   "status": "solved",
   "starred": false,
   "lastSolved": "2026-05-02",
   "createdAt": "2026-12-19",
-  "solutions": []
+  "solutions": [],
+  "lcId": "788"
 }

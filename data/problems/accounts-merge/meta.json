@@ -31,6 +31,14 @@
   "starred": false,
   "lastSolved": null,
   "createdAt": "2026-12-19",
-  "solutions": [],
+  "solutions": [
+    {
+      "file": "sol.cpp",
+      "lang": "cpp",
+      "approach": "",
+      "time": "",
+      "space": ""
+    }
+  ],
   "lcId": "721"
 }

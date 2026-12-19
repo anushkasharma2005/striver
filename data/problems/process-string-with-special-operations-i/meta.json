@@ -3,17 +3,21 @@
   "title": "Process String with Special Operations I",
   "platform": "leetcode",
   "url": "https://leetcode.com/problems/process-string-with-special-operations-i/",
-  "difficulty": "",
+  "difficulty": "medium",
   "topics": [],
   "sheets": [],
   "lcSlug": "process-string-with-special-operations-i",
   "sourceSlug": "",
   "article": "",
   "video": "",
-  "lcTags": [],
+  "lcTags": [
+    "String",
+    "Simulation"
+  ],
   "status": "solved",
   "starred": false,
   "lastSolved": "2026-06-16",
   "createdAt": "2026-12-19",
-  "solutions": []
+  "solutions": [],
+  "lcId": "3612"
 }

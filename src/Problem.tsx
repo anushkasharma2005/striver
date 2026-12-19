@@ -11,7 +11,7 @@ import { indentUnit } from '@codemirror/language'
 import { EditorState } from '@codemirror/state'
 import { EditorView, keymap } from '@codemirror/view'
 import { vim } from '@replit/codemirror-vim'
-import { api, DIFFS, Detail, LANGS, lcLink, Meta, STATUSES } from './api'
+import { api, DIFFS, Detail, LANGS, lcLink, LcInfo, Meta, RunResponse, STATUSES, TestCase } from './api'
 
 const ext = (lang: string) => {
   switch (lang) {
@@ -106,7 +106,7 @@ export default function Problem({ slug, onChange }: { slug: string; onChange: ()
             {s.approach || 'sol'} · {LANGS[s.lang] || s.lang}
           </button>
         ))}
-        <NewSolution slug={slug} onAdded={async (m, f, code) => {
+        <NewSolution slug={slug} lc={d.lc} onAdded={async (m, f, code) => {
           setD((x) => x && { ...x, meta: m, code: { ...x.code, [f]: code } }); setFile(f); onChange()
         }} />
       </div>
@@ -128,6 +128,7 @@ export default function Problem({ slug, onChange }: { slug: string; onChange: ()
         </div>
       ))}
       {!meta.solutions.length && <p className="muted">no solutions yet — add one above.</p>}
+      {meta.solutions.some((s) => s.file === file) && <Tests key={slug} slug={slug} file={file} lc={d.lc} initial={d.tests} />}
 
       <button className="danger" onClick={async () => { if (confirm('delete this problem and all its solutions?')) { await api.remove(slug); onChange(); location.hash = '#/' } }}>delete problem</button>
     </main>
@@ -185,7 +186,7 @@ const TEMPLATES: Record<string, string> = {
   py: 'class Solution:\n    pass\n',
 }
 
-function NewSolution({ slug, onAdded }: { slug: string; onAdded: (m: Meta, file: string, code: string) => void }) {
+function NewSolution({ slug, lc, onAdded }: { slug: string; lc: LcInfo; onAdded: (m: Meta, file: string, code: string) => void }) {
   const [open, setOpen] = useState(false)
   const [lang, setLang] = useState('cpp')
   const [name, setName] = useState('')
@@ -193,7 +194,9 @@ function NewSolution({ slug, onAdded }: { slug: string; onAdded: (m: Meta, file:
   const go = async () => {
     const base = (name || 'sol').toLowerCase().replace(/[^a-z0-9]+/g, '-')
     const file = `${base}.${lang}`
-    const code = TEMPLATES[lang] || ''
+    const snip = lang === 'cpp' ? lc.snippets.cpp && '#include <bits/stdc++.h>\nusing namespace std;\n\n' + lc.snippets.cpp
+      : lang === 'py' ? lc.snippets.python3 : ''
+    const code = snip || TEMPLATES[lang] || ''
     const m = await api.putSolution(slug, file, { code, lang, approach: name })
     setOpen(false); setName(''); onAdded(m, file, code)
   }
@@ -203,5 +206,87 @@ function NewSolution({ slug, onAdded }: { slug: string; onAdded: (m: Meta, file:
       <input autoFocus placeholder="approach (optimal…)" value={name} onChange={(e) => setName(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && go()} />
       <button onClick={go}>add</button><button onClick={() => setOpen(false)}>×</button>
     </span>
+  )
+}
+
+const RUNNABLE = new Set(['cpp', 'py'])
+const RAW_RUNNABLE = new Set(['cpp', 'c', 'py', 'js', 'rs'])
+
+function Tests({ slug, file, lc, initial }: { slug: string; file: string; lc: LcInfo; initial: TestCase[] }) {
+  const [tests, setTests] = useState<TestCase[]>(initial)
+  const [resp, setResp] = useState<RunResponse | null>(null)
+  const [busy, setBusy] = useState(false)
+  const lang = file.split('.').pop() || ''
+  const canRun = lc.mode === 'leetcode' ? RUNNABLE.has(lang) : RAW_RUNNABLE.has(lang)
+
+  useDebounced(() => { api.saveTests(slug, tests) }, [tests])
+
+  const run = async () => {
+    if (busy || !canRun) return
+    setBusy(true); setResp(null)
+    try { await api.saveTests(slug, tests); setResp(await api.run(slug, file, tests)) }
+    catch (e) { setResp({ error: (e as Error).message }) }
+    setBusy(false)
+  }
+  // ctrl/cmd+enter runs from anywhere on the page
+  const runRef = useRef(run); runRef.current = run
+  useEffect(() => {
+    const f = (e: KeyboardEvent) => { if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') { e.preventDefault(); runRef.current() } }
+    addEventListener('keydown', f)
+    return () => removeEventListener('keydown', f)
+  }, [])
+
+  const loadExamples = async () => {
+    const ex = await api.examples(slug)
+    if (!ex.length) return setResp({ error: 'no examples available for this problem' })
+    setTests(ex); setResp(null)
+  }
+  const set = (i: number, p: Partial<TestCase>) => setTests(tests.map((t, k) => (k === i ? { ...t, ...p } : t)))
+  const hint = lc.mode === 'leetcode'
+    ? `${lc.params.join('\n')}\n(one JSON value per line)`
+    : 'stdin'
+
+  const pass = resp?.results?.filter((r) => r.status === 'pass').length ?? 0
+  const graded = resp?.results?.filter((r) => r.status !== 'ran').length ?? 0
+
+  return (
+    <section className="tests">
+      <div className="testbar">
+        <b>tests</b>
+        <span className="muted">
+          {lc.mode === 'leetcode' ? `runs your Solution as on LeetCode (${lc.params.join(', ')})`
+            : lc.mode === 'unsupported' ? `${lc.reason} — runs as a plain program: stdin → stdout`
+            : 'plain program: input → stdin, compared with expected stdout'}
+        </span>
+        <span className="sp" />
+        {lc.mode !== 'raw' && <button onClick={loadExamples}>load examples</button>}
+        <button onClick={() => setTests([...tests, { input: '', expected: '' }])}>+ test</button>
+        <button className="runbtn" disabled={!canRun || busy} onClick={run} title="ctrl+enter">{busy ? 'running…' : '▶ run'}</button>
+      </div>
+      {!canRun && <p className="muted">can’t run {lang} {lc.mode === 'leetcode' ? 'on LeetCode-style problems' : ''} yet — cpp and py only.</p>}
+      {resp?.error && <pre className="out err">{resp.error}</pre>}
+      {resp?.compileError && <pre className="out err">{resp.compileError}</pre>}
+      {resp?.results && <p className={'sum ' + (graded && pass === graded ? 'ok' : 'bad')}>{graded ? `${pass}/${graded} passed` : 'ran'}{resp.results.some((r) => r.status === 'ran') && ' · some tests have no expected output'}</p>}
+      {tests.map((t, i) => {
+        const r = resp?.results?.[i]
+        return (
+          <div key={i} className={'case ' + (r?.status || '')}>
+            <div className="io">
+              <textarea placeholder={hint} value={t.input} rows={Math.max(2, t.input.split('\n').length)} onChange={(e) => set(i, { input: e.target.value })} />
+              <textarea placeholder="expected" value={t.expected} rows={Math.max(2, t.expected.split('\n').length)} onChange={(e) => set(i, { expected: e.target.value })} />
+              <button title="remove" onClick={() => setTests(tests.filter((_, k) => k !== i))}>×</button>
+            </div>
+            {r && (
+              <div className="res">
+                <span className="badge">{r.status === 'pass' ? '✓ pass' : r.status === 'fail' ? '✗ wrong answer' : r.status === 'timeout' ? '⏱ time limit (5s)' : r.status === 'error' ? '! runtime error' : '· ran'} <em>{r.ms} ms</em></span>
+                {r.status !== 'pass' && r.output && <pre className="out"><i>got</i> {r.output}</pre>}
+                {r.stderr && <pre className="out err">{r.stderr}</pre>}
+              </div>
+            )}
+          </div>
+        )
+      })}
+      {!tests.length && <p className="muted">no tests yet — {lc.mode !== 'raw' ? 'load the examples, or ' : ''}add your own.</p>}
+    </section>
   )
 }

@@ -1,5 +1,6 @@
 node_modules
 dist
 leetcode.config.json
-# LeetCode-owned text; re-download with `npm run lc:statements`
+# LeetCode-owned text/metadata; re-download with `npm run lc:statements`
 data/problems/*/statement.html
+data/problems/*/lc.json

@@ -3,6 +3,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import * as store from './store.mjs'
+import * as runner from './runner.mjs'
+import { describe } from './harness.mjs'
 
 const PORT = process.env.PORT || 4000
 const DIST = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'dist')
@@ -14,7 +16,17 @@ const readBody = (req) => new Promise((res, rej) => {
   req.on('end', () => { try { res(b ? JSON.parse(b) : {}) } catch (e) { rej(Object.assign(e, { status: 400 })) } })
 })
 
+const HOSTS = new Set([`localhost:${PORT}`, `127.0.0.1:${PORT}`, 'localhost:5173', '127.0.0.1:5173'])
+function guard(req) {
+  const origin = req.headers.origin
+  if (!HOSTS.has(req.headers.host || '')) throw Object.assign(new Error('bad host'), { status: 403 })
+  if (origin && !HOSTS.has(origin.replace(/^https?:\/\//, ''))) throw Object.assign(new Error('bad origin'), { status: 403 })
+  if (req.method !== 'GET' && req.method !== 'DELETE' && !/application\/json/.test(req.headers['content-type'] || ''))
+    throw Object.assign(new Error('json only'), { status: 415 })
+}
+
 async function api(req, res, parts) {
+  guard(req)
   // parts: after /api
   const [kind, slug, sub, file] = parts
   if (kind !== 'problems') throw Object.assign(new Error('not found'), { status: 404 })
@@ -26,6 +38,15 @@ async function api(req, res, parts) {
     if (m === 'GET') return store.get(slug)
     if (m === 'PUT') return store.update(slug, await readBody(req))
     if (m === 'DELETE') return store.remove(slug).then(() => ({ ok: true }))
+  } else if (sub === 'tests' && m === 'PUT') {
+    return store.saveTests(slug, (await readBody(req)).tests || [])
+  } else if (sub === 'examples' && m === 'POST') {
+    const { statement } = await store.get(slug)
+    const lc = await store.readLc(slug)
+    return runner.exampleTests(describe(lc), lc, statement)
+  } else if (sub === 'run' && m === 'POST') {
+    const b = await readBody(req)
+    return runner.run(slug, String(b.file || ''), Array.isArray(b.tests) ? b.tests : [])
   } else if (sub === 'solutions' && file) {
     if (m === 'PUT') return store.putSolution(slug, file, await readBody(req))
     if (m === 'DELETE') return store.removeSolution(slug, file)

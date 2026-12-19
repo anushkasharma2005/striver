@@ -3,17 +3,23 @@
   "title": "Find the Length of the Longest Common Prefix",
   "platform": "leetcode",
   "url": "https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/",
-  "difficulty": "",
+  "difficulty": "medium",
   "topics": [],
   "sheets": [],
   "lcSlug": "find-the-length-of-the-longest-common-prefix",
   "sourceSlug": "",
   "article": "",
   "video": "",
-  "lcTags": [],
+  "lcTags": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Trie"
+  ],
   "status": "solved",
   "starred": false,
   "lastSolved": "2026-05-21",
   "createdAt": "2026-12-19",
-  "solutions": []
+  "solutions": [],
+  "lcId": "3043"
 }

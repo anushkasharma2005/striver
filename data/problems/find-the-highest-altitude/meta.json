@@ -3,17 +3,21 @@
   "title": "Find the Highest Altitude",
   "platform": "leetcode",
   "url": "https://leetcode.com/problems/find-the-highest-altitude/",
-  "difficulty": "",
+  "difficulty": "easy",
   "topics": [],
   "sheets": [],
   "lcSlug": "find-the-highest-altitude",
   "sourceSlug": "",
   "article": "",
   "video": "",
-  "lcTags": [],
+  "lcTags": [
+    "Array",
+    "Prefix Sum"
+  ],
   "status": "solved",
   "starred": false,
   "lastSolved": "2026-06-19",
   "createdAt": "2026-12-19",
-  "solutions": []
+  "solutions": [],
+  "lcId": "1732"
 }

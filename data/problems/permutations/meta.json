@@ -3,17 +3,21 @@
   "title": "Permutations",
   "platform": "leetcode",
   "url": "https://leetcode.com/problems/permutations/",
-  "difficulty": "",
+  "difficulty": "medium",
   "topics": [],
   "sheets": [],
   "lcSlug": "permutations",
   "sourceSlug": "",
   "article": "",
   "video": "",
-  "lcTags": [],
+  "lcTags": [
+    "Array",
+    "Backtracking"
+  ],
   "status": "solved",
   "starred": false,
   "lastSolved": "2026-06-20",
   "createdAt": "2026-12-19",
-  "solutions": []
+  "solutions": [],
+  "lcId": "46"
 }

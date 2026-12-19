@@ -3,17 +3,22 @@
   "title": "Jump Game III",
   "platform": "leetcode",
   "url": "https://leetcode.com/problems/jump-game-iii/",
-  "difficulty": "",
+  "difficulty": "medium",
   "topics": [],
   "sheets": [],
   "lcSlug": "jump-game-iii",
   "sourceSlug": "",
   "article": "",
   "video": "",
-  "lcTags": [],
+  "lcTags": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search"
+  ],
   "status": "solved",
   "starred": false,
   "lastSolved": "2026-05-17",
   "createdAt": "2026-12-19",
-  "solutions": []
+  "solutions": [],
+  "lcId": "1306"
 }

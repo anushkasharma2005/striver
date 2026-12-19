@@ -7,7 +7,11 @@ export interface Meta {
   status: Status; starred: boolean
   lastSolved: string | null; createdAt: string; solutions: Solution[]
 }
-export interface Detail { meta: Meta; notes: string; statement: string; code: Record<string, string> }
+export interface TestCase { input: string; expected: string }
+export interface RunResult { status: 'pass' | 'fail' | 'error' | 'timeout' | 'ran'; output: string; stderr: string; ms: number }
+export interface RunResponse { results?: RunResult[]; compileError?: string; error?: string }
+export interface LcInfo { mode: 'leetcode' | 'unsupported' | 'raw'; reason?: string; params: string[]; snippets: { cpp?: string; python3?: string } }
+export interface Detail { meta: Meta; notes: string; statement: string; code: Record<string, string>; tests: TestCase[]; lc: LcInfo }
 
 async function j<T>(p: string, method = 'GET', body?: unknown): Promise<T> {
   const r = await fetch('/api/' + p, {
@@ -26,6 +30,9 @@ export const api = {
   remove: (s: string) => j(`problems/${s}`, 'DELETE'),
   putSolution: (s: string, file: string, b: Partial<Solution> & { code?: string }) =>
     j<Meta>(`problems/${s}/solutions/${file}`, 'PUT', b),
+  saveTests: (s: string, tests: TestCase[]) => j<TestCase[]>(`problems/${s}/tests`, 'PUT', { tests }),
+  examples: (s: string) => j<TestCase[]>(`problems/${s}/examples`, 'POST', {}),
+  run: (s: string, file: string, tests: TestCase[]) => j<RunResponse>(`problems/${s}/run`, 'POST', { file, tests }),
   rmSolution: (s: string, file: string) => j<Meta>(`problems/${s}/solutions/${file}`, 'DELETE'),
 }
 

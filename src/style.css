@@ -89,3 +89,22 @@ h1 { font-weight: 400; font-size: 28px; margin: 12px 0 20px; display: flex; alig
 .editor .cm-editor { border: 0 !important; border-radius: 0; background: #16161a }
 .editor .cm-gutters { background: #16161a; border: 0 }
 .editor.full { position: fixed; inset: 0; z-index: 10; border-radius: 0; background: #16161a }
+
+.tests { margin-top: 28px }
+.testbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; font-size: 13px }
+.testbar .sp { flex: 1 }
+.testbar .muted { font-size: 12px }
+.runbtn { color: var(--bg); background: var(--accent); border-color: var(--accent) }
+.runbtn:hover { color: var(--bg); opacity: .85 }
+.runbtn:disabled { opacity: .4; cursor: default }
+.sum { font-size: 14px; margin: 4px 0 12px } .sum.ok { color: var(--solved) } .sum.bad { color: var(--revise) }
+.case { border-left: 2px solid var(--line); padding: 0 0 0 12px; margin-bottom: 14px }
+.case.pass { border-color: var(--solved) } .case.fail, .case.error, .case.timeout { border-color: var(--revise) }
+.io { display: flex; gap: 8px; align-items: flex-start }
+.io textarea { flex: 1; font: 13px var(--mono); resize: vertical; background: var(--panel); border-color: transparent; min-width: 0 }
+.res { margin-top: 6px; font-size: 12px }
+.badge em { font-style: normal; color: var(--mute); margin-left: 8px }
+.case.pass .badge { color: var(--solved) } .case.fail .badge, .case.error .badge, .case.timeout .badge { color: var(--revise) }
+.out { margin: 6px 0 0; padding: 8px 12px; background: var(--panel); border-radius: 6px; font: 12.5px var(--mono); white-space: pre-wrap; overflow: auto; max-height: 220px }
+.out i { color: var(--mute); font-style: normal; margin-right: 8px }
+.out.err { color: #d99; }

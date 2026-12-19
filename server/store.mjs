@@ -1,6 +1,7 @@
 // File-based store: data/problems/<slug>/{meta.json, notes.md, <solution files>}
 import fs from 'node:fs/promises'
 import path from 'node:path'
+import { describe } from './harness.mjs'
 import { fileURLToPath } from 'node:url'
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'data', 'problems')
@@ -14,7 +15,7 @@ const dir = (slug) => {
   return path.join(ROOT, slug)
 }
 const safeFile = (f) => {
-  if (!SAFE.test(f) || f === 'meta.json' || f === 'notes.md' || f === 'statement.html') throw Object.assign(new Error('bad file'), { status: 400 })
+  if (!SAFE.test(f) || ['meta.json', 'notes.md', 'statement.html', 'lc.json', 'tests.json'].includes(f)) throw Object.assign(new Error('bad file'), { status: 400 })
   return f
 }
 const today = () => new Date().toISOString().slice(0, 10)
@@ -35,11 +36,15 @@ export async function get(slug) {
   if (!meta) throw Object.assign(new Error('not found'), { status: 404 })
   const notes = await fs.readFile(path.join(dir(slug), 'notes.md'), 'utf8').catch(() => '')
   const statement = await fs.readFile(path.join(dir(slug), 'statement.html'), 'utf8').catch(() => '')
+  const tests = await readTests(slug)
+  const lcData = await readLc(slug)
+  const d = describe(lcData)
+  const lc = { mode: d?.mode || 'raw', reason: d?.reason, params: d?.params?.map((p) => p.name) || [], snippets: lcData?.codeSnippets || {} }
   const code = {}
   for (const s of meta.solutions) {
     code[s.file] = await fs.readFile(path.join(dir(slug), s.file), 'utf8').catch(() => '')
   }
-  return { meta, notes, statement, code }
+  return { meta, notes, statement, code, tests, lc }
 }
 
 export async function create(input) {
@@ -75,6 +80,17 @@ export async function update(slug, patch) {
   if (typeof notes === 'string') await fs.writeFile(path.join(dir(slug), 'notes.md'), notes)
   return meta
 }
+
+export const hasLc = (slug) => fs.access(path.join(dir(slug), 'lc.json')).then(() => true, () => false)
+export const setLc = (slug, o) => fs.writeFile(path.join(dir(slug), 'lc.json'), JSON.stringify(o))
+export const readLc = (slug) => readJson(path.join(dir(slug), 'lc.json'))
+export const readTests = async (slug) => (await readJson(path.join(dir(slug), 'tests.json'))) || []
+export const saveTests = async (slug, tests) => {
+  await get(slug)
+  await fs.writeFile(path.join(dir(slug), 'tests.json'), JSON.stringify(tests, null, 2) + '\n')
+  return tests
+}
+export const solutionPath = (slug, file) => path.join(dir(slug), safeFile(file))
 
 export async function setStatement(slug, html) {
   await fs.writeFile(path.join(dir(slug), 'statement.html'), html)

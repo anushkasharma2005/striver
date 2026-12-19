@@ -3,17 +3,24 @@
   "title": "Convert Sorted Array to Binary Search Tree",
   "platform": "leetcode",
   "url": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/",
-  "difficulty": "",
+  "difficulty": "easy",
   "topics": [],
   "sheets": [],
   "lcSlug": "convert-sorted-array-to-binary-search-tree",
   "sourceSlug": "",
   "article": "",
   "video": "",
-  "lcTags": [],
+  "lcTags": [
+    "Array",
+    "Divide and Conquer",
+    "Tree",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
   "status": "solved",
   "starred": false,
   "lastSolved": "2026-05-20",
   "createdAt": "2026-12-19",
-  "solutions": []
+  "solutions": [],
+  "lcId": "108"
 }
